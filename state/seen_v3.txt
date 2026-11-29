@@ -1,4 +1,5 @@
 Adzuna:5946099205 2026-11-28
+Adzuna:5961646247 2026-11-29
 Adzuna:5965013844 2026-11-29
 Adzuna:5965013903 2026-11-28
 Adzuna:5965013914 2026-11-28
@@ -51,6 +52,8 @@ Adzuna:5979485403 2026-11-27
 Adzuna:5979599500 2026-11-27
 Adzuna:5979603950 2026-11-27
 Adzuna:5979621579 2026-11-29
+Adzuna:5979622294 2026-11-29
+Adzuna:5979626002 2026-11-29
 Adzuna:5979681216 2026-11-27
 Adzuna:5979708576 2026-11-27
 Adzuna:5979711593 2026-11-29
@@ -217,7 +220,7 @@ Workday:/job/NYC-1285/Payment-Platform-Implementation-Engineer_R7377-1 2026-11-2
 Workday:/job/Remote---Texas/Human-Health-Data-Scientist-Radiation-Epidemiologist_R-100856-1 2026-11-27
 Workday:/job/Reno-NV/Associate-Software-Engineer_R322882-1 2026-11-27
 Workday:/job/Reston-VA/Salesforce-Developer--Remote_R2603890-1 2026-11-29
-Workday:/job/South-San-Francisco/Computational---Applied-AI---Scientist_202611-129355 2026-11-28
+Workday:/job/South-San-Francisco/Computational---Applied-AI---Scientist_202611-129355 2026-11-29
 Workday:/job/US---Texas---Austin/Forward-Deployed-AI-Engineer_R0019158-1 2026-11-29
 Workday:/job/US-CA-Brea-Nuclear/Programmer-Analyst_JR14360-1 2026-11-26
 Workday:/job/USA---Berkeley-MO/Associate-Product-Security-Engineer_JR2026527678-1 2026-11-26

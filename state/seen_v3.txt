@@ -210,7 +210,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/one-applied-scientist-foun
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/sitecare-wordpress-developer-1 2026-11-25
 Workday:/job/Carlsbad-California-United-States-of-America/Product-Developer_R-027217-3 2026-11-29
 Workday:/job/Chicago-IL/Senior-ServiceNow-Platform-Engineer_R10438-1 2026-11-29
-Workday:/job/Client-Site---Alexandria-VA/Data-Scientist_JR2026001473-1 2026-11-28
+Workday:/job/Client-Site---Alexandria-VA/Data-Scientist_JR2026001473-1 2026-11-29
 Workday:/job/FL-St-Petersburg/Platform-Engineer_R13025-1 2026-11-29
 Workday:/job/Minneapolis-Minnesota/Cloud-Engineer_R26_4393-1 2026-11-28
 Workday:/job/NYC-1285/Payment-Platform-Implementation-Engineer_R7377-1 2026-11-29

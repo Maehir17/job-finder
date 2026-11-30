@@ -237,6 +237,7 @@ Workday:/job/Carlsbad-California-United-States-of-America/Product-Developer_R-02
 Workday:/job/Chicago-IL/Senior-ServiceNow-Platform-Engineer_R10438-1 2026-11-29
 Workday:/job/Client-Site---Alexandria-VA/Data-Scientist_JR2026001473-1 2026-11-30
 Workday:/job/FL-St-Petersburg/Platform-Engineer_R13025-1 2026-11-29
+Workday:/job/Illinois/Advanced-Security-Engineer---Adaptive-Security_26-0560 2026-11-30
 Workday:/job/Minneapolis-Minnesota/Cloud-Engineer_R26_4393-1 2026-11-30
 Workday:/job/NYC-1285/Payment-Platform-Implementation-Engineer_R7377-1 2026-11-29
 Workday:/job/Remote---Texas/Human-Health-Data-Scientist-Radiation-Epidemiologist_R-100856-1 2026-11-27
@@ -379,6 +380,7 @@ gh:4520497009 2026-11-29
 gh:4520575009 2026-11-29
 gh:4520822009 2026-11-29
 gh:4523730009 2026-11-30
+gh:4526002009 2026-11-30
 gh:4706998006 2026-11-25
 gh:4707003006 2026-11-25
 gh:4707033006 2026-11-28
@@ -832,6 +834,7 @@ wd:r29718 2026-11-30
 wd:r3450 2026-11-29
 wd:r345372 2026-11-28
 wd:r55595 2026-11-29
+wd:r75599 2026-11-30
 wd:r8855 2026-11-29
 wd:r9027 2026-11-30
 wd:r90814 2026-11-30

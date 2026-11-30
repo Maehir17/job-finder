@@ -238,12 +238,14 @@ Workday:/job/Carlsbad-California-United-States-of-America/Product-Developer_R-02
 Workday:/job/Chicago-IL/Senior-ServiceNow-Platform-Engineer_R10438-1 2026-11-29
 Workday:/job/Client-Site---Alexandria-VA/Data-Scientist_JR2026001473-1 2026-11-30
 Workday:/job/FL-St-Petersburg/Platform-Engineer_R13025-1 2026-11-30
+Workday:/job/Fort-Wayne-IN/Data-Scientist_REQ811 2026-11-30
 Workday:/job/Illinois/Advanced-Security-Engineer---Adaptive-Security_26-0560 2026-11-30
 Workday:/job/Minneapolis-Minnesota/Cloud-Engineer_R26_4393-1 2026-11-30
 Workday:/job/NYC-1285/Payment-Platform-Implementation-Engineer_R7377-1 2026-11-29
 Workday:/job/Remote---Texas/Human-Health-Data-Scientist-Radiation-Epidemiologist_R-100856-1 2026-11-27
 Workday:/job/Reno-NV/Associate-Software-Engineer_R322882-1 2026-11-27
 Workday:/job/Reston-VA/Salesforce-Developer--Remote_R2603890-1 2026-11-30
+Workday:/job/San-Diego-CA/Cloud-Security-Engineer_REQ_0000084154-2 2026-11-30
 Workday:/job/South-San-Francisco/Computational---Applied-AI---Scientist_202611-129355 2026-11-30
 Workday:/job/US---Texas---Austin/Forward-Deployed-AI-Engineer_R0019158-1 2026-11-30
 Workday:/job/US-CA-Brea-Nuclear/Programmer-Analyst_JR14360-1 2026-11-26
@@ -299,6 +301,7 @@ ash:50c3c9d2-4ca5-4c5e-97bd-230df5f30301 2026-11-25
 ash:50e51501-4421-496f-95ea-c793aed3bd51 2026-11-27
 ash:571ff25a-c3ad-44f5-8f35-f4a7944899df 2026-11-28
 ash:57bbaedc-30c1-4f1d-b194-e32a6adf874c 2026-11-30
+ash:588be0e2-889d-4324-a72a-48fc0b1d9594 2026-11-30
 ash:5a972000-6f75-4e8b-9513-3e13aac3c83a 2026-11-30
 ash:5ceff3dd-3503-4ea0-9ade-eeb36b29f14e 2026-11-30
 ash:5ea771cb-099f-40e7-a73f-a813494dc037 2026-11-30
@@ -341,6 +344,7 @@ ash:a85e66e9-d00e-48b5-8d14-5968111bc748 2026-11-30
 ash:a9a5a979-06a5-49af-95f3-7c537e3105c0 2026-11-30
 ash:aa60c0b7-2562-4685-a113-984c327e9d17 2026-11-28
 ash:ab69f040-9b87-4420-9150-edc6e4f54cfb 2026-11-26
+ash:ac5820f2-147b-4e6e-b621-c8a7adac312d 2026-11-30
 ash:ad3dd69f-f568-4a7c-abbf-280424bc63ed 2026-11-30
 ash:b5db12f1-7d8c-45ad-904f-27f6d9077b68 2026-11-25
 ash:b6e0d9c6-a5ad-4d27-ad67-fde760e277b6 2026-11-28
@@ -453,6 +457,7 @@ gh:6267643004 2026-11-25
 gh:6270593004 2026-11-29
 gh:6270764004 2026-11-30
 gh:6273062004 2026-11-30
+gh:7822062003 2026-11-30
 gh:8131089 2026-11-30
 gh:8181183003 2026-11-30
 gh:8201469003 2026-11-30

@@ -105,6 +105,9 @@ Adzuna:5983434325 2026-12-01
 Adzuna:5983511572 2026-12-01
 Adzuna:5983521978 2026-12-01
 Adzuna:5983542445 2026-12-01
+Adzuna:5983814174 2026-12-01
+Adzuna:5983814213 2026-12-01
+Adzuna:5983814353 2026-12-01
 Adzuna:5983861443 2026-12-01
 Keugene11:amazon-amazon-10607758 2026-11-26
 Keugene11:apple-apple-200695350-3543 2026-12-01
@@ -279,7 +282,7 @@ Workday:/job/Illinois/Advanced-Security-Engineer---Adaptive-Security_26-0560 202
 Workday:/job/Malvern-PA/Cloud-Security-Engineer--Specialist_184397-1 2026-12-01
 Workday:/job/Minneapolis-Minnesota/Cloud-Engineer_R26_4393-1 2026-11-30
 Workday:/job/NYC-1285/Payment-Platform-Implementation-Engineer_R7377-1 2026-11-30
-Workday:/job/Peachtree-Corners-GA-United-States/Software-Engineer_JR_055928-1 2026-11-30
+Workday:/job/Peachtree-Corners-GA-United-States/Software-Engineer_JR_055928-1 2026-12-01
 Workday:/job/Remote---Texas/Human-Health-Data-Scientist-Radiation-Epidemiologist_R-100856-1 2026-11-27
 Workday:/job/Reno-NV/Associate-Software-Engineer_R322882-1 2026-11-27
 Workday:/job/Reston-VA/Salesforce-Developer--Remote_R2603890-1 2026-11-30

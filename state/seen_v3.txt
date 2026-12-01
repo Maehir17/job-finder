@@ -295,6 +295,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/one-applied-scientist-foun
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/sitecare-wordpress-developer-1 2026-11-25
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-01
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-01
+Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-01
 Workday:/job/Carlsbad-California-United-States-of-America/Product-Developer_R-027217-3 2026-11-29
 Workday:/job/Chicago-IL/Senior-ServiceNow-Platform-Engineer_R10438-1 2026-11-29
 Workday:/job/Cincinnati-OH-USA/CUBE-API-Senior-Developer_R9886-1 2026-12-01
@@ -305,6 +306,7 @@ Workday:/job/Fort-Meade-MD/Cloud-Software-Engineer_R0238011-1 2026-12-01
 Workday:/job/Fort-Wayne-IN/Data-Scientist_REQ811 2026-11-30
 Workday:/job/Ft-Collins-Colorado-United-States-of-America/Systems-Software-Engineer_1214909-2 2026-12-01
 Workday:/job/Illinois/Advanced-Security-Engineer---Adaptive-Security_26-0560 2026-12-01
+Workday:/job/Illinois/Advanced-Software-Engineer_26-0320 2026-12-01
 Workday:/job/Jackson-MS/Data-Scientist---MIND-Center-Clinical-Research_R00054453-1 2026-12-01
 Workday:/job/Malvern-PA/Cloud-Security-Engineer--Specialist_184397-1 2026-12-01
 Workday:/job/Minneapolis-Minnesota/Cloud-Engineer_R26_4393-1 2026-11-30
@@ -487,6 +489,8 @@ gh:4707130006 2026-11-25
 gh:4707190006 2026-11-25
 gh:4707673006 2026-11-28
 gh:4707684006 2026-11-25
+gh:4713822006 2026-12-01
+gh:4714045006 2026-12-01
 gh:4714795006 2026-11-29
 gh:4727237006 2026-11-25
 gh:4731136006 2026-11-25
@@ -533,6 +537,7 @@ gh:5490927008 2026-11-25
 gh:5491311008 2026-11-25
 gh:5491496008 2026-12-01
 gh:5491569008 2026-11-25
+gh:5497648008 2026-12-01
 gh:6150691004 2026-12-01
 gh:6195153004 2026-12-01
 gh:6231582004 2026-11-28
@@ -568,6 +573,7 @@ gh:8385931 2026-12-01
 gh:8396809 2026-12-01
 gh:8400122 2026-11-29
 gh:8405807 2026-12-01
+gh:8430252 2026-12-01
 gh:8431244 2026-12-01
 gh:8753321002 2026-12-01
 gh:8802854002 2026-12-01
@@ -753,6 +759,7 @@ sr:744000164411839 2026-12-01
 vanshb03:00581708-1312-49cb-9966-d44cc6139807 2026-11-28
 vanshb03:007bbdf4-1313-46ad-bf59-a31124fc372b 2026-12-01
 vanshb03:01cd3b84-db7b-469d-8f33-e2065ef6fe27 2026-12-01
+vanshb03:02aea57e-2c6b-46df-a40e-55fd4e43e154 2026-12-01
 vanshb03:02f5a6be-f355-4fa0-88cf-abc8c0d07495 2026-12-01
 vanshb03:03176a5a-ac86-4e1a-a8a4-9fb2042575dd 2026-12-01
 vanshb03:042b99b6-de43-42a5-82c0-8fcf6a2b84f6 2026-11-25
@@ -951,6 +958,8 @@ wd:335531 2026-11-26
 wd:335532 2026-11-26
 wd:335534 2026-11-27
 wd:335559 2026-11-29
+wd:335569 2026-12-01
+wd:335608 2026-12-01
 wd:38181 2026-11-30
 wd:44827 2026-12-01
 wd:46668 2026-12-01
@@ -999,6 +1008,7 @@ wd:r0033083 2026-11-28
 wd:r0144180 2026-11-25
 wd:r0175096 2026-12-01
 wd:r0176222 2026-11-29
+wd:r0249560 2026-12-01
 wd:r0251120 2026-12-01
 wd:r0252701 2026-12-01
 wd:r0254289 2026-11-25

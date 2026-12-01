@@ -126,6 +126,7 @@ Adzuna:5983815213 2026-12-01
 Adzuna:5983816115 2026-12-01
 Adzuna:5983818955 2026-12-01
 Adzuna:5983861443 2026-12-01
+Adzuna:5984530367 2026-12-01
 Keugene11:amazon-amazon-10607758 2026-11-26
 Keugene11:apple-apple-200695350-3543 2026-12-01
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557073425 2026-12-01
@@ -298,6 +299,7 @@ Workday:/job/FL-St-Petersburg/Platform-Engineer_R13025-1 2026-12-01
 Workday:/job/Fort-Wayne-IN/Data-Scientist_REQ811 2026-11-30
 Workday:/job/Ft-Collins-Colorado-United-States-of-America/Systems-Software-Engineer_1214909-2 2026-12-01
 Workday:/job/Illinois/Advanced-Security-Engineer---Adaptive-Security_26-0560 2026-12-01
+Workday:/job/Jackson-MS/Data-Scientist---MIND-Center-Clinical-Research_R00054453-1 2026-12-01
 Workday:/job/Malvern-PA/Cloud-Security-Engineer--Specialist_184397-1 2026-12-01
 Workday:/job/Minneapolis-Minnesota/Cloud-Engineer_R26_4393-1 2026-11-30
 Workday:/job/NYC-1285/Payment-Platform-Implementation-Engineer_R7377-1 2026-11-30
@@ -934,6 +936,7 @@ wd:2030715 2026-12-01
 wd:2640067 2026-11-29
 wd:325198 2026-11-26
 wd:334491 2026-11-30
+wd:334997 2026-12-01
 wd:335293 2026-11-28
 wd:335530 2026-11-27
 wd:335531 2026-11-26
@@ -963,6 +966,7 @@ wd:jr102285 2026-11-30
 wd:jr102286 2026-11-30
 wd:jr102813 2026-11-28
 wd:jr1045935 2026-12-01
+wd:jr1045977 2026-12-01
 wd:jr11219 2026-12-01
 wd:jr114516 2026-12-01
 wd:jr141551 2026-12-01

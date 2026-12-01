@@ -297,6 +297,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/sitecare-wordpress-develop
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-01
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-01
 Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-01
+Workday:/job/Boston-MA-Main-Campus/Data-Scientist_R143534-1 2026-12-01
 Workday:/job/Carlsbad-California-United-States-of-America/Product-Developer_R-027217-3 2026-11-29
 Workday:/job/Chicago-IL/Senior-ServiceNow-Platform-Engineer_R10438-1 2026-11-29
 Workday:/job/Cincinnati-OH-USA/CUBE-API-Senior-Developer_R9886-1 2026-12-01
@@ -345,6 +346,7 @@ ash:0a32c932-89f1-414a-8bac-cb74056dbd20 2026-11-30
 ash:0ad40d59-6e70-4081-8123-4864fc1b12d8 2026-12-01
 ash:0ad57946-1c63-43be-b3f1-b96f127f8955 2026-11-29
 ash:0bff19c6-e165-4be7-a32a-6beeffb51ffa 2026-11-30
+ash:0ccde7e2-654c-4a86-ab82-d74eb445582c 2026-12-01
 ash:0d06daee-298b-4594-a67b-8955d07adb22 2026-12-01
 ash:0fb1f7e2-ffe4-433c-a27d-62fa7f1d880f 2026-12-01
 ash:10772e1c-dfad-4161-9e9e-5f34728c4745 2026-11-30
@@ -422,6 +424,7 @@ ash:9fcaf9a3-0a2b-4b3a-aa67-bf0761e59479 2026-12-01
 ash:a16eea89-1e97-4b61-8fbf-4ffa97ac32c7 2026-11-28
 ash:a42047fc-fbd1-4e14-bf10-15207ae2d060 2026-11-26
 ash:a48fe41b-030b-4f11-bf25-df7446151854 2026-12-01
+ash:a4dd4748-9825-4090-885c-a79e475f8952 2026-12-01
 ash:a540a037-4306-45de-b2be-968df8ca6b8d 2026-12-01
 ash:a84e6109-142f-45ae-80e1-05811732cca1 2026-12-01
 ash:a85e66e9-d00e-48b5-8d14-5968111bc748 2026-11-30
@@ -552,6 +555,9 @@ gh:5496553008 2026-12-01
 gh:5497202008 2026-12-01
 gh:5497648008 2026-12-01
 gh:5497900008 2026-12-01
+gh:5497946008 2026-12-01
+gh:5497984008 2026-12-01
+gh:5497991008 2026-12-01
 gh:6150691004 2026-12-01
 gh:6195153004 2026-12-01
 gh:6231582004 2026-11-28
@@ -977,6 +983,7 @@ wd:335534 2026-11-27
 wd:335559 2026-11-29
 wd:335569 2026-12-01
 wd:335608 2026-12-01
+wd:335625 2026-12-01
 wd:38181 2026-11-30
 wd:44827 2026-12-01
 wd:46668 2026-12-01
@@ -1023,6 +1030,7 @@ wd:r-436474 2026-11-30
 wd:r0001377 2026-11-28
 wd:r0031455 2026-11-28
 wd:r0033083 2026-11-28
+wd:r003501 2026-12-01
 wd:r0144180 2026-11-25
 wd:r016943 2026-12-01
 wd:r017338 2026-12-01

@@ -152,6 +152,9 @@ Adzuna:5985883242 2026-12-02
 Adzuna:5985890446 2026-12-02
 Adzuna:5985972144 2026-12-02
 Adzuna:5985972495 2026-12-02
+Adzuna:5986132705 2026-12-02
+Adzuna:5986188589 2026-12-02
+Adzuna:5986188709 2026-12-02
 Keugene11:amazon-amazon-10607758 2026-11-26
 Keugene11:apple-apple-200695350-3543 2026-12-02
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557073425 2026-12-01
@@ -363,6 +366,7 @@ Workday:/job/San-Diego-CA-United-States/Software-Engineer_JR_052274-1 2026-12-02
 Workday:/job/San-Diego-CA/Cloud-Security-Engineer_REQ_0000084154-2 2026-12-01
 Workday:/job/South-San-Francisco/Computational---Applied-AI---Scientist_202611-129355 2026-11-30
 Workday:/job/US---Austin-TX/Data-Engineer_REF090714W-1 2026-12-01
+Workday:/job/US---California/Forward-Deployed-AI-Engineer_R0019158-1 2026-12-02
 Workday:/job/US---Texas---Austin/Forward-Deployed-AI-Engineer_R0019158-1 2026-11-30
 Workday:/job/US-CA-Brea-Nuclear/Programmer-Analyst_JR14360-1 2026-12-01
 Workday:/job/USA---Berkeley-MO/Associate-Product-Security-Engineer_JR2026527678-1 2026-11-26

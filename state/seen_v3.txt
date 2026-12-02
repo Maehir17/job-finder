@@ -318,7 +318,7 @@ Workday:/job/Chicago-IL/Senior-ServiceNow-Platform-Engineer_R10438-1 2026-11-29
 Workday:/job/Cincinnati-OH-USA/CUBE-API-Senior-Developer_R9886-1 2026-12-01
 Workday:/job/Client-Site---Alexandria-VA/Data-Scientist_JR2026001473-1 2026-11-30
 Workday:/job/FL-St-Petersburg/Platform-Engineer_R13025-1 2026-12-01
-Workday:/job/Farmington-Connecticut/CMM-Programmer_R-10474-1 2026-12-01
+Workday:/job/Farmington-Connecticut/CMM-Programmer_R-10474-1 2026-12-02
 Workday:/job/Fort-Meade-MD/Cloud-Software-Engineer_R0238011-1 2026-12-01
 Workday:/job/Fort-Wayne-IN/Data-Scientist_REQ811 2026-11-30
 Workday:/job/Ft-Collins-Colorado-United-States-of-America/Systems-Software-Engineer_1214909-2 2026-12-01
@@ -765,6 +765,7 @@ gh:8966712002 2026-12-02
 gh:8966716002 2026-12-02
 gh:8967076002 2026-12-02
 gh:8967463002 2026-12-02
+gh:8967666002 2026-12-02
 gh:8967956002 2026-12-02
 lv:3397cfa7-9048-4739-97c8-4a4eed24aba8 2026-12-02
 lv:3aefe2ce-28da-4aea-bfee-56662c849e1a 2026-11-27
@@ -1042,7 +1043,7 @@ wd:jr-0002406 2026-11-30
 wd:jr-0110471 2026-12-01
 wd:jr-0110475 2026-12-01
 wd:jr-025145 2026-12-01
-wd:jr-202624990 2026-12-01
+wd:jr-202624990 2026-12-02
 wd:jr-46298 2026-11-25
 wd:jr002392 2026-12-01
 wd:jr003086 2026-12-01

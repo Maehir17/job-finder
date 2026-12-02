@@ -288,6 +288,7 @@ Simplify:81c02098-fabd-4911-9699-cabf8accf9c1 2026-11-29
 Simplify:8897b0b8-300d-49d6-ae33-16dbce5038e7 2026-11-30
 Simplify:89764a12-d80e-4998-8eee-f43f08cf328b 2026-12-02
 Simplify:8b964b16-71d5-4956-bcb5-84d34082ab12 2026-11-25
+Simplify:8e0d5348-1daa-4067-bb02-d5f4da33e06a 2026-12-02
 Simplify:9a6685e2-0aaf-400a-92b9-ec98a727cbf4 2026-11-26
 Simplify:9caf7b1f-9df1-45d2-bb43-2b527dfa1135 2026-11-28
 Simplify:a5b0c457-adcc-42d8-8b16-785d591a20d3 2026-12-02
@@ -326,6 +327,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/oddball-data-engineer 2026
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/one-applied-scientist-foundation-models 2026-12-02
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/sitecare-wordpress-developer-1 2026-11-25
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/vetsez-junior-appian-integration-developer-remote-opportunity 2026-12-02
+WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-engineer 2026-12-02
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-02
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-02
 Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-01
@@ -341,7 +343,7 @@ Workday:/job/Fort-Wayne-IN/Data-Scientist_REQ811 2026-11-30
 Workday:/job/Ft-Collins-Colorado-United-States-of-America/Systems-Software-Engineer_1214909-2 2026-12-01
 Workday:/job/Illinois/Advanced-Security-Engineer---Adaptive-Security_26-0560 2026-12-01
 Workday:/job/Illinois/Advanced-Software-Engineer_26-0320 2026-12-01
-Workday:/job/Jackson-MS/Data-Scientist---MIND-Center-Clinical-Research_R00054453-1 2026-12-01
+Workday:/job/Jackson-MS/Data-Scientist---MIND-Center-Clinical-Research_R00054453-1 2026-12-02
 Workday:/job/Malvern-PA/Cloud-Security-Engineer--Specialist_184397-1 2026-12-01
 Workday:/job/Minneapolis-Minnesota/Cloud-Engineer_R26_4393-1 2026-11-30
 Workday:/job/NYC-1285/Payment-Platform-Implementation-Engineer_R7377-1 2026-12-02
@@ -1140,6 +1142,7 @@ wd:r23394 2026-12-02
 wd:r260023733 2026-11-29
 wd:r2603902 2026-11-30
 wd:r2603904 2026-11-27
+wd:r2603954 2026-12-02
 wd:r260800381 2026-12-01
 wd:r2627962 2026-12-01
 wd:r2633703 2026-11-29

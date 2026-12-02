@@ -129,6 +129,7 @@ Adzuna:5983815213 2026-12-02
 Adzuna:5983816115 2026-12-01
 Adzuna:5983818955 2026-12-01
 Adzuna:5983861443 2026-12-02
+Adzuna:5983906363 2026-12-02
 Adzuna:5984252227 2026-12-02
 Adzuna:5984530367 2026-12-01
 Adzuna:5984544504 2026-12-01
@@ -162,8 +163,11 @@ Adzuna:5986569373 2026-12-02
 Adzuna:5986569375 2026-12-02
 Keugene11:amazon-amazon-10607758 2026-11-26
 Keugene11:apple-apple-200695350-3543 2026-12-02
+Keugene11:eightfold-apply.careers.microsoft.com-1970393556972217 2026-12-02
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557073425 2026-12-01
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557075456 2026-11-27
+Keugene11:eightfold-lockheedmartin-996476614776 2026-12-02
+Keugene11:eightfold-lockheedmartin-996476941037 2026-12-02
 Keugene11:eightfold-lockheedmartin-996477266764 2026-12-02
 Keugene11:eightfold-lockheedmartin-996477429290 2026-11-29
 Keugene11:eightfold-lockheedmartin-996477470812 2026-12-02
@@ -178,7 +182,9 @@ Keugene11:eightfold-lockheedmartin-996478011536 2026-11-28
 Keugene11:eightfold-lockheedmartin-996478015124 2026-11-29
 Keugene11:eightfold-lockheedmartin-996478126701 2026-11-28
 Keugene11:eightfold-lockheedmartin-996478246659 2026-12-02
+Keugene11:eightfold-lockheedmartin-996478257782 2026-12-02
 Keugene11:eightfold-qualcomm-446722230518 2026-11-26
+Keugene11:eightfold-qualcomm-446722449905 2026-12-02
 Keugene11:external--0465505f-4e77-4a73-ac70-00d3069cce3f 2026-11-25
 Keugene11:external--08abb7cd-e955-459b-845d-51bc3b6726fe 2026-11-28
 Keugene11:external--13259da7-f6c2-464e-8a37-950bc47ad4d3 2026-12-02
@@ -191,6 +197,7 @@ Keugene11:external--36d43e73-83bc-4aec-aebe-320a32e3e033 2026-11-25
 Keugene11:external--3b40bb90-ae9c-4d47-ac95-d8dd6c416a99 2026-11-25
 Keugene11:external--4006027f-3be8-442a-8529-8299edff8f47 2026-11-25
 Keugene11:external--419a0a33-b552-4692-82c7-d3806143183d 2026-11-25
+Keugene11:external--4c7913ef-eae2-41a0-99be-27f42e791a56 2026-12-02
 Keugene11:external--5b7a91e8-86e8-400b-98fc-90a9793ab6e4 2026-11-28
 Keugene11:external--5c11634c-c341-460d-aba4-a17d702ed50a 2026-11-29
 Keugene11:external--60f62ecc-1d9d-4e4c-87e1-9a10484f7ca7 2026-11-26
@@ -202,6 +209,7 @@ Keugene11:external--8031cb65-408a-4978-abf9-b86f85d503d9 2026-12-02
 Keugene11:external--8897b0b8-300d-49d6-ae33-16dbce5038e7 2026-11-30
 Keugene11:external--8b964b16-71d5-4956-bcb5-84d34082ab12 2026-11-25
 Keugene11:external--a5b0c457-adcc-42d8-8b16-785d591a20d3 2026-12-02
+Keugene11:external--b1a19e54-e96c-4e29-95ee-dc7e81fe9592 2026-12-02
 Keugene11:external--b3468972-56ab-4076-a1ee-c523f1a719cd 2026-11-27
 Keugene11:external--b4349e33-b12e-4057-8473-34b53b9b10d3 2026-12-02
 Keugene11:external--b4da1054-8bb0-4994-ab28-a7d8190f5116 2026-12-02
@@ -211,6 +219,7 @@ Keugene11:external--c02e9825-8b2c-416f-be37-b45081975537 2026-11-25
 Keugene11:external--c5e70d7d-27e5-4a31-8461-7071143a1fad 2026-12-02
 Keugene11:external--c9344731-46ee-48eb-bbf4-b01acf1ad7f1 2026-11-25
 Keugene11:external--d1793677-6679-4021-a52b-75b87bbb2676 2026-11-30
+Keugene11:external--d92ade5b-88f7-47df-9f1f-ba50026faa6b 2026-12-02
 Keugene11:external--db05776a-2628-4410-af1f-982cb5c9fb72 2026-11-25
 Keugene11:external--e6cacc81-542e-4bda-8cb8-94e57cda058b 2026-12-01
 Keugene11:external--edc801c6-bd58-4fa1-a574-fa3e72eef52c 2026-11-25
@@ -218,11 +227,14 @@ Keugene11:external--ef97a765-1fbc-480b-ba36-77cd4ce26007 2026-12-02
 Keugene11:external--f0885220-6817-4024-8e1b-6c94e820f385 2026-11-25
 Keugene11:external--f11a83b2-59da-43ef-9f7c-3b67a7e3411c 2026-12-01
 Keugene11:external--f2f72f52-8cb1-435f-8aaf-e674750e8315 2026-12-02
+Keugene11:external--f40b30d4-bec6-411a-88e9-7307cfbd07f8 2026-12-02
 Keugene11:external--f7c334e4-cf93-44b4-a838-64e47a83f8c1 2026-11-25
 Keugene11:external--fc96342b-9d7c-4f3f-a93e-70d935ac86b4 2026-12-02
 Keugene11:icims-career-schwab.icims.com-132095 2026-12-02
 Keugene11:icims-careers-bnh.icims.com-26055 2026-11-29
+Keugene11:icims-careers-cotiviti.icims.com-20757 2026-12-02
 Keugene11:icims-careers-peraton.icims.com-178214 2026-11-30
+Keugene11:icims-careers-powerschool.icims.com-53182 2026-12-02
 Keugene11:jibe-careers.garmin.com-19953 2026-11-29
 Keugene11:jibe-careers.garmin.com-21486 2026-11-25
 Keugene11:jibe-careers.jhuapl.edu-59653 2026-12-02
@@ -234,6 +246,7 @@ Keugene11:oracle-eihu.fa.us8.oraclecloud.com|cx-2619464 2026-11-27
 Keugene11:oracle-ejov.fa.ca2.oraclecloud.com|cx-29509 2026-11-28
 Keugene11:oracle-fa-exty-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-120703 2026-11-29
 Keugene11:oracle-hdjq.fa.us2.oraclecloud.com|cx_1-26014464 2026-12-02
+Keugene11:oracle-icfcjb.fa.ocs.oraclecloud.com|aerospace-129960 2026-12-02
 Keugene11:oracle-jpmc.fa.oraclecloud.com|cx_1001-210800132 2026-11-29
 Keugene11:oracle-jpmc.fa.oraclecloud.com|cx_1001-210803021 2026-11-29
 Keugene11:rippling-saliense-4bc9e33f-5579-4138-9294-17b43e37d8b4 2026-11-28
@@ -243,6 +256,7 @@ Keugene11:workable-neurohire-dot-a-i-c81e83eefa 2026-12-02
 Keugene11:workable-neurohire-dot-a-i-d9a059df68 2026-11-25
 Keugene11:workable-persimmons-ai-36b8626d97 2026-12-02
 Keugene11:workable-raydar-4ee5e20cfc 2026-12-01
+Keugene11:workable-raydar-8e5bb47f1a 2026-12-02
 Keugene11:workable-raydar-9ffe64caed 2026-12-02
 Keugene11:workable-serko-ltd-2bd3d4f4de 2026-11-29
 Keugene11:workday-cae|career-124607-1 2026-12-02
@@ -658,6 +672,7 @@ gh:6270593004 2026-11-29
 gh:6270764004 2026-11-30
 gh:6273062004 2026-12-02
 gh:6274156004 2026-12-02
+gh:6277072004 2026-12-02
 gh:6277107004 2026-12-02
 gh:7822062003 2026-12-02
 gh:8131089 2026-12-02
@@ -829,6 +844,10 @@ gh:8967076002 2026-12-02
 gh:8967463002 2026-12-02
 gh:8967666002 2026-12-02
 gh:8967956002 2026-12-02
+gh:8969418002 2026-12-02
+gh:8969430002 2026-12-02
+gh:8969453002 2026-12-02
+gh:8969471002 2026-12-02
 lv:3397cfa7-9048-4739-97c8-4a4eed24aba8 2026-12-02
 lv:3aefe2ce-28da-4aea-bfee-56662c849e1a 2026-11-27
 lv:491a0133-b580-45c3-9fd4-2314faf82fb9 2026-11-27
@@ -846,6 +865,7 @@ lv:ca222ecd-b659-4e3e-aee5-d85655c7bbc8 2026-12-02
 lv:ced2c220-6b5c-4e74-8e06-37d50985097c 2026-12-02
 lv:e8bfc01c-620c-4b6a-b3f8-cd275228db06 2026-12-02
 lv:ec23ff58-f29a-4706-b73d-0874a5f924de 2026-12-02
+lv:edddfc49-895d-4ff0-9dcd-2c02c80ee425 2026-12-02
 sr:3743990016985946 2026-11-25
 sr:3743990017034256 2026-11-27
 sr:3743990017041296 2026-11-28
@@ -883,6 +903,7 @@ sr:744000164411839 2026-12-01
 sr:744000164646320 2026-12-02
 sr:744000164849220 2026-12-02
 sr:744000164859529 2026-12-02
+sr:744000164902649 2026-12-02
 vanshb03:00581708-1312-49cb-9966-d44cc6139807 2026-11-28
 vanshb03:007bbdf4-1313-46ad-bf59-a31124fc372b 2026-12-01
 vanshb03:01cd3b84-db7b-469d-8f33-e2065ef6fe27 2026-12-02
@@ -911,6 +932,7 @@ vanshb03:1b910816-52a2-4670-a123-534e6658529e 2026-12-01
 vanshb03:1d2234b4-5ccd-4d98-930a-914c07c9bce6 2026-11-29
 vanshb03:1d87de72-ffdb-410f-95a4-608dd716df70 2026-12-01
 vanshb03:1df7dcb0-4d3b-43cb-9cb7-9ca91074f18d 2026-12-01
+vanshb03:263b7861-473e-459b-a237-0a87f9a0b3f3 2026-12-02
 vanshb03:288221b5-d327-4316-bfb5-3f5520c9ccfb 2026-12-01
 vanshb03:2a6f82d4-1182-482d-a4b6-7a4b89425637 2026-12-01
 vanshb03:2a904f18-a853-4fe6-a14c-b8822741697c 2026-11-25

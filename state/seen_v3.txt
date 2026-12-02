@@ -195,6 +195,7 @@ Keugene11:external--5b7a91e8-86e8-400b-98fc-90a9793ab6e4 2026-11-28
 Keugene11:external--5c11634c-c341-460d-aba4-a17d702ed50a 2026-11-29
 Keugene11:external--60f62ecc-1d9d-4e4c-87e1-9a10484f7ca7 2026-11-26
 Keugene11:external--69114fcd-d06a-428b-b407-6370b353d25a 2026-11-28
+Keugene11:external--72fab0a8-114e-4990-8287-969e18eca449 2026-12-02
 Keugene11:external--7441ed91-836c-4b97-83ef-304a97f7a752 2026-11-28
 Keugene11:external--7fc39317-d604-49b6-b040-6ff19b02c712 2026-11-25
 Keugene11:external--8031cb65-408a-4978-abf9-b86f85d503d9 2026-12-02
@@ -207,6 +208,7 @@ Keugene11:external--b4da1054-8bb0-4994-ab28-a7d8190f5116 2026-12-02
 Keugene11:external--b84e71f0-da1d-40e1-809e-312f13a0dd2c 2026-11-25
 Keugene11:external--bef19ba6-9123-4bff-bece-00cc943cd954 2026-11-25
 Keugene11:external--c02e9825-8b2c-416f-be37-b45081975537 2026-11-25
+Keugene11:external--c5e70d7d-27e5-4a31-8461-7071143a1fad 2026-12-02
 Keugene11:external--c9344731-46ee-48eb-bbf4-b01acf1ad7f1 2026-11-25
 Keugene11:external--d1793677-6679-4021-a52b-75b87bbb2676 2026-11-30
 Keugene11:external--db05776a-2628-4410-af1f-982cb5c9fb72 2026-11-25
@@ -226,7 +228,7 @@ Keugene11:jibe-careers.garmin.com-21486 2026-11-25
 Keugene11:jibe-careers.jhuapl.edu-59653 2026-12-02
 Keugene11:jibe-jobs.keysight.com-56742 2026-11-28
 Keugene11:jibe-peraton.jibeapply.com-178214 2026-11-30
-Keugene11:jibe-se.jibeapply.com-141336 2026-11-29
+Keugene11:jibe-se.jibeapply.com-141336 2026-12-02
 Keugene11:oracle-eeho.fa.us2.oraclecloud.com|cx_45001-350824 2026-11-27
 Keugene11:oracle-eihu.fa.us8.oraclecloud.com|cx-2619464 2026-11-27
 Keugene11:oracle-ejov.fa.ca2.oraclecloud.com|cx-29509 2026-11-28
@@ -244,6 +246,7 @@ Keugene11:workable-raydar-4ee5e20cfc 2026-12-01
 Keugene11:workable-raydar-9ffe64caed 2026-12-02
 Keugene11:workable-serko-ltd-2bd3d4f4de 2026-11-29
 Keugene11:workday-cae|career-124607-1 2026-12-02
+Keugene11:workday-intuitive|irtc_careers-2627-168 2026-12-02
 Keugene11:workday-ms|private-pt-jr047262 2026-12-02
 Keugene11:workday-snc|snc_external_career_site-r0031452-1 2026-11-28
 RemoteOK:1138104 2026-11-28
@@ -377,7 +380,7 @@ Workday:/job/South-San-Francisco/Computational---Applied-AI---Scientist_202611-1
 Workday:/job/US---Austin-TX/Data-Engineer_REF090714W-1 2026-12-01
 Workday:/job/US---California/Forward-Deployed-AI-Engineer_R0019158-1 2026-12-02
 Workday:/job/US---Texas---Austin/Forward-Deployed-AI-Engineer_R0019158-1 2026-11-30
-Workday:/job/US-CA-Brea-Nuclear/Programmer-Analyst_JR14360-1 2026-12-01
+Workday:/job/US-CA-Brea-Nuclear/Programmer-Analyst_JR14360-1 2026-12-02
 Workday:/job/USA---Berkeley-MO/Associate-Product-Security-Engineer_JR2026527678-1 2026-11-26
 Workday:/job/USA---Berkeley-MO/Experienced-Configuration---Data-Management-Engineer_JR2026529456-1 2026-11-30
 Workday:/job/USA---Berkeley-MO/Mid-Level-Product-Security-Engineer_JR2026527679-1 2026-11-26

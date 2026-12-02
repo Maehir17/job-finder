@@ -329,7 +329,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/vetsez-junior-appian-integ
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-02
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-02
 Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-01
-Workday:/job/Boston-MA-Main-Campus/Data-Scientist_R143534-1 2026-12-01
+Workday:/job/Boston-MA-Main-Campus/Data-Scientist_R143534-1 2026-12-02
 Workday:/job/Carlsbad-California-United-States-of-America/Product-Developer_R-027217-3 2026-11-29
 Workday:/job/Chicago-IL/Senior-ServiceNow-Platform-Engineer_R10438-1 2026-11-29
 Workday:/job/Cincinnati-OH-USA/CUBE-API-Senior-Developer_R9886-1 2026-12-01

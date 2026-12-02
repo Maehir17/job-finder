@@ -330,6 +330,7 @@ Workday:/job/Minneapolis-Minnesota/Cloud-Engineer_R26_4393-1 2026-11-30
 Workday:/job/NYC-1285/Payment-Platform-Implementation-Engineer_R7377-1 2026-11-30
 Workday:/job/Peachtree-Corners-GA-United-States/Software-Engineer_JR_055928-1 2026-12-01
 Workday:/job/Remote---Texas/Human-Health-Data-Scientist-Radiation-Epidemiologist_R-100856-1 2026-11-27
+Workday:/job/Remote/AI-Developer_R12673-1 2026-12-02
 Workday:/job/Reno-NV/Associate-Software-Engineer_R322882-1 2026-11-27
 Workday:/job/Reston-VA/Salesforce-Developer--Remote_R2603890-1 2026-11-30
 Workday:/job/SLU-Saint-Louis-MO/Web-Application-Developer--Hybrid-_2026-10148 2026-12-01
@@ -393,6 +394,7 @@ ash:4818e130-b7b2-41bf-a7e8-38904ac7e960 2026-11-29
 ash:491d67c4-b877-4ddc-895a-496eed6777ed 2026-11-28
 ash:4a6b5eb2-4720-4ec8-8d7d-4ae0f7bbe2cc 2026-12-02
 ash:4c48d0d7-65be-40b9-a394-be0a8df955fa 2026-12-02
+ash:4c9f8f00-0caf-4927-80da-02a3e53cb0cd 2026-12-02
 ash:4d0a056a-2792-457a-b676-a874d2a7e846 2026-11-30
 ash:4f2d9849-ad00-48d5-a22f-0cb943723999 2026-12-02
 ash:508534c6-ec5e-4b50-9d84-84d812102853 2026-11-29
@@ -610,6 +612,7 @@ gh:8209319003 2026-11-30
 gh:8209363003 2026-11-30
 gh:8209761003 2026-11-25
 gh:8214109003 2026-12-02
+gh:8221921003 2026-12-02
 gh:8314058 2026-11-29
 gh:8334849 2026-12-02
 gh:8355577 2026-12-02
@@ -934,6 +937,7 @@ vanshb03:9dde8c27-95aa-4130-9fba-bb0b7d56c9e4 2026-12-01
 vanshb03:9decabab-5ff3-450e-b586-0f57dd9b24e0 2026-12-01
 vanshb03:9e438b62-934a-4219-8076-925ced270548 2026-12-01
 vanshb03:9e6e9b0f-64c3-4f37-b21f-900c2adf61bd 2026-12-02
+vanshb03:9fce50db-0add-4516-b27f-373e87c0a314 2026-12-02
 vanshb03:a041c2c8-866f-478d-bc41-e4f3ab4aefea 2026-12-01
 vanshb03:a2de12bd-a675-4643-92f1-1cca635a66b6 2026-12-01
 vanshb03:a5d92689-990e-48c3-afef-e70f4c02e2b1 2026-11-29

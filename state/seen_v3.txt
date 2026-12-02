@@ -353,6 +353,7 @@ Workday:/job/Ft-Collins-Colorado-United-States-of-America/Systems-Software-Engin
 Workday:/job/Illinois/Advanced-Security-Engineer---Adaptive-Security_26-0560 2026-12-01
 Workday:/job/Illinois/Advanced-Software-Engineer_26-0320 2026-12-01
 Workday:/job/Jackson-MS/Data-Scientist---MIND-Center-Clinical-Research_R00054453-1 2026-12-02
+Workday:/job/Langley-AFB-VA/Data-Scientist_R0254141-1 2026-12-02
 Workday:/job/Malvern-PA/Cloud-Security-Engineer--Specialist_184397-1 2026-12-01
 Workday:/job/Minneapolis-Minnesota/Cloud-Engineer_R26_4393-1 2026-11-30
 Workday:/job/NYC-1285/Payment-Platform-Implementation-Engineer_R7377-1 2026-12-02
@@ -1108,6 +1109,7 @@ wd:jr11219 2026-12-02
 wd:jr114516 2026-12-02
 wd:jr141551 2026-12-02
 wd:jr14340 2026-11-30
+wd:jr2026001479 2026-12-02
 wd:jr2026527678 2026-11-27
 wd:jr2026527679 2026-11-26
 wd:jr2030928 2026-12-02
@@ -1140,6 +1142,9 @@ wd:r0176222 2026-11-29
 wd:r0249560 2026-12-02
 wd:r0251120 2026-12-02
 wd:r0252701 2026-12-01
+wd:r0253996 2026-12-02
+wd:r0254002 2026-12-02
+wd:r0254006 2026-12-02
 wd:r0254289 2026-11-25
 wd:r0254296 2026-11-27
 wd:r0254400 2026-11-29

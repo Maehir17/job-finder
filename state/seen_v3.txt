@@ -425,7 +425,7 @@ Workday:/job/USA---Herndon-VA/Java-Software-Engineer--Associate-Experienced-_JR2
 Workday:/job/USA---Richardson-TX/Real-Time-Software-Engineer---Simulation--Associate-or-Experienced-_JR2026530798-1 2026-11-30
 Workday:/job/USA---Saint-Charles-MO/Experienced-Configuration---Data-Management-Engineer_JR2026522068-1 2026-11-30
 Workday:/job/USA-OH-Cincinnati/Software-Support-Engineer_R0098542-2 2026-11-30
-Workday:/job/USA-OH-Columbus/Software-Engineer---Identity---Access-Management_JR0157497-1 2026-12-02
+Workday:/job/USA-OH-Columbus/Software-Engineer---Identity---Access-Management_JR0157497-1 2026-12-03
 Workday:/job/USA-VA-Falls-Church/Cloud-DevOps-Engineer_RQ233132-1 2026-12-01
 Workday:/job/University-of-Nevada-Reno---Main-Campus/Multimedia-Programmer--Libraries_R0154403-1 2026-12-02
 Workday:/job/Wright-Patterson-AFB-OH/Software-Engineer_124607-1 2026-12-03
@@ -1198,6 +1198,7 @@ wd:jr003191 2026-12-01
 wd:jr0033471 2026-11-29
 wd:jr10016029 2026-12-02
 wd:jr10016033 2026-12-02
+wd:jr101117 2026-12-03
 wd:jr101279 2026-12-03
 wd:jr102285 2026-11-30
 wd:jr102286 2026-11-30
@@ -1233,6 +1234,7 @@ wd:r-100693 2026-11-30
 wd:r-100810 2026-12-01
 wd:r-436474 2026-11-30
 wd:r-501346 2026-12-03
+wd:r-97300 2026-12-03
 wd:r0001377 2026-11-28
 wd:r0023329 2026-12-03
 wd:r0023331 2026-12-03

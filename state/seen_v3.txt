@@ -412,7 +412,9 @@ Workday:/job/Jackson-MS/Data-Scientist---MIND-Center-Clinical-Research_R00054453
 Workday:/job/Langley-AFB-VA/Data-Scientist_R0254141-1 2026-12-02
 Workday:/job/Malvern-PA/Cloud-Security-Engineer--Specialist_184397-1 2026-12-01
 Workday:/job/Malvern-PA/Data-Engineer_183239-1 2026-12-03
+Workday:/job/Malvern-PA/Quantitative-Model-Developer--Specialist_182994-1 2026-12-03
 Workday:/job/Massachusetts/Business-Development-Representative--Application-Security-_R0350410-1 2026-12-03
+Workday:/job/Midland-MI-USA/Software-Engineer_R2069649-1 2026-12-03
 Workday:/job/Minneapolis-Minnesota/Cloud-Engineer_R26_4393-1 2026-11-30
 Workday:/job/NYC-1285/Payment-Platform-Implementation-Engineer_R7377-1 2026-12-02
 Workday:/job/Peachtree-Corners-GA-United-States/Software-Engineer_JR_055928-1 2026-12-01
@@ -440,6 +442,7 @@ Workday:/job/USA-OH-Cincinnati/Software-Support-Engineer_R0098542-2 2026-11-30
 Workday:/job/USA-OH-Columbus/Software-Engineer---Identity---Access-Management_JR0157497-1 2026-12-03
 Workday:/job/USA-VA-Falls-Church/Cloud-DevOps-Engineer_RQ233132-1 2026-12-01
 Workday:/job/University-of-Nevada-Reno---Main-Campus/Multimedia-Programmer--Libraries_R0154403-1 2026-12-03
+Workday:/job/Waltham-MA/AI-Engineer-I_R-971 2026-12-03
 Workday:/job/Wright-Patterson-AFB-OH/Software-Engineer_124607-1 2026-12-03
 ash:0081a0a9-e34a-4932-bf55-f6737a17b46a 2026-11-25
 ash:02ca6e34-9827-4183-b05c-b73d06038640 2026-11-30
@@ -463,6 +466,7 @@ ash:1327d083-c932-4aed-aadc-57586521ee60 2026-12-03
 ash:135405b4-f27a-42ef-8206-89caef240496 2026-11-29
 ash:153c509a-3507-412f-bbe8-6c8649354905 2026-12-03
 ash:1646dcb9-ed6d-468f-a2a6-c088fe92e48e 2026-12-03
+ash:17338911-9313-4146-90f5-abd9fa5a17b0 2026-12-03
 ash:1862042f-2773-4b07-a38a-5228e942ace8 2026-12-03
 ash:192008b1-8041-441c-9182-ef90e03531af 2026-11-28
 ash:1af2996f-046c-466f-bf35-4b13da116af4 2026-12-03
@@ -859,6 +863,7 @@ gh:8957063002 2026-12-03
 gh:8957280002 2026-12-03
 gh:8957282002 2026-12-03
 gh:8957284002 2026-12-03
+gh:8957643002 2026-12-03
 gh:8957969002 2026-12-03
 gh:8957980002 2026-12-03
 gh:8958004002 2026-12-03
@@ -1312,6 +1317,7 @@ wd:r0254647 2026-12-03
 wd:r08915 2026-11-29
 wd:r10262843 2026-12-03
 wd:r105903 2026-12-03
+wd:r107793 2026-12-03
 wd:r108372 2026-12-03
 wd:r1136803 2026-11-26
 wd:r141445 2026-11-28

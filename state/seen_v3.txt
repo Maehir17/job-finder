@@ -187,6 +187,7 @@ Keugene11:eightfold-apply.careers.microsoft.com-1970393556972217 2026-12-04
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557045558 2026-12-04
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557073425 2026-12-01
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557075456 2026-11-27
+Keugene11:eightfold-apply.careers.microsoft.com-1970393557113257 2026-12-04
 Keugene11:eightfold-lockheedmartin-996476521448 2026-12-04
 Keugene11:eightfold-lockheedmartin-996476614776 2026-12-04
 Keugene11:eightfold-lockheedmartin-996476941037 2026-12-04
@@ -207,6 +208,7 @@ Keugene11:eightfold-lockheedmartin-996478126701 2026-11-28
 Keugene11:eightfold-lockheedmartin-996478246659 2026-12-04
 Keugene11:eightfold-lockheedmartin-996478257782 2026-12-04
 Keugene11:eightfold-lockheedmartin-996478279706 2026-12-04
+Keugene11:eightfold-lockheedmartin-996478285876 2026-12-04
 Keugene11:eightfold-paypal-274923791064 2026-12-04
 Keugene11:eightfold-qualcomm-446722230518 2026-11-26
 Keugene11:eightfold-qualcomm-446722449905 2026-12-04
@@ -214,6 +216,8 @@ Keugene11:external--0465505f-4e77-4a73-ac70-00d3069cce3f 2026-11-25
 Keugene11:external--08abb7cd-e955-459b-845d-51bc3b6726fe 2026-11-28
 Keugene11:external--13259da7-f6c2-464e-8a37-950bc47ad4d3 2026-12-04
 Keugene11:external--16c2d7a3-1fe5-4717-afa8-6f92a77428c4 2026-12-02
+Keugene11:external--216d218c-5382-4100-8109-8dce34044642 2026-12-04
+Keugene11:external--243a6652-1866-46ac-8e2e-1d9ce0acb1c1 2026-12-04
 Keugene11:external--2826d282-8f4d-4136-ac55-8b63c5942327 2026-11-25
 Keugene11:external--28aae0c2-d80b-44a5-a6a7-7ecabb7e51af 2026-11-25
 Keugene11:external--2a4fc5cd-3165-402d-a00e-640f1d8031f4 2026-12-04
@@ -225,6 +229,7 @@ Keugene11:external--419a0a33-b552-4692-82c7-d3806143183d 2026-11-25
 Keugene11:external--4c7913ef-eae2-41a0-99be-27f42e791a56 2026-12-04
 Keugene11:external--5b7a91e8-86e8-400b-98fc-90a9793ab6e4 2026-11-28
 Keugene11:external--5c11634c-c341-460d-aba4-a17d702ed50a 2026-11-29
+Keugene11:external--5cf6a2cd-9809-4187-89d7-3fe3471e592d 2026-12-04
 Keugene11:external--60f62ecc-1d9d-4e4c-87e1-9a10484f7ca7 2026-11-26
 Keugene11:external--69114fcd-d06a-428b-b407-6370b353d25a 2026-11-28
 Keugene11:external--72fab0a8-114e-4990-8287-969e18eca449 2026-12-04
@@ -265,7 +270,9 @@ Keugene11:icims-careers-powerschool.icims.com-53182 2026-12-04
 Keugene11:icims-datasciencecareers-analysisgroup.icims.com-3023 2026-12-04
 Keugene11:jibe-careers.garmin.com-19953 2026-11-29
 Keugene11:jibe-careers.garmin.com-21486 2026-11-25
+Keugene11:jibe-careers.garmin.com-23237 2026-12-04
 Keugene11:jibe-careers.jhuapl.edu-59653 2026-12-04
+Keugene11:jibe-jobs.incommpayments.com-22566 2026-12-04
 Keugene11:jibe-jobs.keysight.com-56742 2026-11-28
 Keugene11:jibe-peraton.jibeapply.com-178214 2026-11-30
 Keugene11:jibe-se.jibeapply.com-141336 2026-12-04
@@ -277,8 +284,11 @@ Keugene11:oracle-hdjq.fa.us2.oraclecloud.com|cx_1-26014464 2026-12-04
 Keugene11:oracle-icfcjb.fa.ocs.oraclecloud.com|aerospace-129960 2026-12-04
 Keugene11:oracle-jpmc.fa.oraclecloud.com|cx_1001-210800132 2026-11-29
 Keugene11:oracle-jpmc.fa.oraclecloud.com|cx_1001-210803021 2026-11-29
+Keugene11:rippling-marcus-thomas-careers-59d4c6f9-0547-4c73-9832-2e467f01ff92 2026-12-04
 Keugene11:rippling-saliense-4bc9e33f-5579-4138-9294-17b43e37d8b4 2026-11-28
 Keugene11:workable-coldquanta-f1497f18f3 2026-12-04
+Keugene11:workable-datavisor-jobs-26662d53c4 2026-12-04
+Keugene11:workable-dsn-3dcc791fce 2026-12-04
 Keugene11:workable-hirehawk-e300ae4f78 2026-12-02
 Keugene11:workable-monarch-quantum-a4277c493d 2026-12-04
 Keugene11:workable-neurohire-dot-a-i-c81e83eefa 2026-12-02
@@ -291,6 +301,7 @@ Keugene11:workable-raydar-9ffe64caed 2026-12-02
 Keugene11:workable-serko-ltd-2bd3d4f4de 2026-11-29
 Keugene11:workday-cae|career-124607-1 2026-12-04
 Keugene11:workday-intuitive|irtc_careers-2627-168 2026-12-04
+Keugene11:workday-leidos|external-r-00198147-1 2026-12-04
 Keugene11:workday-ms|private-pt-jr047262 2026-12-04
 Keugene11:workday-snc|snc_external_career_site-r0031452-1 2026-11-28
 RemoteOK:1138104 2026-11-28
@@ -686,6 +697,7 @@ gh:4732674006 2026-12-04
 gh:4732858006 2026-12-04
 gh:4732870006 2026-12-04
 gh:4732874006 2026-12-04
+gh:4733502006 2026-12-04
 gh:4733652006 2026-12-04
 gh:4733724006 2026-12-04
 gh:4751594005 2026-12-04
@@ -706,6 +718,7 @@ gh:5309279007 2026-11-30
 gh:5309700007 2026-12-04
 gh:5309839007 2026-11-28
 gh:5310840007 2026-12-04
+gh:5312170007 2026-12-04
 gh:5312353007 2026-12-04
 gh:5315943007 2026-12-04
 gh:5462966008 2026-11-25
@@ -730,6 +743,7 @@ gh:5497900008 2026-12-04
 gh:5497946008 2026-12-04
 gh:5497984008 2026-12-04
 gh:5497991008 2026-12-04
+gh:5498951008 2026-12-04
 gh:5500974008 2026-12-04
 gh:5500979008 2026-12-04
 gh:6150691004 2026-12-04
@@ -738,6 +752,7 @@ gh:6231582004 2026-11-28
 gh:6233040004 2026-11-26
 gh:6233043004 2026-11-26
 gh:6240736004 2026-12-02
+gh:6240939004 2026-12-04
 gh:6240950004 2026-12-04
 gh:6242244004 2026-12-03
 gh:6242246004 2026-12-03
@@ -967,6 +982,7 @@ lv:ced2c220-6b5c-4e74-8e06-37d50985097c 2026-12-04
 lv:e8bfc01c-620c-4b6a-b3f8-cd275228db06 2026-12-04
 lv:ec23ff58-f29a-4706-b73d-0874a5f924de 2026-12-04
 lv:edddfc49-895d-4ff0-9dcd-2c02c80ee425 2026-12-04
+lv:efea385b-ccc1-4f07-b0be-0e9c82bd7b07 2026-12-04
 sr:3743990016985946 2026-11-25
 sr:3743990017034256 2026-11-27
 sr:3743990017041296 2026-11-28

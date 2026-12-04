@@ -499,9 +499,9 @@ Workday:/job/Farmington-Connecticut/CMM-Programmer_R-10474-1 2026-12-04
 Workday:/job/Fort-Meade-MD/Cloud-Software-Engineer_R0238011-1 2026-12-01
 Workday:/job/Fort-Wayne-IN/Data-Scientist_REQ811 2026-11-30
 Workday:/job/Ft-Collins-Colorado-United-States-of-America/Systems-Software-Engineer_1214909-2 2026-12-01
-Workday:/job/Illinois/Advanced-AI-Engineer_26-0536 2026-12-03
-Workday:/job/Illinois/Advanced-Security-Engineer---Adaptive-Security_26-0560 2026-12-03
-Workday:/job/Illinois/Advanced-Software-Engineer_26-0320 2026-12-03
+Workday:/job/Illinois/Advanced-AI-Engineer_26-0536 2026-12-04
+Workday:/job/Illinois/Advanced-Security-Engineer---Adaptive-Security_26-0560 2026-12-04
+Workday:/job/Illinois/Advanced-Software-Engineer_26-0320 2026-12-04
 Workday:/job/Jackson-MS/Data-Scientist---MIND-Center-Clinical-Research_R00054453-1 2026-12-03
 Workday:/job/Langley-AFB-VA/Data-Scientist_R0254141-1 2026-12-02
 Workday:/job/Malvern-PA/Cloud-Security-Engineer--Specialist_184397-1 2026-12-01
@@ -541,6 +541,7 @@ Workday:/job/USA-OH-Columbus/Software-Engineer---Identity---Access-Management_JR
 Workday:/job/USA-VA-Falls-Church/Cloud-DevOps-Engineer_RQ233132-1 2026-12-01
 Workday:/job/University-of-Nevada-Reno---Main-Campus/Multimedia-Programmer--Libraries_R0154403-1 2026-12-03
 Workday:/job/Waltham-MA/AI-Engineer-I_R-971 2026-12-04
+Workday:/job/Westminster-CO/Backend-Developer--Discovery-API_R24554-1 2026-12-04
 Workday:/job/Wright-Patterson-AFB-OH/Software-Engineer_124607-1 2026-12-03
 ash:0081a0a9-e34a-4932-bf55-f6737a17b46a 2026-11-25
 ash:02ca6e34-9827-4183-b05c-b73d06038640 2026-11-30

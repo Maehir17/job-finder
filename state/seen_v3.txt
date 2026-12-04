@@ -320,6 +320,7 @@ Simplify:15343a9f-8596-4e85-8334-745e019dad63 2026-12-04
 Simplify:16c2d7a3-1fe5-4717-afa8-6f92a77428c4 2026-12-04
 Simplify:188a38a1-4785-459b-a478-891d98adf1d6 2026-12-04
 Simplify:1ce6ada2-5aa1-4d38-be28-f8fe2df04845 2026-12-04
+Simplify:1e678e0a-5028-43fe-81fe-6e7dd5546922 2026-12-04
 Simplify:1ebb8945-a47e-48a3-a181-d6bc174efd7d 2026-12-04
 Simplify:216d218c-5382-4100-8109-8dce34044642 2026-12-04
 Simplify:21f8170a-4827-455a-adc2-63d5abc8f4b1 2026-12-04
@@ -452,6 +453,7 @@ Workday:/job/SLU-Saint-Louis-MO/Web-Application-Developer--Hybrid-_2026-10148 20
 Workday:/job/San-Diego-CA-United-States/Software-Engineer_JR_052274-1 2026-12-03
 Workday:/job/San-Diego-CA/Cloud-Security-Engineer_REQ_0000084154-2 2026-12-01
 Workday:/job/South-San-Francisco/Computational---Applied-AI---Scientist_202611-129355 2026-11-30
+Workday:/job/Taylor-TX/Applied-AI-Engineer_R2497-1 2026-12-04
 Workday:/job/US---Austin-TX/Data-Engineer_REF090714W-1 2026-12-01
 Workday:/job/US---California/Forward-Deployed-AI-Engineer_R0019158-1 2026-12-03
 Workday:/job/US---Texas---Austin/Forward-Deployed-AI-Engineer_R0019158-1 2026-11-30
@@ -1277,8 +1279,8 @@ wd:84662 2026-12-01
 wd:hr102604 2026-12-03
 wd:j-00357114 2026-12-04
 wd:jr-0002406 2026-11-30
-wd:jr-0110471 2026-12-03
-wd:jr-0110475 2026-12-03
+wd:jr-0110471 2026-12-04
+wd:jr-0110475 2026-12-04
 wd:jr-025145 2026-12-01
 wd:jr-026778 2026-12-04
 wd:jr-026780 2026-12-04
@@ -1337,7 +1339,7 @@ wd:r-52187 2026-12-04
 wd:r-97300 2026-12-04
 wd:r0001377 2026-11-28
 wd:r0023329 2026-12-03
-wd:r0023331 2026-12-03
+wd:r0023331 2026-12-04
 wd:r0031455 2026-11-28
 wd:r0033083 2026-11-28
 wd:r003501 2026-12-04
@@ -1396,7 +1398,7 @@ wd:r2227 2026-11-30
 wd:r2232 2026-12-04
 wd:r2261 2026-12-03
 wd:r2262 2026-12-03
-wd:r23274 2026-12-03
+wd:r23274 2026-12-04
 wd:r23394 2026-12-03
 wd:r23435 2026-12-03
 wd:r24766 2026-12-04
@@ -1429,6 +1431,7 @@ wd:r90814 2026-11-30
 wd:r91572 2026-11-26
 wd:r9809 2026-11-30
 wd:rc6650 2026-12-04
+wd:req-0000136936 2026-12-04
 wd:req20261087 2026-11-30
 wd:rq118067 2026-11-26
 wd:wd227847 2026-12-01

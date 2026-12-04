@@ -333,6 +333,7 @@ Keugene11:workday-intuitive|irtc_careers-2627-168 2026-12-04
 Keugene11:workday-leidos|external-r-00198147-1 2026-12-04
 Keugene11:workday-ms|private-pt-jr047262 2026-12-04
 Keugene11:workday-snc|snc_external_career_site-r0031452-1 2026-11-28
+Recruitee:2856151 2026-12-04
 RemoteOK:1138104 2026-11-28
 RemoteOK:1138185 2026-12-01
 RemoteOK:1138451 2026-12-04
@@ -1337,7 +1338,7 @@ wd:jr1045977 2026-12-02
 wd:jr106399 2026-12-02
 wd:jr106400 2026-12-01
 wd:jr106835 2026-12-03
-wd:jr107241 2026-12-03
+wd:jr107241 2026-12-04
 wd:jr11219 2026-12-04
 wd:jr114516 2026-12-04
 wd:jr121826 2026-12-04

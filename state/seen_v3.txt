@@ -219,6 +219,14 @@ Adzuna:5989614370 2026-12-04
 Adzuna:5989630113 2026-12-04
 Adzuna:5989636771 2026-12-04
 Adzuna:5989647962 2026-12-04
+Adzuna:5989782510 2026-12-04
+Adzuna:5989782511 2026-12-04
+Adzuna:5989786621 2026-12-04
+Adzuna:5989787037 2026-12-04
+Adzuna:5989789347 2026-12-04
+Adzuna:5989794198 2026-12-04
+Adzuna:5989804791 2026-12-04
+Adzuna:5989811147 2026-12-04
 Keugene11:amazon-amazon-10607758 2026-11-26
 Keugene11:apple-apple-200695350-3543 2026-12-02
 Keugene11:eightfold-apply.careers.microsoft.com-1970393556972217 2026-12-04
@@ -451,6 +459,7 @@ Simplify:f40b30d4-bec6-411a-88e9-7307cfbd07f8 2026-12-02
 Simplify:f7c334e4-cf93-44b4-a838-64e47a83f8c1 2026-11-25
 Simplify:f8dff735-83eb-4c12-bafc-e9568cf30001 2026-12-04
 Simplify:fc96342b-9d7c-4f3f-a93e-70d935ac86b4 2026-12-02
+WeWorkRemotely:https://weworkremotely.com/remote-jobs/climavision-data-platform-engineer 2026-12-04
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/general-dynamics-information-technology-servicenow-developer 2026-11-27
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/oddball-data-engineer 2026-11-27
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/one-applied-scientist-foundation-models 2026-12-02
@@ -461,7 +470,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-02
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-02
 Workday:/job/Arden---North-Carolina---USA/Software-Support-Engineer_R2026-4562 2026-12-02
-Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-02
+Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-04
 Workday:/job/Boston-MA-Main-Campus/Data-Scientist_R143534-1 2026-12-04
 Workday:/job/Carlsbad-California-United-States-of-America/Product-Developer_R-027217-3 2026-11-29
 Workday:/job/Chicago-IL/Platform-Developer-I--Business-Applications_R11317-1 2026-12-04
@@ -770,6 +779,7 @@ gh:5311682007 2026-12-04
 gh:5312170007 2026-12-04
 gh:5312353007 2026-12-04
 gh:5315943007 2026-12-04
+gh:5317112007 2026-12-04
 gh:5462966008 2026-11-25
 gh:5462972008 2026-11-26
 gh:5468374008 2026-11-29

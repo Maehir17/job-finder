@@ -219,15 +219,15 @@ Adzuna:5989614370 2026-12-05
 Adzuna:5989630113 2026-12-05
 Adzuna:5989636771 2026-12-05
 Adzuna:5989647962 2026-12-05
-Adzuna:5989782510 2026-12-04
+Adzuna:5989782510 2026-12-05
 Adzuna:5989782511 2026-12-05
 Adzuna:5989786621 2026-12-05
 Adzuna:5989787037 2026-12-05
-Adzuna:5989789347 2026-12-04
+Adzuna:5989789347 2026-12-05
 Adzuna:5989794198 2026-12-04
 Adzuna:5989804791 2026-12-05
 Adzuna:5989811147 2026-12-04
-Adzuna:5989814973 2026-12-04
+Adzuna:5989814973 2026-12-05
 Adzuna:5989816127 2026-12-05
 Adzuna:5989816904 2026-12-04
 Adzuna:5989819346 2026-12-05
@@ -249,6 +249,9 @@ Adzuna:5990052502 2026-12-05
 Adzuna:5990052883 2026-12-05
 Adzuna:5990053136 2026-12-05
 Adzuna:5990286605 2026-12-05
+Adzuna:5990501540 2026-12-05
+Adzuna:5990513214 2026-12-05
+Adzuna:5990514123 2026-12-05
 Keugene11:amazon-amazon-10607758 2026-11-26
 Keugene11:apple-apple-200695350-3543 2026-12-02
 Keugene11:eightfold-apply.careers.microsoft.com-1970393556972217 2026-12-04
@@ -556,7 +559,7 @@ Workday:/job/USA---Herndon-VA/Java-Software-Engineer--Associate-Experienced-_JR2
 Workday:/job/USA---Richardson-TX/Real-Time-Software-Engineer---Simulation--Associate-or-Experienced-_JR2026530798-1 2026-11-30
 Workday:/job/USA---Saint-Charles-MO/Experienced-Configuration---Data-Management-Engineer_JR2026522068-1 2026-11-30
 Workday:/job/USA-OH-Cincinnati/Software-Support-Engineer_R0098542-2 2026-12-04
-Workday:/job/USA-OH-Columbus/Software-Engineer---Identity---Access-Management_JR0157497-1 2026-12-04
+Workday:/job/USA-OH-Columbus/Software-Engineer---Identity---Access-Management_JR0157497-1 2026-12-05
 Workday:/job/USA-VA-Falls-Church/Cloud-DevOps-Engineer_RQ233132-1 2026-12-05
 Workday:/job/University-of-Nevada-Reno---Main-Campus/Multimedia-Programmer--Libraries_R0154403-1 2026-12-03
 Workday:/job/Waltham-MA/AI-Engineer-I_R-971 2026-12-04

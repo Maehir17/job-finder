@@ -513,7 +513,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/sitecare-wordpress-develop
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/vetsez-junior-appian-integration-developer-remote-opportunity 2026-12-02
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-engineer 2026-12-05
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-05
-Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-02
+Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-05
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-05
 Workday:/job/Arden---North-Carolina---USA/Software-Support-Engineer_R2026-4562 2026-12-05
 Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-05
@@ -1506,6 +1506,8 @@ wd:r0023331 2026-12-04
 wd:r0031455 2026-11-28
 wd:r0033083 2026-11-28
 wd:r003501 2026-12-05
+wd:r0039915 2026-12-05
+wd:r0039916 2026-12-05
 wd:r0049300 2026-12-02
 wd:r0076323 2026-12-02
 wd:r0077597 2026-12-04

@@ -526,6 +526,7 @@ Workday:/job/Illinois/Advanced-Security-Engineer---Adaptive-Security_26-0560 202
 Workday:/job/Illinois/Advanced-Software-Engineer_26-0320 2026-12-05
 Workday:/job/Jackson-MS/Data-Scientist---MIND-Center-Clinical-Research_R00054453-1 2026-12-03
 Workday:/job/Langley-AFB-VA/Data-Scientist_R0254141-1 2026-12-02
+Workday:/job/Lincoln-NE/Applications-Developer_JR2026-00030953-1 2026-12-05
 Workday:/job/Malvern-PA/Cloud-Security-Engineer--Specialist_184397-1 2026-12-01
 Workday:/job/Malvern-PA/Data-Engineer_183239-1 2026-12-03
 Workday:/job/Malvern-PA/Quantitative-Model-Developer--Specialist_182994-1 2026-12-04

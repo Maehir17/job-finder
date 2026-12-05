@@ -253,6 +253,7 @@ Adzuna:5990286605 2026-12-05
 Adzuna:5990501540 2026-12-05
 Adzuna:5990513214 2026-12-05
 Adzuna:5990514123 2026-12-05
+Adzuna:5990516926 2026-12-05
 Adzuna:5990693153 2026-12-05
 Adzuna:5990693338 2026-12-05
 Keugene11:amazon-amazon-10607758 2026-11-26
@@ -262,6 +263,7 @@ Keugene11:eightfold-apply.careers.microsoft.com-1970393557045558 2026-12-05
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557073425 2026-12-01
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557075456 2026-11-27
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557113257 2026-12-05
+Keugene11:eightfold-apply.careers.microsoft.com-1970393557113844 2026-12-05
 Keugene11:eightfold-lockheedmartin-996476521448 2026-12-05
 Keugene11:eightfold-lockheedmartin-996476614776 2026-12-05
 Keugene11:eightfold-lockheedmartin-996476941037 2026-12-05
@@ -294,13 +296,14 @@ Keugene11:external--216d218c-5382-4100-8109-8dce34044642 2026-12-05
 Keugene11:external--243a6652-1866-46ac-8e2e-1d9ce0acb1c1 2026-12-05
 Keugene11:external--2826d282-8f4d-4136-ac55-8b63c5942327 2026-11-25
 Keugene11:external--28aae0c2-d80b-44a5-a6a7-7ecabb7e51af 2026-11-25
-Keugene11:external--2a4fc5cd-3165-402d-a00e-640f1d8031f4 2026-12-04
+Keugene11:external--2a4fc5cd-3165-402d-a00e-640f1d8031f4 2026-12-05
 Keugene11:external--2c8b5a58-c9ab-4efb-be82-8047d25e6570 2026-11-29
 Keugene11:external--36d43e73-83bc-4aec-aebe-320a32e3e033 2026-11-25
 Keugene11:external--3b40bb90-ae9c-4d47-ac95-d8dd6c416a99 2026-11-25
 Keugene11:external--4006027f-3be8-442a-8529-8299edff8f47 2026-11-25
 Keugene11:external--419a0a33-b552-4692-82c7-d3806143183d 2026-11-25
 Keugene11:external--4c7913ef-eae2-41a0-99be-27f42e791a56 2026-12-05
+Keugene11:external--4ddd3857-d361-49d5-8681-942b34a1fbb4 2026-12-05
 Keugene11:external--55c81698-7c96-4416-a407-d50dd5bc93fb 2026-12-05
 Keugene11:external--5b7a91e8-86e8-400b-98fc-90a9793ab6e4 2026-11-28
 Keugene11:external--5c11634c-c341-460d-aba4-a17d702ed50a 2026-11-29
@@ -344,6 +347,7 @@ Keugene11:icims-careers-cotiviti.icims.com-20757 2026-12-04
 Keugene11:icims-careers-peraton.icims.com-178214 2026-11-30
 Keugene11:icims-careers-powerschool.icims.com-53182 2026-12-05
 Keugene11:icims-datasciencecareers-analysisgroup.icims.com-3023 2026-12-05
+Keugene11:icims-jobs-vincir.icims.com-12637 2026-12-05
 Keugene11:jibe-careers.garmin.com-19953 2026-11-29
 Keugene11:jibe-careers.garmin.com-21486 2026-11-25
 Keugene11:jibe-careers.garmin.com-23237 2026-12-05
@@ -377,6 +381,7 @@ Keugene11:workable-raydar-8e5bb47f1a 2026-12-05
 Keugene11:workable-raydar-9ffe64caed 2026-12-02
 Keugene11:workable-raydar-e6c88de2d5 2026-12-05
 Keugene11:workable-serko-ltd-2bd3d4f4de 2026-11-29
+Keugene11:workday-amat|external-r2635328-1 2026-12-05
 Keugene11:workday-cae|career-124607-1 2026-12-05
 Keugene11:workday-intuitive|irtc_careers-2627-168 2026-12-05
 Keugene11:workday-leidos|external-r-00198147-1 2026-12-04

@@ -356,6 +356,7 @@ Keugene11:external--c02e9825-8b2c-416f-be37-b45081975537 2026-11-25
 Keugene11:external--c5e70d7d-27e5-4a31-8461-7071143a1fad 2026-12-05
 Keugene11:external--c9344731-46ee-48eb-bbf4-b01acf1ad7f1 2026-11-25
 Keugene11:external--d1793677-6679-4021-a52b-75b87bbb2676 2026-11-30
+Keugene11:external--d3b1b57b-fec7-4885-88e4-b966925bde6e 2026-12-05
 Keugene11:external--d92ade5b-88f7-47df-9f1f-ba50026faa6b 2026-12-05
 Keugene11:external--db05776a-2628-4410-af1f-982cb5c9fb72 2026-11-25
 Keugene11:external--e6cacc81-542e-4bda-8cb8-94e57cda058b 2026-12-01
@@ -413,6 +414,7 @@ Keugene11:workday-cae|career-124607-1 2026-12-05
 Keugene11:workday-intuitive|irtc_careers-2627-168 2026-12-05
 Keugene11:workday-leidos|external-r-00198147-1 2026-12-04
 Keugene11:workday-ms|private-pt-jr047262 2026-12-05
+Keugene11:workday-pae|amentum_careers-r0174735-3 2026-12-05
 Keugene11:workday-snc|snc_external_career_site-r0031452-1 2026-11-28
 Recruitee:2856151 2026-12-05
 RemoteOK:1138104 2026-11-28
@@ -1640,7 +1642,8 @@ wd:r91572 2026-11-26
 wd:r9809 2026-11-30
 wd:rc6650 2026-12-05
 wd:req-0000136936 2026-12-04
-wd:req-13097 2026-12-04
+wd:req-13097 2026-12-05
+wd:req-13137 2026-12-05
 wd:req102244 2026-12-05
 wd:req20261087 2026-11-30
 wd:rq118067 2026-11-26

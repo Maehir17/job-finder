@@ -499,12 +499,12 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/sitecare-wordpress-develop
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/vetsez-junior-appian-integration-developer-remote-opportunity 2026-12-02
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-engineer 2026-12-05
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-02
-Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-02
+Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-05
 Workday:/job/Arden---North-Carolina---USA/Software-Support-Engineer_R2026-4562 2026-12-02
 Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-04
 Workday:/job/Boston-MA-Main-Campus/Data-Scientist_R143534-1 2026-12-04
 Workday:/job/Carlsbad-California-United-States-of-America/Product-Developer_R-027217-3 2026-11-29
-Workday:/job/Chicago-IL/Platform-Developer-I--Business-Applications_R11317-1 2026-12-04
+Workday:/job/Chicago-IL/Platform-Developer-I--Business-Applications_R11317-1 2026-12-05
 Workday:/job/Chicago-IL/Senior-ServiceNow-Platform-Engineer_R10438-1 2026-11-29
 Workday:/job/Cincinnati-OH-USA/CUBE-API-Senior-Developer_R9886-1 2026-12-04
 Workday:/job/Client-Site---Alexandria-VA/Data-Scientist_JR2026001473-1 2026-11-30
@@ -514,9 +514,9 @@ Workday:/job/Fort-Meade-MD/Cloud-Software-Engineer_R0238011-1 2026-12-01
 Workday:/job/Fort-Wayne-IN/Data-Scientist_REQ811 2026-11-30
 Workday:/job/Ft-Collins-Colorado-United-States-of-America/Systems-Software-Engineer_1214909-2 2026-12-01
 Workday:/job/Huntsville-AL/Software-Engineer_2627-172 2026-12-04
-Workday:/job/Illinois/Advanced-AI-Engineer_26-0536 2026-12-04
-Workday:/job/Illinois/Advanced-Security-Engineer---Adaptive-Security_26-0560 2026-12-04
-Workday:/job/Illinois/Advanced-Software-Engineer_26-0320 2026-12-04
+Workday:/job/Illinois/Advanced-AI-Engineer_26-0536 2026-12-05
+Workday:/job/Illinois/Advanced-Security-Engineer---Adaptive-Security_26-0560 2026-12-05
+Workday:/job/Illinois/Advanced-Software-Engineer_26-0320 2026-12-05
 Workday:/job/Jackson-MS/Data-Scientist---MIND-Center-Clinical-Research_R00054453-1 2026-12-03
 Workday:/job/Langley-AFB-VA/Data-Scientist_R0254141-1 2026-12-02
 Workday:/job/Malvern-PA/Cloud-Security-Engineer--Specialist_184397-1 2026-12-01
@@ -524,7 +524,7 @@ Workday:/job/Malvern-PA/Data-Engineer_183239-1 2026-12-03
 Workday:/job/Malvern-PA/Quantitative-Model-Developer--Specialist_182994-1 2026-12-04
 Workday:/job/Massachusetts/Business-Development-Representative--Application-Security-_R0350410-1 2026-12-04
 Workday:/job/Midland-MI-USA/Software-Engineer_R2069649-1 2026-12-03
-Workday:/job/Milpitas-CA/AI-engineer_2642695-1 2026-12-04
+Workday:/job/Milpitas-CA/AI-engineer_2642695-1 2026-12-05
 Workday:/job/Minneapolis-Minnesota/Cloud-Engineer_R26_4393-1 2026-11-30
 Workday:/job/NYC-1285/Payment-Platform-Implementation-Engineer_R7377-1 2026-12-02
 Workday:/job/Peachtree-Corners-GA-United-States/Software-Engineer_JR_055928-1 2026-12-01
@@ -1429,7 +1429,7 @@ wd:jr003191 2026-12-01
 wd:jr0033471 2026-11-29
 wd:jr10016029 2026-12-02
 wd:jr10016033 2026-12-02
-wd:jr101117 2026-12-04
+wd:jr101117 2026-12-05
 wd:jr101279 2026-12-04
 wd:jr102285 2026-11-30
 wd:jr102286 2026-11-30

@@ -263,6 +263,13 @@ Adzuna:5991036534 2026-12-05
 Adzuna:5991043211 2026-12-05
 Adzuna:5991051282 2026-12-05
 Adzuna:5991061482 2026-12-05
+Adzuna:5991110352 2026-12-05
+Adzuna:5991121344 2026-12-05
+Adzuna:5991125543 2026-12-05
+Adzuna:5991126879 2026-12-05
+Adzuna:5991127133 2026-12-05
+Adzuna:5991134908 2026-12-05
+Adzuna:5991136476 2026-12-05
 Keugene11:amazon-amazon-10607758 2026-11-26
 Keugene11:apple-apple-200695350-3543 2026-12-02
 Keugene11:eightfold-apply.careers.microsoft.com-1970393556972217 2026-12-04
@@ -513,6 +520,7 @@ Simplify:fc96342b-9d7c-4f3f-a93e-70d935ac86b4 2026-12-02
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/climavision-data-platform-engineer 2026-12-05
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/climavision-data-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-05
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/general-dynamics-information-technology-servicenow-developer 2026-11-27
+WeWorkRemotely:https://weworkremotely.com/remote-jobs/miratech-middle-full-stack-engineer-react-java?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-05
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/oddball-data-engineer 2026-11-27
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/one-applied-scientist-foundation-models 2026-12-02
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer 2026-12-05

@@ -253,6 +253,8 @@ Adzuna:5990286605 2026-12-05
 Adzuna:5990501540 2026-12-05
 Adzuna:5990513214 2026-12-05
 Adzuna:5990514123 2026-12-05
+Adzuna:5990693153 2026-12-05
+Adzuna:5990693338 2026-12-05
 Keugene11:amazon-amazon-10607758 2026-11-26
 Keugene11:apple-apple-200695350-3543 2026-12-02
 Keugene11:eightfold-apply.careers.microsoft.com-1970393556972217 2026-12-04
@@ -531,6 +533,7 @@ Workday:/job/Lincoln-NE/Applications-Developer_JR2026-00030953-1 2026-12-05
 Workday:/job/Malvern-PA/Cloud-Security-Engineer--Specialist_184397-1 2026-12-01
 Workday:/job/Malvern-PA/Data-Engineer_183239-1 2026-12-03
 Workday:/job/Malvern-PA/Quantitative-Model-Developer--Specialist_182994-1 2026-12-04
+Workday:/job/Malvern-PA/Quantitative-Model-Developer_184478-1 2026-12-05
 Workday:/job/Massachusetts/Business-Development-Representative--Application-Security-_R0350410-1 2026-12-04
 Workday:/job/Midland-MI-USA/Software-Engineer_R2069649-1 2026-12-03
 Workday:/job/Milpitas-CA/AI-engineer_2642695-1 2026-12-05
@@ -919,6 +922,7 @@ gh:8435659 2026-12-05
 gh:8435728 2026-12-05
 gh:8439954 2026-12-05
 gh:8444460 2026-12-05
+gh:8448683 2026-12-05
 gh:8728737002 2026-12-05
 gh:8753321002 2026-12-05
 gh:8802854002 2026-12-05
@@ -1388,7 +1392,7 @@ wd:10332851 2026-11-30
 wd:10340846 2026-11-25
 wd:10340953 2026-12-05
 wd:14677 2026-12-05
-wd:15529 2026-12-04
+wd:15529 2026-12-05
 wd:19123 2026-12-05
 wd:2028719 2026-12-01
 wd:2030715 2026-12-01
@@ -1507,6 +1511,7 @@ wd:r0139483 2026-12-05
 wd:r0144180 2026-11-25
 wd:r0159248 2026-12-04
 wd:r016943 2026-12-02
+wd:r017198 2026-12-05
 wd:r017305 2026-12-04
 wd:r017338 2026-12-02
 wd:r0175096 2026-12-01

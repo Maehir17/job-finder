@@ -528,6 +528,8 @@ Workday:/job/Farmington-Connecticut/CMM-Programmer_R-10474-1 2026-12-05
 Workday:/job/Fort-Meade-MD/Cloud-Software-Engineer_R0238011-1 2026-12-01
 Workday:/job/Fort-Wayne-IN/Data-Scientist_REQ811 2026-11-30
 Workday:/job/Ft-Collins-Colorado-United-States-of-America/Systems-Software-Engineer_1214909-2 2026-12-01
+Workday:/job/Houston-United-States-of-America/Graphical-Software-Developer_JR101297-1 2026-12-05
+Workday:/job/Houston-United-States-of-America/Scientific-Software-Developer_JR101436-2 2026-12-05
 Workday:/job/Huntsville-AL/Software-Engineer_2627-172 2026-12-04
 Workday:/job/Illinois/Advanced-AI-Engineer_26-0536 2026-12-05
 Workday:/job/Illinois/Advanced-Security-Engineer---Adaptive-Security_26-0560 2026-12-05
@@ -1591,6 +1593,7 @@ wd:r34190 2026-11-30
 wd:r3450 2026-11-29
 wd:r345372 2026-11-28
 wd:r37528 2026-12-03
+wd:r37767 2026-12-05
 wd:r50362 2026-12-05
 wd:r55595 2026-11-29
 wd:r57476 2026-12-03

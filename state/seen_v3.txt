@@ -551,8 +551,8 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-06
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-05
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-06
-Workday:/job/Arden---North-Carolina---USA/Software-Support-Engineer_R2026-4562 2026-12-05
-Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-05
+Workday:/job/Arden---North-Carolina---USA/Software-Support-Engineer_R2026-4562 2026-12-06
+Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-06
 Workday:/job/Boston-MA-Main-Campus/Data-Scientist_R143534-1 2026-12-04
 Workday:/job/Carlsbad-California-United-States-of-America/Product-Developer_R-027217-3 2026-11-29
 Workday:/job/Chicago-IL/Platform-Developer-I--Business-Applications_R11317-1 2026-12-05
@@ -1652,7 +1652,7 @@ wd:r75599 2026-12-01
 wd:r83165 2026-12-01
 wd:r8855 2026-11-29
 wd:r9027 2026-12-01
-wd:r9079 2026-12-05
+wd:r9079 2026-12-06
 wd:r90814 2026-11-30
 wd:r91572 2026-11-26
 wd:r9809 2026-11-30

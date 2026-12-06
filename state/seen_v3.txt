@@ -573,7 +573,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/sitecare-wordpress-develop
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/vetsez-junior-appian-integration-developer-remote-opportunity 2026-12-02
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-engineer 2026-12-05
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-06
-Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-05
+Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-06
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-06
 Workday:/job/Arden---North-Carolina---USA/Software-Support-Engineer_R2026-4562 2026-12-06
 Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-06
@@ -603,7 +603,7 @@ Workday:/job/Malvern-PA/Quantitative-Model-Developer--Specialist_182994-1 2026-1
 Workday:/job/Malvern-PA/Quantitative-Model-Developer_184478-1 2026-12-06
 Workday:/job/Massachusetts/Business-Development-Representative--Application-Security-_R0350410-1 2026-12-04
 Workday:/job/McLean-VA/Cloud-Engineer--Multi-Cloud-Architecture-Patterns----CORE-Technologies_R1006944-1 2026-12-06
-Workday:/job/Midland-MI-USA/Software-Engineer_R2069649-1 2026-12-03
+Workday:/job/Midland-MI-USA/Software-Engineer_R2069649-1 2026-12-06
 Workday:/job/Milpitas-CA/AI-engineer_2642695-1 2026-12-06
 Workday:/job/Minneapolis-Minnesota/Cloud-Engineer_R26_4393-1 2026-11-30
 Workday:/job/NYC-1285/Payment-Platform-Implementation-Engineer_R7377-1 2026-12-02
@@ -616,7 +616,7 @@ Workday:/job/SLU-Saint-Louis-MO/Web-Application-Developer--Hybrid-_2026-10148 20
 Workday:/job/San-Diego-CA-United-States/Software-Engineer_JR_052274-1 2026-12-06
 Workday:/job/San-Diego-CA/Cloud-Security-Engineer_REQ_0000084154-2 2026-12-01
 Workday:/job/South-San-Francisco/Computational---Applied-AI---Scientist_202611-129355 2026-11-30
-Workday:/job/Spring-Texas-United-States-of-America/Software-Engineer--HPC-High-Speed-Fabric-Options-Qualification-_1218496-2 2026-12-05
+Workday:/job/Spring-Texas-United-States-of-America/Software-Engineer--HPC-High-Speed-Fabric-Options-Qualification-_1218496-2 2026-12-06
 Workday:/job/Taylor-TX/Applied-AI-Engineer_R2497-1 2026-12-06
 Workday:/job/US---Austin-TX/Data-Engineer_REF090714W-1 2026-12-01
 Workday:/job/US---California/Forward-Deployed-AI-Engineer_R0019158-1 2026-12-06

@@ -550,7 +550,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/vetsez-junior-appian-integ
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-engineer 2026-12-05
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-06
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-05
-Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-05
+Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-06
 Workday:/job/Arden---North-Carolina---USA/Software-Support-Engineer_R2026-4562 2026-12-05
 Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-05
 Workday:/job/Boston-MA-Main-Campus/Data-Scientist_R143534-1 2026-12-04
@@ -578,8 +578,9 @@ Workday:/job/Malvern-PA/Data-Engineer_183239-1 2026-12-03
 Workday:/job/Malvern-PA/Quantitative-Model-Developer--Specialist_182994-1 2026-12-04
 Workday:/job/Malvern-PA/Quantitative-Model-Developer_184478-1 2026-12-06
 Workday:/job/Massachusetts/Business-Development-Representative--Application-Security-_R0350410-1 2026-12-04
+Workday:/job/McLean-VA/Cloud-Engineer--Multi-Cloud-Architecture-Patterns----CORE-Technologies_R1006944-1 2026-12-06
 Workday:/job/Midland-MI-USA/Software-Engineer_R2069649-1 2026-12-03
-Workday:/job/Milpitas-CA/AI-engineer_2642695-1 2026-12-05
+Workday:/job/Milpitas-CA/AI-engineer_2642695-1 2026-12-06
 Workday:/job/Minneapolis-Minnesota/Cloud-Engineer_R26_4393-1 2026-11-30
 Workday:/job/NYC-1285/Payment-Platform-Implementation-Engineer_R7377-1 2026-12-02
 Workday:/job/Peachtree-Corners-GA-United-States/Software-Engineer_JR_055928-1 2026-12-01
@@ -1376,6 +1377,7 @@ vanshb03:c4d7ab6c-a1c8-427a-9a75-340e78062307 2026-12-06
 vanshb03:c4fb6296-2c90-4e6f-aa6f-a6045e1aa922 2026-12-01
 vanshb03:c5f83206-a663-4474-822f-8e7ba0650076 2026-12-01
 vanshb03:c77e73f2-a5af-42a9-b210-5b070dd53581 2026-12-06
+vanshb03:c7d0867d-94f3-4687-9634-0b151dde1b6f 2026-12-06
 vanshb03:c95e13ae-08a3-4dc2-aa44-a8fcbf543bbf 2026-12-01
 vanshb03:c9e2bbca-e54b-4f09-bbb5-92d27f08891c 2026-12-06
 vanshb03:caf13ac0-d984-4f1c-93b2-9bfc48ae2275 2026-12-06
@@ -1478,8 +1480,8 @@ wd:hr102514 2026-12-06
 wd:hr102604 2026-12-03
 wd:j-00357114 2026-12-06
 wd:jr-0002406 2026-11-30
-wd:jr-0110471 2026-12-05
-wd:jr-0110475 2026-12-05
+wd:jr-0110471 2026-12-06
+wd:jr-0110475 2026-12-06
 wd:jr-025145 2026-12-01
 wd:jr-026778 2026-12-06
 wd:jr-026780 2026-12-06

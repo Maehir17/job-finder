@@ -160,10 +160,10 @@ Adzuna:5986168956 2026-12-04
 Adzuna:5986188589 2026-12-06
 Adzuna:5986188709 2026-12-06
 Adzuna:5986346070 2026-12-03
-Adzuna:5986569368 2026-12-02
-Adzuna:5986569372 2026-12-02
+Adzuna:5986569368 2026-12-06
+Adzuna:5986569372 2026-12-06
 Adzuna:5986569373 2026-12-02
-Adzuna:5986569375 2026-12-02
+Adzuna:5986569375 2026-12-06
 Adzuna:5986950676 2026-12-03
 Adzuna:5986960073 2026-12-04
 Adzuna:5987007201 2026-12-04
@@ -616,7 +616,7 @@ Workday:/job/USA---Herndon-VA/Java-Software-Engineer--Associate-Experienced-_JR2
 Workday:/job/USA---Richardson-TX/Real-Time-Software-Engineer---Simulation--Associate-or-Experienced-_JR2026530798-1 2026-11-30
 Workday:/job/USA---Saint-Charles-MO/Experienced-Configuration---Data-Management-Engineer_JR2026522068-1 2026-11-30
 Workday:/job/USA-OH-Cincinnati/Software-Support-Engineer_R0098542-2 2026-12-04
-Workday:/job/USA-OH-Columbus/Software-Engineer---Identity---Access-Management_JR0157497-1 2026-12-05
+Workday:/job/USA-OH-Columbus/Software-Engineer---Identity---Access-Management_JR0157497-1 2026-12-06
 Workday:/job/USA-VA-Falls-Church/Cloud-DevOps-Engineer_RQ233132-1 2026-12-06
 Workday:/job/University-of-Nevada-Reno---Main-Campus/Multimedia-Programmer--Libraries_R0154403-1 2026-12-03
 Workday:/job/Waltham-MA/AI-Engineer-I_R-971 2026-12-04
@@ -1325,6 +1325,7 @@ vanshb03:7c9ec11c-8b8a-40fb-a6c5-1251c7334a0e 2026-12-01
 vanshb03:7d0ac746-56b3-4320-b2c6-ad1a2b82e95a 2026-12-01
 vanshb03:7dea4367-4726-4ca4-883a-7f7ddd8b18c4 2026-12-01
 vanshb03:7eaef339-ab58-45db-bb7e-738ff5ec9b44 2026-12-01
+vanshb03:7f695f2a-f8c9-46fc-bc75-a5195548d497 2026-12-06
 vanshb03:7fd5e522-1337-412b-a6d4-7b55d283df12 2026-12-01
 vanshb03:80d15d56-3150-495d-87b0-5b71eb73f30a 2026-12-05
 vanshb03:823f76e3-99da-43d9-a597-9a608f5de9a8 2026-12-01

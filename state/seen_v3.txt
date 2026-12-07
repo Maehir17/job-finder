@@ -641,6 +641,7 @@ Workday:/job/USA-OH-Cincinnati/Software-Support-Engineer_R0098542-2 2026-12-04
 Workday:/job/USA-OH-Columbus/Software-Engineer---Identity---Access-Management_JR0157497-1 2026-12-06
 Workday:/job/USA-VA-Falls-Church/Cloud-DevOps-Engineer_RQ233132-1 2026-12-07
 Workday:/job/University-of-Nevada-Reno---Main-Campus/Multimedia-Programmer--Libraries_R0154403-1 2026-12-03
+Workday:/job/WV---Home/DevOps-Engineer_HR102606-1 2026-12-07
 Workday:/job/Waltham-MA/AI-Engineer-I_R-971 2026-12-04
 Workday:/job/Westminster-CO/Backend-Developer--Discovery-API_R24554-1 2026-12-07
 Workday:/job/Wright-Patterson-AFB-OH/Software-Engineer_124607-1 2026-12-03
@@ -787,6 +788,7 @@ ash:b808758a-c5c7-45fd-b3f6-d332a63cff8a 2026-12-05
 ash:b80f0398-09c2-472e-a151-a5ee2f44a9ef 2026-12-06
 ash:b9941875-11fe-4179-bf83-5156fd8f5c41 2026-12-03
 ash:baa78673-4c25-4d61-8888-2eac4c63d8c5 2026-12-07
+ash:bb42f37c-8a7c-434d-aae8-089820a7171d 2026-12-07
 ash:bc92529c-ca1b-4fbb-b6c4-4e6ca7a8f540 2026-12-02
 ash:bd1ac97f-20f9-4727-9f92-7064035a416f 2026-12-06
 ash:bdbee896-e05d-4e0c-b2f1-996dd01db800 2026-12-07
@@ -814,6 +816,7 @@ ash:e1643c90-3582-4f2d-b33a-8f62137d659b 2026-12-03
 ash:e1823ba3-a94c-410f-b064-217a1d71c866 2026-12-07
 ash:e2f4b767-6e66-43fc-98bb-e2ebab6e5b9a 2026-12-07
 ash:e46d48b8-57c7-401c-be33-f56774dc072d 2026-11-26
+ash:e57df388-58d1-41b5-b388-6b4ad41a6c57 2026-12-07
 ash:e596c753-ddba-473e-8109-3fd4f02750df 2026-12-04
 ash:e6d1175f-f837-4492-a6c0-495d7298b680 2026-11-28
 ash:e6e2e446-e064-48ac-b3f7-90c3fba75af4 2026-12-07
@@ -1517,6 +1520,7 @@ wd:7351 2026-12-02
 wd:84662 2026-12-01
 wd:hr102514 2026-12-07
 wd:hr102604 2026-12-03
+wd:hr102605 2026-12-07
 wd:j-00357114 2026-12-06
 wd:jr-0002406 2026-11-30
 wd:jr-0110471 2026-12-06

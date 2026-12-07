@@ -454,6 +454,7 @@ RemoteOK:1138451 2026-12-06
 RemoteOK:1138515 2026-12-07
 RemoteOK:1138635 2026-12-07
 RemoteOK:1138636 2026-12-07
+RemoteOK:1138680 2026-12-07
 Simplify:01be2107-628e-452c-8aaa-2e2adf5e2556 2026-12-07
 Simplify:02f41834-2a2e-4964-8780-2ad1148d6a18 2026-12-05
 Simplify:041afb84-f081-4dcf-9678-2ce391f86a0c 2026-11-30
@@ -635,6 +636,7 @@ Workday:/job/USA---Berkeley-MO/Experienced-Configuration---Data-Management-Engin
 Workday:/job/USA---Berkeley-MO/Mid-Level-Product-Security-Engineer_JR2026527679-1 2026-11-26
 Workday:/job/USA---Herndon-VA/Full-Stack-Software-Engineer--Associate-Experienced-_JR2026522836-1 2026-11-30
 Workday:/job/USA---Herndon-VA/Java-Software-Engineer--Associate-Experienced-_JR2026522825-1 2026-11-30
+Workday:/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382-1 2026-12-07
 Workday:/job/USA---Richardson-TX/Real-Time-Software-Engineer---Simulation--Associate-or-Experienced-_JR2026530798-1 2026-11-30
 Workday:/job/USA---Saint-Charles-MO/Experienced-Configuration---Data-Management-Engineer_JR2026522068-1 2026-11-30
 Workday:/job/USA-OH-Cincinnati/Software-Support-Engineer_R0098542-2 2026-12-04
@@ -644,6 +646,7 @@ Workday:/job/University-of-Nevada-Reno---Main-Campus/Multimedia-Programmer--Libr
 Workday:/job/WV---Home/DevOps-Engineer_HR102606-1 2026-12-07
 Workday:/job/Waltham-MA/AI-Engineer-I_R-971 2026-12-04
 Workday:/job/Westminster-CO/Backend-Developer--Discovery-API_R24554-1 2026-12-07
+Workday:/job/Wright-Patt-AFB-OH---NASIC/DevOps-Engineer_HR102606-1 2026-12-07
 Workday:/job/Wright-Patterson-AFB-OH/Software-Engineer_124607-1 2026-12-03
 ash:0081a0a9-e34a-4932-bf55-f6737a17b46a 2026-11-25
 ash:02ca6e34-9827-4183-b05c-b73d06038640 2026-11-30
@@ -716,6 +719,7 @@ ash:571ff25a-c3ad-44f5-8f35-f4a7944899df 2026-11-28
 ash:57bbaedc-30c1-4f1d-b194-e32a6adf874c 2026-12-07
 ash:588be0e2-889d-4324-a72a-48fc0b1d9594 2026-12-07
 ash:58b861a4-8f04-4a6a-9fb5-e41a405c3dc7 2026-12-07
+ash:5922b018-224c-42b2-bdb5-320f08f38c78 2026-12-07
 ash:59515de7-3866-4b25-a17a-145f967b7a3f 2026-12-07
 ash:5a972000-6f75-4e8b-9513-3e13aac3c83a 2026-12-03
 ash:5c59d634-22d3-4454-8ad9-c8f93e04f5a9 2026-12-07
@@ -752,6 +756,7 @@ ash:890ed347-bbe9-4f0b-abd8-72994873a230 2026-11-25
 ash:8b4ff118-444c-425a-b33b-f38d8338d87c 2026-11-30
 ash:8d8378cf-edf2-4c86-afcc-49df91ece2e4 2026-12-02
 ash:8fda4773-a81f-4e96-b27e-c12c1b53a969 2026-11-30
+ash:903aed62-86b7-4fe1-8c61-4d29442fac93 2026-12-07
 ash:90e5e445-c726-4a0a-95eb-6787ca809ce0 2026-12-06
 ash:939892e5-5273-4bfc-8c41-a6c51cabb228 2026-12-07
 ash:9431db0b-904e-4f91-8be7-87fad304db6d 2026-11-26
@@ -922,6 +927,7 @@ gh:5312170007 2026-12-07
 gh:5312353007 2026-12-05
 gh:5315943007 2026-12-07
 gh:5317112007 2026-12-07
+gh:5318546007 2026-12-07
 gh:5462966008 2026-11-25
 gh:5462972008 2026-11-26
 gh:5468374008 2026-11-29

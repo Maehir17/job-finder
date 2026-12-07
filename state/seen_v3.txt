@@ -582,7 +582,7 @@ Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communicatio
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-07
 Workday:/job/Arden---North-Carolina---USA/Software-Support-Engineer_R2026-4562 2026-12-07
 Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-07
-Workday:/job/Boston-MA-Main-Campus/Data-Scientist_R143534-1 2026-12-06
+Workday:/job/Boston-MA-Main-Campus/Data-Scientist_R143534-1 2026-12-07
 Workday:/job/Carlsbad-California-United-States-of-America/Product-Developer_R-027217-3 2026-11-29
 Workday:/job/Chicago-IL/Platform-Developer-I--Business-Applications_R11317-1 2026-12-07
 Workday:/job/Chicago-IL/Senior-ServiceNow-Platform-Engineer_R10438-1 2026-11-29

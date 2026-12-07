@@ -624,7 +624,9 @@ Workday:/job/SLU-Saint-Louis-MO/Web-Application-Developer--Hybrid-_2026-10148 20
 Workday:/job/San-Diego-CA-United-States/Software-Engineer_JR_052274-1 2026-12-06
 Workday:/job/San-Diego-CA/Cloud-Security-Engineer_REQ_0000084154-2 2026-12-01
 Workday:/job/South-San-Francisco/Computational---Applied-AI---Scientist_202611-129355 2026-11-30
+Workday:/job/Spring-Texas-United-States-of-America/AI-and-Machine-Learning-Engineer_1209939-2 2026-12-07
 Workday:/job/Spring-Texas-United-States-of-America/Software-Engineer--HPC-High-Speed-Fabric-Options-Qualification-_1218496-2 2026-12-06
+Workday:/job/Sunnyvale-California-United-States-of-America/Cloud-Engineer-Graduate_1218395-2 2026-12-07
 Workday:/job/Taylor-TX/Applied-AI-Engineer_R2497-1 2026-12-07
 Workday:/job/US---Austin-TX/Data-Engineer_REF090714W-1 2026-12-01
 Workday:/job/US---California/Forward-Deployed-AI-Engineer_R0019158-1 2026-12-07
@@ -672,6 +674,7 @@ ash:1128ffd6-df66-4add-b32a-4aa4d3ee9571 2026-12-07
 ash:1327d083-c932-4aed-aadc-57586521ee60 2026-12-07
 ash:135405b4-f27a-42ef-8206-89caef240496 2026-11-29
 ash:153c509a-3507-412f-bbe8-6c8649354905 2026-12-03
+ash:1543898a-e263-4057-87ca-c404f728aaa2 2026-12-07
 ash:1646dcb9-ed6d-468f-a2a6-c088fe92e48e 2026-12-06
 ash:17338911-9313-4146-90f5-abd9fa5a17b0 2026-12-07
 ash:1862042f-2773-4b07-a38a-5228e942ace8 2026-12-05
@@ -721,6 +724,7 @@ ash:571ff25a-c3ad-44f5-8f35-f4a7944899df 2026-11-28
 ash:57bbaedc-30c1-4f1d-b194-e32a6adf874c 2026-12-07
 ash:588be0e2-889d-4324-a72a-48fc0b1d9594 2026-12-07
 ash:58b861a4-8f04-4a6a-9fb5-e41a405c3dc7 2026-12-07
+ash:58cc4c3f-3ef2-4fe3-a81f-160916e67aaa 2026-12-07
 ash:5922b018-224c-42b2-bdb5-320f08f38c78 2026-12-07
 ash:59515de7-3866-4b25-a17a-145f967b7a3f 2026-12-07
 ash:5a972000-6f75-4e8b-9513-3e13aac3c83a 2026-12-03
@@ -909,6 +913,7 @@ gh:4733502006 2026-12-07
 gh:4733537006 2026-12-07
 gh:4733652006 2026-12-07
 gh:4733724006 2026-12-07
+gh:4734161006 2026-12-07
 gh:4751594005 2026-12-07
 gh:4755840005 2026-12-05
 gh:4758238005 2026-11-29
@@ -1211,6 +1216,7 @@ lv:9aadca04-df88-4b46-95d8-c3b2628b30b0 2026-12-04
 lv:a77b0fbd-b470-40d2-81e4-f00886afdc25 2026-12-06
 lv:b6214bce-71f6-4368-b4eb-055ff3742e86 2026-12-07
 lv:bddc710c-bba9-46ea-804b-91718d58f753 2026-11-29
+lv:c8bf3861-22f7-4c78-a055-f173dbdaf452 2026-12-07
 lv:ca222ecd-b659-4e3e-aee5-d85655c7bbc8 2026-12-02
 lv:ced2c220-6b5c-4e74-8e06-37d50985097c 2026-12-05
 lv:e2129679-a470-4812-81a5-61006ed6e78e 2026-12-07
@@ -1644,6 +1650,7 @@ wd:r016943 2026-12-02
 wd:r017198 2026-12-07
 wd:r017305 2026-12-04
 wd:r017338 2026-12-02
+wd:r017354 2026-12-07
 wd:r0175096 2026-12-01
 wd:r0176222 2026-11-29
 wd:r0249295 2026-12-03

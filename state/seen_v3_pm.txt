@@ -25,6 +25,7 @@ Workday:/job/New-York-NY/Marketing-Performance-Associate_JR2026-106982 2026-12-0
 Workday:/job/US---Foster-City-CA/Analyst--Global-Pricing-Strategy_REF090892W 2026-12-06
 Workday:/job/US---San-Francisco-CA/Corporate-Strategy-MBA-Intern---Summer-2027_REF091130W 2026-12-07
 Workday:/job/US---San-Francisco-CA/Marketing-Analyst--US-Marketing-Services--Community_REF090890W 2026-12-06
+Workday:/job/Work-From-Home---New-York/Partnership-Marketing---Promotions-Coordinator_JR-93776-2 2026-12-08
 ash:018c0c63-7827-4f68-b6fe-633ea32773d5 2026-11-26
 ash:03424869-528d-4db1-b099-5d7f736d1a39 2026-12-08
 ash:0ec0d715-d031-46f1-9a34-28773be116d4 2026-12-03
@@ -78,6 +79,7 @@ wd:jr-94753 2026-12-08
 wd:jr-94754 2026-12-07
 wd:jr-94808 2026-12-07
 wd:jr0033438 2026-11-30
+wd:jr2029396 2026-12-08
 wd:jr23348 2026-12-06
 wd:r-00198520 2026-12-08
 wd:r-16166 2026-12-01

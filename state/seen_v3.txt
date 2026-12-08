@@ -616,6 +616,7 @@ Workday:/job/FL-St-Petersburg/Platform-Engineer_R13025-1 2026-12-01
 Workday:/job/Farmington-Connecticut/CMM-Programmer_R-10474-1 2026-12-05
 Workday:/job/Fort-Meade-MD/Cloud-Software-Engineer_R0238011-1 2026-12-01
 Workday:/job/Fort-Wayne-IN/Data-Scientist_REQ811 2026-11-30
+Workday:/job/Ft-Collins-Colorado-United-States-of-America/Systems-Software-Engineer_1214694-2 2026-12-08
 Workday:/job/Ft-Collins-Colorado-United-States-of-America/Systems-Software-Engineer_1214909-2 2026-12-01
 Workday:/job/Houston-United-States-of-America/Graphical-Software-Developer_JR101297-1 2026-12-08
 Workday:/job/Houston-United-States-of-America/Scientific-Software-Developer_JR101436-2 2026-12-08

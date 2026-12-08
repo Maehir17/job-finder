@@ -265,7 +265,7 @@ Adzuna:5990961796 2026-12-08
 Adzuna:5990965545 2026-12-06
 Adzuna:5991036534 2026-12-06
 Adzuna:5991043211 2026-12-08
-Adzuna:5991051282 2026-12-06
+Adzuna:5991051282 2026-12-08
 Adzuna:5991061482 2026-12-05
 Adzuna:5991110352 2026-12-08
 Adzuna:5991118836 2026-12-06
@@ -317,6 +317,7 @@ Adzuna:5992555396 2026-12-06
 Adzuna:5992740514 2026-12-07
 Adzuna:5992767868 2026-12-07
 Adzuna:5992768560 2026-12-08
+Adzuna:5993836003 2026-12-08
 Keugene11:amazon-amazon-10607758 2026-11-26
 Keugene11:apple-apple-200695350-3543 2026-12-02
 Keugene11:eightfold-apply.careers.microsoft.com-1970393556972217 2026-12-04
@@ -343,6 +344,7 @@ Keugene11:eightfold-lockheedmartin-996478011536 2026-11-28
 Keugene11:eightfold-lockheedmartin-996478015124 2026-11-29
 Keugene11:eightfold-lockheedmartin-996478126701 2026-11-28
 Keugene11:eightfold-lockheedmartin-996478246659 2026-12-05
+Keugene11:eightfold-lockheedmartin-996478247901 2026-12-08
 Keugene11:eightfold-lockheedmartin-996478257782 2026-12-07
 Keugene11:eightfold-lockheedmartin-996478279706 2026-12-08
 Keugene11:eightfold-lockheedmartin-996478285876 2026-12-07
@@ -351,6 +353,7 @@ Keugene11:eightfold-qualcomm-446722230518 2026-11-26
 Keugene11:eightfold-qualcomm-446722449905 2026-12-08
 Keugene11:external--0465505f-4e77-4a73-ac70-00d3069cce3f 2026-11-25
 Keugene11:external--08abb7cd-e955-459b-845d-51bc3b6726fe 2026-11-28
+Keugene11:external--09b85c76-5ea9-4efa-a54a-fe5548e6c474 2026-12-08
 Keugene11:external--13259da7-f6c2-464e-8a37-950bc47ad4d3 2026-12-06
 Keugene11:external--16c2d7a3-1fe5-4717-afa8-6f92a77428c4 2026-12-02
 Keugene11:external--216d218c-5382-4100-8109-8dce34044642 2026-12-07
@@ -363,6 +366,7 @@ Keugene11:external--36d43e73-83bc-4aec-aebe-320a32e3e033 2026-11-25
 Keugene11:external--3b40bb90-ae9c-4d47-ac95-d8dd6c416a99 2026-11-25
 Keugene11:external--4006027f-3be8-442a-8529-8299edff8f47 2026-11-25
 Keugene11:external--419a0a33-b552-4692-82c7-d3806143183d 2026-11-25
+Keugene11:external--4b3c6758-4e4f-445e-b36a-3708176b147a 2026-12-08
 Keugene11:external--4c7913ef-eae2-41a0-99be-27f42e791a56 2026-12-08
 Keugene11:external--4ddd3857-d361-49d5-8681-942b34a1fbb4 2026-12-08
 Keugene11:external--55c81698-7c96-4416-a407-d50dd5bc93fb 2026-12-05
@@ -387,6 +391,7 @@ Keugene11:external--b4da1054-8bb0-4994-ab28-a7d8190f5116 2026-12-02
 Keugene11:external--b84e71f0-da1d-40e1-809e-312f13a0dd2c 2026-11-25
 Keugene11:external--bef19ba6-9123-4bff-bece-00cc943cd954 2026-11-25
 Keugene11:external--c02e9825-8b2c-416f-be37-b45081975537 2026-11-25
+Keugene11:external--c36a93cb-1d62-4d09-8c75-624edc803b38 2026-12-08
 Keugene11:external--c5e70d7d-27e5-4a31-8461-7071143a1fad 2026-12-06
 Keugene11:external--c9344731-46ee-48eb-bbf4-b01acf1ad7f1 2026-11-25
 Keugene11:external--d1793677-6679-4021-a52b-75b87bbb2676 2026-11-30
@@ -406,6 +411,7 @@ Keugene11:icims-career-schwab.icims.com-132095 2026-12-04
 Keugene11:icims-career-schwab.icims.com-132753 2026-12-08
 Keugene11:icims-careers-bnh.icims.com-26055 2026-11-29
 Keugene11:icims-careers-cotiviti.icims.com-20757 2026-12-04
+Keugene11:icims-careers-cotiviti.icims.com-22412 2026-12-08
 Keugene11:icims-careers-peraton.icims.com-178214 2026-11-30
 Keugene11:icims-careers-powerschool.icims.com-53182 2026-12-07
 Keugene11:icims-datasciencecareers-analysisgroup.icims.com-3023 2026-12-08
@@ -423,6 +429,7 @@ Keugene11:oracle-eeho.fa.us2.oraclecloud.com|cx_45001-350824 2026-11-27
 Keugene11:oracle-eeho.fa.us2.oraclecloud.com|cx_45001-352615 2026-12-08
 Keugene11:oracle-eihu.fa.us8.oraclecloud.com|cx-2619464 2026-11-27
 Keugene11:oracle-ejov.fa.ca2.oraclecloud.com|cx-29509 2026-11-28
+Keugene11:oracle-fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-397292 2026-12-08
 Keugene11:oracle-fa-exty-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-120703 2026-11-29
 Keugene11:oracle-hdjq.fa.us2.oraclecloud.com|cx_1-26014464 2026-12-06
 Keugene11:oracle-icfcjb.fa.ocs.oraclecloud.com|aerospace-129960 2026-12-04
@@ -444,8 +451,10 @@ Keugene11:workable-raydar-8e5bb47f1a 2026-12-07
 Keugene11:workable-raydar-9ffe64caed 2026-12-02
 Keugene11:workable-raydar-e6c88de2d5 2026-12-08
 Keugene11:workable-serko-ltd-2bd3d4f4de 2026-11-29
+Keugene11:workable-third-wave-systems-ca3b53b825 2026-12-08
 Keugene11:workday-amat|external-r2635328-1 2026-12-08
 Keugene11:workday-cae|career-124607-1 2026-12-05
+Keugene11:workday-generalmotors|careers_gm-jr-202625246-1 2026-12-08
 Keugene11:workday-intuitive|irtc_careers-2627-168 2026-12-06
 Keugene11:workday-leidos|external-r-00198147-1 2026-12-04
 Keugene11:workday-ms|private-pt-jr047262 2026-12-07
@@ -744,6 +753,7 @@ ash:5fdb38a1-7f61-4afb-80ed-481afc7938f4 2026-11-26
 ash:608df249-9777-4149-8fd2-5e3130c760a4 2026-11-28
 ash:60f8bcbc-3ca5-42f4-a73b-e864a6340a16 2026-12-08
 ash:6183438d-1ff6-4389-aff9-a0128ff3a407 2026-12-08
+ash:62449f4b-7a60-4414-9087-4d99ddb9eda4 2026-12-08
 ash:6272ab62-dd07-4d2e-a92e-96d4659e1b9d 2026-12-06
 ash:628128f9-863e-4d98-bda5-fe737bb580bf 2026-12-08
 ash:6511d68f-b65d-4499-962f-7e2f75eabe3f 2026-12-04
@@ -1302,6 +1312,7 @@ sr:744000165320519 2026-12-08
 sr:744000165320899 2026-12-08
 sr:744000165324089 2026-12-08
 sr:744000165332059 2026-12-08
+sr:744000165755740 2026-12-08
 sr:744000165798711 2026-12-08
 sr:744000165801298 2026-12-08
 sr:744000165814327 2026-12-08
@@ -1676,7 +1687,7 @@ wd:r016943 2026-12-02
 wd:r017198 2026-12-07
 wd:r017305 2026-12-04
 wd:r017338 2026-12-02
-wd:r017354 2026-12-07
+wd:r017354 2026-12-08
 wd:r0175096 2026-12-01
 wd:r0176222 2026-11-29
 wd:r0249295 2026-12-03
@@ -1707,7 +1718,7 @@ wd:r1136803 2026-11-26
 wd:r141445 2026-11-28
 wd:r143475 2026-11-29
 wd:r143498 2026-12-01
-wd:r171719 2026-12-07
+wd:r171719 2026-12-08
 wd:r173462 2026-12-02
 wd:r173575 2026-12-08
 wd:r173577 2026-12-08

@@ -512,6 +512,7 @@ Simplify:4b3c6758-4e4f-445e-b36a-3708176b147a 2026-12-08
 Simplify:4b410012-08f3-48f8-8a2a-d71ca89a4191 2026-11-27
 Simplify:4b9ce312-87c5-4615-9796-38a0fbde85e3 2026-12-07
 Simplify:4c7913ef-eae2-41a0-99be-27f42e791a56 2026-12-08
+Simplify:4c89f10a-860e-47f2-9a1f-251053e69bc4 2026-12-08
 Simplify:4ddd3857-d361-49d5-8681-942b34a1fbb4 2026-12-08
 Simplify:53b82a60-3d5c-4c81-8b77-82124fd51ee5 2026-12-08
 Simplify:55c81698-7c96-4416-a407-d50dd5bc93fb 2026-12-05
@@ -598,7 +599,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/sitecare-wordpress-develop
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/vetsez-junior-appian-integration-developer-remote-opportunity 2026-12-02
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-engineer 2026-12-05
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-07
-Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-07
+Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-08
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-07
 Workday:/job/Arden---North-Carolina---USA/Software-Support-Engineer_R2026-4562 2026-12-07
 Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-07
@@ -1686,7 +1687,7 @@ wd:r0077774 2026-12-03
 wd:r0111822 2026-12-04
 wd:r0139483 2026-12-08
 wd:r0144180 2026-11-25
-wd:r0159248 2026-12-07
+wd:r0159248 2026-12-08
 wd:r016943 2026-12-02
 wd:r017198 2026-12-07
 wd:r017305 2026-12-04

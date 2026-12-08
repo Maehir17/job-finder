@@ -240,7 +240,7 @@ Adzuna:5989831764 2026-12-06
 Adzuna:5989837714 2026-12-08
 Adzuna:5989838071 2026-12-07
 Adzuna:5989839190 2026-12-05
-Adzuna:5989840395 2026-12-06
+Adzuna:5989840395 2026-12-08
 Adzuna:5989840396 2026-12-08
 Adzuna:5989840399 2026-12-05
 Adzuna:5989840622 2026-12-04
@@ -619,6 +619,7 @@ Workday:/job/Fort-Wayne-IN/Data-Scientist_REQ811 2026-11-30
 Workday:/job/Ft-Collins-Colorado-United-States-of-America/Systems-Software-Engineer_1214909-2 2026-12-01
 Workday:/job/Houston-United-States-of-America/Graphical-Software-Developer_JR101297-1 2026-12-08
 Workday:/job/Houston-United-States-of-America/Scientific-Software-Developer_JR101436-2 2026-12-08
+Workday:/job/Huntsville-AL/Software-Developer-SME_R0248851-1 2026-12-08
 Workday:/job/Huntsville-AL/Software-Engineer_2627-172 2026-12-08
 Workday:/job/Illinois/Advanced-AI-Engineer_26-0536 2026-12-05
 Workday:/job/Illinois/Advanced-Security-Engineer---Adaptive-Security_26-0560 2026-12-05
@@ -648,6 +649,7 @@ Workday:/job/South-San-Francisco/Computational---Applied-AI---Scientist_202611-1
 Workday:/job/Spring-Texas-United-States-of-America/AI-and-Machine-Learning-Engineer_1209939-2 2026-12-07
 Workday:/job/Spring-Texas-United-States-of-America/Software-Engineer--HPC-High-Speed-Fabric-Options-Qualification-_1218496-2 2026-12-06
 Workday:/job/Sunnyvale-California-United-States-of-America/Cloud-Engineer-Graduate_1218395-2 2026-12-07
+Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202625246-1 2026-12-08
 Workday:/job/Taylor-TX/Applied-AI-Engineer_R2497-1 2026-12-08
 Workday:/job/US---Austin-TX/Data-Engineer_REF090714W-1 2026-12-01
 Workday:/job/US---California/Forward-Deployed-AI-Engineer_R0019158-1 2026-12-08
@@ -1590,6 +1592,7 @@ wd:46756 2026-12-01
 wd:46855 2026-11-30
 wd:46996 2026-11-30
 wd:50541 2026-12-07
+wd:50542 2026-12-08
 wd:50730 2026-12-07
 wd:68778 2026-11-25
 wd:7351 2026-12-02
@@ -1717,6 +1720,7 @@ wd:r0254400 2026-11-29
 wd:r0254524 2026-12-06
 wd:r0254573 2026-12-03
 wd:r0254574 2026-12-03
+wd:r0254632 2026-12-08
 wd:r0254647 2026-12-03
 wd:r0254804 2026-12-08
 wd:r08915 2026-11-29

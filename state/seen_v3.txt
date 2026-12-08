@@ -607,7 +607,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-07
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-08
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-07
-Workday:/job/Arden---North-Carolina---USA/Software-Support-Engineer_R2026-4562 2026-12-07
+Workday:/job/Arden---North-Carolina---USA/Software-Support-Engineer_R2026-4562 2026-12-08
 Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-07
 Workday:/job/Boston-MA-Main-Campus/Data-Scientist_R143534-1 2026-12-07
 Workday:/job/Carlsbad-California-United-States-of-America/Product-Developer_R-027217-3 2026-11-29
@@ -662,6 +662,7 @@ Workday:/job/US---Texas---Austin/Forward-Deployed-AI-Engineer_R0019158-1 2026-11
 Workday:/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I_01861317-1 2026-12-03
 Workday:/job/US-CA-Brea-Nuclear/Programmer-Analyst_JR14360-1 2026-12-08
 Workday:/job/US-CA-Santa-Clara/Datacenter-Software-Systems-Engineer_JR2030349-1 2026-12-08
+Workday:/job/US-Nationwide-FIELD/Engineer--Genesys-Cloud-CX_20192014-1 2026-12-08
 Workday:/job/US-TX-Texas-Remote-Employees/Infrastructure-Linux-Engineer--Red-Hat-_R249737-1 2026-12-03
 Workday:/job/USA---Berkeley-MO/Associate-Product-Security-Engineer_JR2026527678-1 2026-11-26
 Workday:/job/USA---Berkeley-MO/Experienced-Configuration---Data-Management-Engineer_JR2026529456-1 2026-11-30
@@ -1696,6 +1697,7 @@ wd:r003501 2026-12-07
 wd:r0039915 2026-12-07
 wd:r0039916 2026-12-07
 wd:r0049300 2026-12-02
+wd:r0076311 2026-12-08
 wd:r0076323 2026-12-02
 wd:r0077597 2026-12-04
 wd:r0077771 2026-12-03
@@ -1731,6 +1733,9 @@ wd:r0254574 2026-12-03
 wd:r0254632 2026-12-08
 wd:r0254647 2026-12-03
 wd:r0254804 2026-12-08
+wd:r027365 2026-12-08
+wd:r028178 2026-12-08
+wd:r028180 2026-12-08
 wd:r08915 2026-11-29
 wd:r10262843 2026-12-05
 wd:r10263121 2026-12-08

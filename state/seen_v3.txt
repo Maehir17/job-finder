@@ -375,6 +375,7 @@ Keugene11:external--4006027f-3be8-442a-8529-8299edff8f47 2026-11-25
 Keugene11:external--419a0a33-b552-4692-82c7-d3806143183d 2026-11-25
 Keugene11:external--4b3c6758-4e4f-445e-b36a-3708176b147a 2026-12-08
 Keugene11:external--4c7913ef-eae2-41a0-99be-27f42e791a56 2026-12-08
+Keugene11:external--4c89f10a-860e-47f2-9a1f-251053e69bc4 2026-12-08
 Keugene11:external--4ddd3857-d361-49d5-8681-942b34a1fbb4 2026-12-08
 Keugene11:external--55c81698-7c96-4416-a407-d50dd5bc93fb 2026-12-05
 Keugene11:external--5b7a91e8-86e8-400b-98fc-90a9793ab6e4 2026-11-28
@@ -439,6 +440,9 @@ Keugene11:oracle-ejov.fa.ca2.oraclecloud.com|cx-29509 2026-11-28
 Keugene11:oracle-fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-397292 2026-12-08
 Keugene11:oracle-fa-exty-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-120703 2026-11-29
 Keugene11:oracle-hdjq.fa.us2.oraclecloud.com|cx_1-26014464 2026-12-06
+Keugene11:oracle-iawmqy.fa.ocs.oraclecloud.com|careers-297772 2026-12-08
+Keugene11:oracle-iaziqy.fa.ocs.oraclecloud.com|cx_1-305884 2026-12-08
+Keugene11:oracle-iaziqy.fa.ocs.oraclecloud.com|cx_1-305890 2026-12-08
 Keugene11:oracle-icfcjb.fa.ocs.oraclecloud.com|aerospace-129960 2026-12-04
 Keugene11:oracle-jpmc.fa.oraclecloud.com|cx_1001-210800132 2026-11-29
 Keugene11:oracle-jpmc.fa.oraclecloud.com|cx_1001-210803021 2026-11-29
@@ -1342,6 +1346,7 @@ sr:744000165798711 2026-12-08
 sr:744000165801298 2026-12-08
 sr:744000165814327 2026-12-08
 sr:744000165971865 2026-12-08
+sr:744000166003629 2026-12-08
 vanshb03:00581708-1312-49cb-9966-d44cc6139807 2026-11-28
 vanshb03:007bbdf4-1313-46ad-bf59-a31124fc372b 2026-12-01
 vanshb03:01cd3b84-db7b-469d-8f33-e2065ef6fe27 2026-12-03
@@ -1563,6 +1568,7 @@ vanshb03:fe8e5156-723b-48df-afdd-a8160a89e419 2026-12-01
 vanshb03:ff18715a-6787-4b17-935f-4a954c7012b2 2026-11-29
 wd:00047870 2026-11-29
 wd:01874565 2026-12-05
+wd:01874693 2026-12-08
 wd:01888023 2026-11-29
 wd:01888039 2026-11-29
 wd:01891149 2026-12-04

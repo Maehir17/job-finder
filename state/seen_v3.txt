@@ -210,16 +210,16 @@ Adzuna:5989183457 2026-12-04
 Adzuna:5989183795 2026-12-04
 Adzuna:5989185905 2026-12-04
 Adzuna:5989186532 2026-12-04
-Adzuna:5989195445 2026-12-07
+Adzuna:5989195445 2026-12-08
 Adzuna:5989546442 2026-12-05
 Adzuna:5989564598 2026-12-08
 Adzuna:5989593882 2026-12-08
 Adzuna:5989603603 2026-12-08
 Adzuna:5989612958 2026-12-08
 Adzuna:5989614370 2026-12-08
-Adzuna:5989630113 2026-12-07
-Adzuna:5989636771 2026-12-07
-Adzuna:5989647962 2026-12-07
+Adzuna:5989630113 2026-12-08
+Adzuna:5989636771 2026-12-08
+Adzuna:5989647962 2026-12-08
 Adzuna:5989782510 2026-12-08
 Adzuna:5989782511 2026-12-07
 Adzuna:5989782688 2026-12-06
@@ -464,6 +464,7 @@ Simplify:041afb84-f081-4dcf-9678-2ce391f86a0c 2026-11-30
 Simplify:0465505f-4e77-4a73-ac70-00d3069cce3f 2026-11-25
 Simplify:08abb7cd-e955-459b-845d-51bc3b6726fe 2026-11-28
 Simplify:08ed91de-26c8-449f-a4b1-c48f2f815636 2026-11-29
+Simplify:09b85c76-5ea9-4efa-a54a-fe5548e6c474 2026-12-08
 Simplify:0b03f09e-f8ed-4344-8984-f9e750cc2440 2026-12-06
 Simplify:0cec02b3-ff62-4d80-a261-00b08bf13994 2026-12-03
 Simplify:0f148b88-dec2-44e9-8f58-c1bcb66881f3 2026-11-25
@@ -547,6 +548,7 @@ Simplify:b4da1054-8bb0-4994-ab28-a7d8190f5116 2026-12-08
 Simplify:b84e71f0-da1d-40e1-809e-312f13a0dd2c 2026-11-25
 Simplify:bef19ba6-9123-4bff-bece-00cc943cd954 2026-11-25
 Simplify:c02e9825-8b2c-416f-be37-b45081975537 2026-11-25
+Simplify:c36a93cb-1d62-4d09-8c75-624edc803b38 2026-12-08
 Simplify:c5e70d7d-27e5-4a31-8461-7071143a1fad 2026-12-06
 Simplify:c6183245-ad17-49a7-96db-41e43441af2d 2026-12-08
 Simplify:c8afb14d-3e7e-4f6e-ac28-74b7a1abdb95 2026-12-05
@@ -599,8 +601,8 @@ Workday:/job/Farmington-Connecticut/CMM-Programmer_R-10474-1 2026-12-05
 Workday:/job/Fort-Meade-MD/Cloud-Software-Engineer_R0238011-1 2026-12-01
 Workday:/job/Fort-Wayne-IN/Data-Scientist_REQ811 2026-11-30
 Workday:/job/Ft-Collins-Colorado-United-States-of-America/Systems-Software-Engineer_1214909-2 2026-12-01
-Workday:/job/Houston-United-States-of-America/Graphical-Software-Developer_JR101297-1 2026-12-07
-Workday:/job/Houston-United-States-of-America/Scientific-Software-Developer_JR101436-2 2026-12-07
+Workday:/job/Houston-United-States-of-America/Graphical-Software-Developer_JR101297-1 2026-12-08
+Workday:/job/Houston-United-States-of-America/Scientific-Software-Developer_JR101436-2 2026-12-08
 Workday:/job/Huntsville-AL/Software-Engineer_2627-172 2026-12-07
 Workday:/job/Illinois/Advanced-AI-Engineer_26-0536 2026-12-05
 Workday:/job/Illinois/Advanced-Security-Engineer---Adaptive-Security_26-0560 2026-12-05
@@ -1005,6 +1007,7 @@ gh:6273062004 2026-12-08
 gh:6274156004 2026-12-05
 gh:6277072004 2026-12-07
 gh:6277107004 2026-12-06
+gh:6282580004 2026-12-08
 gh:712321 2026-12-08
 gh:712325 2026-12-08
 gh:721856 2026-12-08
@@ -1738,7 +1741,7 @@ wd:r266266 2026-12-04
 wd:r29102 2026-11-29
 wd:r2912 2026-11-30
 wd:r29718 2026-11-30
-wd:r341744 2026-12-07
+wd:r341744 2026-12-08
 wd:r34190 2026-11-30
 wd:r3450 2026-11-29
 wd:r345372 2026-11-28

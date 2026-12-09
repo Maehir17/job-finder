@@ -656,8 +656,8 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/sitecare-wordpress-develop
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/vetsez-junior-appian-integration-developer-remote-opportunity 2026-12-02
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-engineer 2026-12-05
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-07
-Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-08
-Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-08
+Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-09
+Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-09
 Workday:/job/Arden---North-Carolina---USA/Software-Support-Engineer_R2026-4562 2026-12-09
 Workday:/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD 2026-12-09
 Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-07
@@ -693,7 +693,7 @@ Workday:/job/Malvern-PA/Quantitative-Model-Developer_184478-1 2026-12-07
 Workday:/job/Massachusetts/Business-Development-Representative--Application-Security-_R0350410-1 2026-12-04
 Workday:/job/McLean-VA/Cloud-Engineer--Multi-Cloud-Architecture-Patterns----CORE-Technologies_R1006944-1 2026-12-07
 Workday:/job/Midland-MI-USA/Software-Engineer_R2069649-1 2026-12-06
-Workday:/job/Milpitas-CA/AI-engineer_2642695-1 2026-12-08
+Workday:/job/Milpitas-CA/AI-engineer_2642695-1 2026-12-09
 Workday:/job/Minneapolis-Minnesota/Cloud-Engineer_R26_4393-1 2026-11-30
 Workday:/job/NYC-1285/Payment-Platform-Implementation-Engineer_R7377-1 2026-12-02
 Workday:/job/Peachtree-Corners-GA-United-States/Software-Engineer_JR_055928-1 2026-12-01
@@ -759,7 +759,7 @@ ash:0d06daee-298b-4594-a67b-8955d07adb22 2026-12-09
 ash:0dca9d25-0747-477a-94a1-1fb9b7922172 2026-12-08
 ash:0fb1f7e2-ffe4-433c-a27d-62fa7f1d880f 2026-12-09
 ash:0feab5e1-6c73-4fe6-818f-22abfc064c14 2026-12-09
-ash:10772e1c-dfad-4161-9e9e-5f34728c4745 2026-11-30
+ash:10772e1c-dfad-4161-9e9e-5f34728c4745 2026-12-09
 ash:1128ffd6-df66-4add-b32a-4aa4d3ee9571 2026-12-09
 ash:1327d083-c932-4aed-aadc-57586521ee60 2026-12-09
 ash:135405b4-f27a-42ef-8206-89caef240496 2026-11-29
@@ -775,7 +775,7 @@ ash:1cc046ce-32d7-43ad-bfea-a97214de9837 2026-12-09
 ash:1f08553b-3e9b-4c31-afa0-960edf7e5d4c 2026-11-30
 ash:1fcff8ac-eb85-47f9-9206-62937dcb1f3b 2026-12-09
 ash:2320fe69-df26-4d1d-ada6-d1a46c0e68a1 2026-12-09
-ash:23bc4e94-d63c-4933-926b-edcb69138410 2026-11-30
+ash:23bc4e94-d63c-4933-926b-edcb69138410 2026-12-09
 ash:26cfb873-f30a-4a13-b7b6-52833ea48ec9 2026-12-09
 ash:276721f0-332e-4017-8298-9cd07b1de4d1 2026-12-09
 ash:280efa84-8869-491a-8cb4-4badccbc3b42 2026-12-05
@@ -837,7 +837,7 @@ ash:6511d68f-b65d-4499-962f-7e2f75eabe3f 2026-12-04
 ash:67b832c4-8d9f-4953-ba43-ba892d06fe8a 2026-11-25
 ash:6cc63b00-3a79-4f34-ae85-7b7283ecbf1d 2026-12-09
 ash:6dfbf2fb-1154-445b-8fde-258f513be83a 2026-12-09
-ash:71c01bd2-a940-43b1-9522-218204c201be 2026-11-30
+ash:71c01bd2-a940-43b1-9522-218204c201be 2026-12-09
 ash:73875295-889e-4373-b20f-654e85c66ba4 2026-12-09
 ash:73a71747-28d3-4dda-a718-77336056e687 2026-11-27
 ash:74190b8f-c99e-4518-90c9-29ffa331631a 2026-11-30
@@ -1042,6 +1042,7 @@ gh:4734864006 2026-12-09
 gh:4735029006 2026-12-09
 gh:4735078006 2026-12-09
 gh:4735080006 2026-12-09
+gh:4735084006 2026-12-09
 gh:4751594005 2026-12-09
 gh:4755840005 2026-12-05
 gh:4758238005 2026-11-29

@@ -688,6 +688,7 @@ Workday:/job/Huntsville-AL/Software-Engineer_2627-172 2026-12-09
 Workday:/job/Illinois/Advanced-AI-Engineer_26-0536 2026-12-05
 Workday:/job/Illinois/Advanced-Security-Engineer---Adaptive-Security_26-0560 2026-12-05
 Workday:/job/Illinois/Advanced-Software-Engineer_26-0320 2026-12-05
+Workday:/job/Illinois/Advanced-Software-Engineer_26-0573 2026-12-09
 Workday:/job/Jackson-MS/Data-Scientist---MIND-Center-Clinical-Research_R00054453-1 2026-12-03
 Workday:/job/Langley-AFB-VA/Data-Scientist_R0254141-1 2026-12-02
 Workday:/job/Lincoln-NE/Applications-Developer_JR2026-00030953-1 2026-12-07
@@ -1918,6 +1919,7 @@ wd:r2224 2026-12-02
 wd:r2225 2026-12-02
 wd:r2227 2026-11-30
 wd:r2232 2026-12-05
+wd:r225700 2026-12-09
 wd:r2261 2026-12-04
 wd:r2262 2026-12-04
 wd:r23274 2026-12-05

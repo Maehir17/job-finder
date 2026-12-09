@@ -246,13 +246,20 @@ Adzuna:5989840399 2026-12-05
 Adzuna:5989840622 2026-12-04
 Adzuna:5989969751 2026-12-09
 Adzuna:5989970167 2026-12-09
+Adzuna:5989971399 2026-12-09
+Adzuna:5989973490 2026-12-09
 Adzuna:5989974324 2026-12-09
+Adzuna:5989975380 2026-12-09
 Adzuna:5989975674 2026-12-09
 Adzuna:5989975794 2026-12-09
 Adzuna:5989977203 2026-12-09
 Adzuna:5989977491 2026-12-09
+Adzuna:5989977950 2026-12-09
 Adzuna:5989978213 2026-12-09
 Adzuna:5989978573 2026-12-09
+Adzuna:5989979310 2026-12-09
+Adzuna:5989980217 2026-12-09
+Adzuna:5989981120 2026-12-09
 Adzuna:5990023855 2026-12-09
 Adzuna:5990024467 2026-12-05
 Adzuna:5990024468 2026-12-06
@@ -297,6 +304,7 @@ Adzuna:5991255492 2026-12-06
 Adzuna:5991260651 2026-12-06
 Adzuna:5991266118 2026-12-06
 Adzuna:5991320516 2026-12-09
+Adzuna:5991488818 2026-12-09
 Adzuna:5991626637 2026-12-06
 Adzuna:5991766838 2026-12-09
 Adzuna:5991767971 2026-12-08
@@ -345,6 +353,7 @@ Adzuna:5995029909 2026-12-09
 Adzuna:5995065714 2026-12-09
 Adzuna:5995066955 2026-12-09
 Adzuna:5995070980 2026-12-09
+Adzuna:5995076088 2026-12-09
 Adzuna:5995077630 2026-12-09
 Adzuna:5995077676 2026-12-09
 Keugene11:amazon-amazon-10607758 2026-11-26
@@ -642,7 +651,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-07
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-08
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-08
-Workday:/job/Arden---North-Carolina---USA/Software-Support-Engineer_R2026-4562 2026-12-08
+Workday:/job/Arden---North-Carolina---USA/Software-Support-Engineer_R2026-4562 2026-12-09
 Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-07
 Workday:/job/Austin-Texas-United-States-of-America/Embedded-Software-Engineer_3165869-1 2026-12-09
 Workday:/job/Austin-Texas-United-States-of-America/Security-Platform-Engineer_3170361-1 2026-12-09
@@ -693,7 +702,7 @@ Workday:/job/Spring-Texas-United-States-of-America/AI-and-Machine-Learning-Engin
 Workday:/job/Spring-Texas-United-States-of-America/Software-Engineer--HPC-High-Speed-Fabric-Options-Qualification-_1218496-2 2026-12-06
 Workday:/job/Sunnyvale-California-United-States-of-America/Cloud-Engineer-Graduate_1218395-2 2026-12-07
 Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202625246-1 2026-12-08
-Workday:/job/Taylor-TX/Applied-AI-Engineer_R2497-1 2026-12-08
+Workday:/job/Taylor-TX/Applied-AI-Engineer_R2497-1 2026-12-09
 Workday:/job/US---Austin-TX/Data-Engineer_REF090714W-1 2026-12-01
 Workday:/job/US---California/Forward-Deployed-AI-Engineer_R0019158-1 2026-12-08
 Workday:/job/US---Texas---Austin/Forward-Deployed-AI-Engineer_R0019158-1 2026-11-30
@@ -739,6 +748,7 @@ ash:0ccde7e2-654c-4a86-ab82-d74eb445582c 2026-12-06
 ash:0d06daee-298b-4594-a67b-8955d07adb22 2026-12-09
 ash:0dca9d25-0747-477a-94a1-1fb9b7922172 2026-12-08
 ash:0fb1f7e2-ffe4-433c-a27d-62fa7f1d880f 2026-12-09
+ash:0feab5e1-6c73-4fe6-818f-22abfc064c14 2026-12-09
 ash:10772e1c-dfad-4161-9e9e-5f34728c4745 2026-11-30
 ash:1128ffd6-df66-4add-b32a-4aa4d3ee9571 2026-12-09
 ash:1327d083-c932-4aed-aadc-57586521ee60 2026-12-09
@@ -1663,7 +1673,7 @@ wd:10340953 2026-12-06
 wd:1216528 2026-12-09
 wd:1218496 2026-12-06
 wd:14677 2026-12-07
-wd:15026 2026-12-08
+wd:15026 2026-12-09
 wd:15529 2026-12-08
 wd:19123 2026-12-08
 wd:2028719 2026-12-01
@@ -1774,6 +1784,7 @@ wd:r-005360 2026-11-26
 wd:r-085429 2026-12-07
 wd:r-100693 2026-11-30
 wd:r-100810 2026-12-01
+wd:r-100882 2026-12-09
 wd:r-15991 2026-12-08
 wd:r-436474 2026-11-30
 wd:r-501346 2026-12-08
@@ -1785,6 +1796,7 @@ wd:r-98392 2026-12-09
 wd:r0000407987 2026-12-04
 wd:r0001377 2026-11-28
 wd:r000162440 2026-12-09
+wd:r0002583 2026-12-09
 wd:r0023329 2026-12-03
 wd:r0023331 2026-12-04
 wd:r00268572 2026-12-08

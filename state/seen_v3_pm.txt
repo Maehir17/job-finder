@@ -12,7 +12,7 @@ Adzuna:5986750505 2026-12-02
 Adzuna:5989742744 2026-12-05
 Adzuna:5992110218 2026-12-07
 Adzuna:5992339630 2026-12-08
-Adzuna:5994737492 2026-12-08
+Adzuna:5994737492 2026-12-09
 Keugene11:oracle-egug.fa.us2.oraclecloud.com|cx_1-26016885 2026-11-26
 Simplify:065058c2-54dc-4886-8c9b-b8b3487fa044 2026-12-09
 Simplify:976fab88-afe9-480e-a47e-a7c75c416b28 2026-11-28
@@ -26,7 +26,7 @@ Workday:/job/New-York-NY/Marketing-Performance-Associate_JR2026-106982 2026-12-0
 Workday:/job/US---Foster-City-CA/Analyst--Global-Pricing-Strategy_REF090892W 2026-12-06
 Workday:/job/US---San-Francisco-CA/Corporate-Strategy-MBA-Intern---Summer-2027_REF091130W 2026-12-07
 Workday:/job/US---San-Francisco-CA/Marketing-Analyst--US-Marketing-Services--Community_REF090890W 2026-12-06
-Workday:/job/Work-From-Home---New-York/Partnership-Marketing---Promotions-Coordinator_JR-93776-2 2026-12-08
+Workday:/job/Work-From-Home---New-York/Partnership-Marketing---Promotions-Coordinator_JR-93776-2 2026-12-09
 ash:018c0c63-7827-4f68-b6fe-633ea32773d5 2026-11-26
 ash:03424869-528d-4db1-b099-5d7f736d1a39 2026-12-09
 ash:0ec0d715-d031-46f1-9a34-28773be116d4 2026-12-03

@@ -363,6 +363,7 @@ Keugene11:eightfold-apply.careers.microsoft.com-1970393557045558 2026-12-09
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557073425 2026-12-01
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557075456 2026-11-27
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557113257 2026-12-09
+Keugene11:eightfold-apply.careers.microsoft.com-1970393557113820 2026-12-09
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557113844 2026-12-09
 Keugene11:eightfold-lockheedmartin-996476521448 2026-12-08
 Keugene11:eightfold-lockheedmartin-996476614776 2026-12-07
@@ -395,6 +396,7 @@ Keugene11:external--08abb7cd-e955-459b-845d-51bc3b6726fe 2026-11-28
 Keugene11:external--09b85c76-5ea9-4efa-a54a-fe5548e6c474 2026-12-09
 Keugene11:external--13259da7-f6c2-464e-8a37-950bc47ad4d3 2026-12-06
 Keugene11:external--16c2d7a3-1fe5-4717-afa8-6f92a77428c4 2026-12-02
+Keugene11:external--1c2c0fd1-4c1b-4a1b-a756-0b7d56e7aea3 2026-12-09
 Keugene11:external--216d218c-5382-4100-8109-8dce34044642 2026-12-07
 Keugene11:external--243a6652-1866-46ac-8e2e-1d9ce0acb1c1 2026-12-07
 Keugene11:external--2826d282-8f4d-4136-ac55-8b63c5942327 2026-11-25
@@ -423,12 +425,14 @@ Keugene11:external--8031cb65-408a-4978-abf9-b86f85d503d9 2026-12-05
 Keugene11:external--8897b0b8-300d-49d6-ae33-16dbce5038e7 2026-11-30
 Keugene11:external--8b964b16-71d5-4956-bcb5-84d34082ab12 2026-11-25
 Keugene11:external--8ceb6dc2-349d-4498-97eb-022150ca754e 2026-12-09
+Keugene11:external--a21e3a2e-d864-4af3-b91d-fdc9d345dec3 2026-12-09
 Keugene11:external--a5b0c457-adcc-42d8-8b16-785d591a20d3 2026-12-06
 Keugene11:external--b1a19e54-e96c-4e29-95ee-dc7e81fe9592 2026-12-04
 Keugene11:external--b3468972-56ab-4076-a1ee-c523f1a719cd 2026-11-27
 Keugene11:external--b4349e33-b12e-4057-8473-34b53b9b10d3 2026-12-06
 Keugene11:external--b4da1054-8bb0-4994-ab28-a7d8190f5116 2026-12-02
 Keugene11:external--b84e71f0-da1d-40e1-809e-312f13a0dd2c 2026-11-25
+Keugene11:external--bbc03bbb-2a83-4010-a2ea-2910c3618c69 2026-12-09
 Keugene11:external--bef19ba6-9123-4bff-bece-00cc943cd954 2026-11-25
 Keugene11:external--c02e9825-8b2c-416f-be37-b45081975537 2026-11-25
 Keugene11:external--c36a93cb-1d62-4d09-8c75-624edc803b38 2026-12-09
@@ -456,6 +460,7 @@ Keugene11:icims-careers-peraton.icims.com-178214 2026-11-30
 Keugene11:icims-careers-powerschool.icims.com-53182 2026-12-07
 Keugene11:icims-datasciencecareers-analysisgroup.icims.com-3023 2026-12-08
 Keugene11:icims-jobs-vincir.icims.com-12637 2026-12-09
+Keugene11:jibe-careers.ctg.com-20643 2026-12-09
 Keugene11:jibe-careers.garmin.com-19953 2026-11-29
 Keugene11:jibe-careers.garmin.com-21486 2026-11-25
 Keugene11:jibe-careers.garmin.com-23237 2026-12-07
@@ -483,6 +488,7 @@ Keugene11:rippling-saliense-4bc9e33f-5579-4138-9294-17b43e37d8b4 2026-11-28
 Keugene11:workable-coldquanta-f1497f18f3 2026-12-06
 Keugene11:workable-datavisor-jobs-26662d53c4 2026-12-07
 Keugene11:workable-dsn-3dcc791fce 2026-12-07
+Keugene11:workable-hirehawk-75f5135280 2026-12-09
 Keugene11:workable-hirehawk-e300ae4f78 2026-12-02
 Keugene11:workable-monarch-quantum-a4277c493d 2026-12-08
 Keugene11:workable-neurohire-dot-a-i-c81e83eefa 2026-12-02
@@ -495,6 +501,7 @@ Keugene11:workable-raydar-9ffe64caed 2026-12-02
 Keugene11:workable-raydar-e6c88de2d5 2026-12-09
 Keugene11:workable-serko-ltd-2bd3d4f4de 2026-11-29
 Keugene11:workable-third-wave-systems-ca3b53b825 2026-12-09
+Keugene11:workable-thorlabs-40bc2a67b2 2026-12-09
 Keugene11:workday-amat|external-r2635328-1 2026-12-09
 Keugene11:workday-cae|career-124607-1 2026-12-05
 Keugene11:workday-generalmotors|careers_gm-jr-202625246-1 2026-12-09
@@ -657,7 +664,7 @@ Workday:/job/Austin-Texas-United-States-of-America/Embedded-Software-Engineer_31
 Workday:/job/Austin-Texas-United-States-of-America/Security-Platform-Engineer_3170361-1 2026-12-09
 Workday:/job/Boston-MA-Main-Campus/Data-Scientist_R143534-1 2026-12-07
 Workday:/job/Carlsbad-California-United-States-of-America/Product-Developer_R-027217-3 2026-11-29
-Workday:/job/Chicago-IL/Platform-Developer-I--Business-Applications_R11317-1 2026-12-08
+Workday:/job/Chicago-IL/Platform-Developer-I--Business-Applications_R11317-1 2026-12-09
 Workday:/job/Chicago-IL/Senior-ServiceNow-Platform-Engineer_R10438-1 2026-11-29
 Workday:/job/Cincinnati-OH-USA/CUBE-API-Senior-Developer_R9886-1 2026-12-04
 Workday:/job/Client-Site---Alexandria-VA/Data-Scientist_JR2026001473-1 2026-11-30
@@ -677,6 +684,7 @@ Workday:/job/Illinois/Advanced-Software-Engineer_26-0320 2026-12-05
 Workday:/job/Jackson-MS/Data-Scientist---MIND-Center-Clinical-Research_R00054453-1 2026-12-03
 Workday:/job/Langley-AFB-VA/Data-Scientist_R0254141-1 2026-12-02
 Workday:/job/Lincoln-NE/Applications-Developer_JR2026-00030953-1 2026-12-07
+Workday:/job/Lynnwood-WA/Software-Engineer_R-00198625-1 2026-12-09
 Workday:/job/Malvern-PA/Cloud-Security-Engineer--Specialist_184397-1 2026-12-01
 Workday:/job/Malvern-PA/Data-Engineer_183239-1 2026-12-03
 Workday:/job/Malvern-PA/Quantitative-Model-Developer--Specialist_182994-1 2026-12-04
@@ -709,12 +717,13 @@ Workday:/job/US---Texas---Austin/Forward-Deployed-AI-Engineer_R0019158-1 2026-11
 Workday:/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I_01861317-1 2026-12-03
 Workday:/job/US-CA-Brea-Nuclear/Programmer-Analyst_JR14360-1 2026-12-08
 Workday:/job/US-CA-Santa-Clara/Datacenter-Software-Systems-Engineer_JR2030349-1 2026-12-08
-Workday:/job/US-MA-Chelmsford-Alpha/Engineer--Software-Support-Engineering_R269184-1 2026-12-08
+Workday:/job/US-MA-Chelmsford-Alpha/Engineer--Software-Support-Engineering_R269184-1 2026-12-09
 Workday:/job/US-Nationwide-FIELD/Engineer--Genesys-Cloud-CX_20192014-1 2026-12-08
 Workday:/job/US-TX-Texas-Remote-Employees/Infrastructure-Linux-Engineer--Red-Hat-_R249737-1 2026-12-03
 Workday:/job/USA---Berkeley-MO/Associate-Product-Security-Engineer_JR2026527678-1 2026-11-26
 Workday:/job/USA---Berkeley-MO/Experienced-Configuration---Data-Management-Engineer_JR2026529456-1 2026-11-30
 Workday:/job/USA---Berkeley-MO/Mid-Level-Product-Security-Engineer_JR2026527679-1 2026-11-26
+Workday:/job/USA---El-Segundo-CA/Spacecraft-Command-and-Data-Handling--C-DH--Engineer---Millennium-Space-Systems_JR2026524451-1 2026-12-09
 Workday:/job/USA---Herndon-VA/Full-Stack-Software-Engineer--Associate-Experienced-_JR2026522836-1 2026-11-30
 Workday:/job/USA---Herndon-VA/Java-Software-Engineer--Associate-Experienced-_JR2026522825-1 2026-11-30
 Workday:/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382-1 2026-12-07
@@ -800,6 +809,7 @@ ash:4c9f8f00-0caf-4927-80da-02a3e53cb0cd 2026-12-02
 ash:4d0a056a-2792-457a-b676-a874d2a7e846 2026-11-30
 ash:4d3b7dba-bfca-45f1-867b-0b1a14e805a9 2026-12-09
 ash:4f2d9849-ad00-48d5-a22f-0cb943723999 2026-12-03
+ash:50618cb1-bd34-4b5b-99b1-dd51a4a3c457 2026-12-09
 ash:508534c6-ec5e-4b50-9d84-84d812102853 2026-11-29
 ash:50c3c9d2-4ca5-4c5e-97bd-230df5f30301 2026-11-25
 ash:50e51501-4421-496f-95ea-c793aed3bd51 2026-11-27
@@ -825,6 +835,7 @@ ash:628128f9-863e-4d98-bda5-fe737bb580bf 2026-12-09
 ash:6511d68f-b65d-4499-962f-7e2f75eabe3f 2026-12-04
 ash:67b832c4-8d9f-4953-ba43-ba892d06fe8a 2026-11-25
 ash:6cc63b00-3a79-4f34-ae85-7b7283ecbf1d 2026-12-09
+ash:6dfbf2fb-1154-445b-8fde-258f513be83a 2026-12-09
 ash:71c01bd2-a940-43b1-9522-218204c201be 2026-11-30
 ash:73875295-889e-4373-b20f-654e85c66ba4 2026-12-09
 ash:73a71747-28d3-4dda-a718-77336056e687 2026-11-27
@@ -923,6 +934,7 @@ ash:d7c53f7a-ce66-4ecb-91f6-75b1565d4d62 2026-11-30
 ash:d7dfc19d-e508-4522-91fa-e31c3b612a47 2026-12-09
 ash:da7b2a8d-e090-4ee3-b4fb-359827c6a3ec 2026-12-09
 ash:dd51d144-f0fa-466b-a083-ac8633bc4583 2026-12-09
+ash:ded9b440-0dbf-4cd8-948c-d85120dea6d0 2026-12-09
 ash:df58d473-b3d5-43c2-aaac-dd5ebe3d79f3 2026-11-30
 ash:e1643c90-3582-4f2d-b33a-8f62137d659b 2026-12-03
 ash:e1823ba3-a94c-410f-b064-217a1d71c866 2026-12-09
@@ -1021,6 +1033,7 @@ gh:4733502006 2026-12-07
 gh:4733537006 2026-12-09
 gh:4733652006 2026-12-08
 gh:4733724006 2026-12-08
+gh:4734116006 2026-12-09
 gh:4734161006 2026-12-09
 gh:4734614006 2026-12-09
 gh:4734710006 2026-12-09
@@ -1135,6 +1148,7 @@ gh:8221921003 2026-12-09
 gh:8222121003 2026-12-07
 gh:8222697003 2026-12-09
 gh:8227807003 2026-12-09
+gh:8228651003 2026-12-09
 gh:8228702003 2026-12-09
 gh:8314058 2026-11-29
 gh:8334849 2026-12-02
@@ -1151,6 +1165,7 @@ gh:8405807 2026-12-09
 gh:8406591 2026-12-09
 gh:8414742 2026-12-08
 gh:8419044 2026-12-04
+gh:8430228 2026-12-09
 gh:8430252 2026-12-06
 gh:8431244 2026-12-01
 gh:8435659 2026-12-06
@@ -1335,6 +1350,7 @@ gh:8973142002 2026-12-09
 gh:8974631002 2026-12-09
 gh:8975125002 2026-12-09
 gh:8977340002 2026-12-09
+gh:8977341002 2026-12-09
 lv:07e86c64-97a7-4140-928c-21936d90224a 2026-12-07
 lv:0e67e841-a3a2-4151-a4e5-bdaae058332e 2026-12-08
 lv:1716a82a-2aed-4473-8bc1-76fd683cd8b3 2026-12-09
@@ -1681,7 +1697,10 @@ wd:19123 2026-12-08
 wd:2028719 2026-12-01
 wd:2030715 2026-12-01
 wd:2138648 2026-12-08
+wd:261011461 2026-12-09
 wd:2640067 2026-11-29
+wd:3165869 2026-12-09
+wd:3170361 2026-12-09
 wd:325198 2026-11-26
 wd:333075 2026-12-02
 wd:334491 2026-11-30
@@ -1781,6 +1800,7 @@ wd:r-00197793 2026-12-03
 wd:r-00197973 2026-12-04
 wd:r-00197999 2026-12-08
 wd:r-00198228 2026-12-09
+wd:r-00198491 2026-12-09
 wd:r-005326 2026-12-07
 wd:r-005360 2026-11-26
 wd:r-085429 2026-12-07
@@ -1912,7 +1932,7 @@ wd:r50362 2026-12-08
 wd:r505160 2026-12-08
 wd:r55595 2026-11-29
 wd:r57476 2026-12-03
-wd:r6980 2026-12-08
+wd:r6980 2026-12-09
 wd:r75599 2026-12-01
 wd:r83165 2026-12-01
 wd:r8855 2026-11-29

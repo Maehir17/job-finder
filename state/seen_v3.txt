@@ -363,6 +363,9 @@ Adzuna:5996473478 2026-12-09
 Adzuna:5996576898 2026-12-10
 Adzuna:5996576964 2026-12-10
 Adzuna:5996658618 2026-12-10
+Adzuna:5996788041 2026-12-10
+Adzuna:5996789156 2026-12-10
+Adzuna:5996789159 2026-12-10
 Keugene11:amazon-amazon-10607758 2026-11-26
 Keugene11:apple-apple-200695350-3543 2026-12-02
 Keugene11:eightfold-apply.careers.microsoft.com-1970393556972217 2026-12-04
@@ -516,7 +519,7 @@ Simplify:02f41834-2a2e-4964-8780-2ad1148d6a18 2026-12-05
 Simplify:041afb84-f081-4dcf-9678-2ce391f86a0c 2026-11-30
 Simplify:08abb7cd-e955-459b-845d-51bc3b6726fe 2026-11-28
 Simplify:08ed91de-26c8-449f-a4b1-c48f2f815636 2026-11-29
-Simplify:09b85c76-5ea9-4efa-a54a-fe5548e6c474 2026-12-08
+Simplify:09b85c76-5ea9-4efa-a54a-fe5548e6c474 2026-12-10
 Simplify:0b03f09e-f8ed-4344-8984-f9e750cc2440 2026-12-06
 Simplify:0cec02b3-ff62-4d80-a261-00b08bf13994 2026-12-03
 Simplify:13259da7-f6c2-464e-8a37-950bc47ad4d3 2026-12-06
@@ -657,9 +660,9 @@ Workday:/job/Fort-Wayne-IN/Data-Scientist_REQ811 2026-11-30
 Workday:/job/Ft-Collins-Colorado-United-States-of-America/Systems-Software-Engineer_1214694-2 2026-12-08
 Workday:/job/Ft-Collins-Colorado-United-States-of-America/Systems-Software-Engineer_1214909-2 2026-12-01
 Workday:/job/Ft-George-G-Meade-MD/CNO-Developer_JR101594-1 2026-12-10
-Workday:/job/Houston-United-States-of-America/Graphical-Software-Developer_JR101297-1 2026-12-09
-Workday:/job/Houston-United-States-of-America/ML-Engineer--Agentic-Systems_JR101529-1 2026-12-09
-Workday:/job/Houston-United-States-of-America/Scientific-Software-Developer_JR101436-2 2026-12-09
+Workday:/job/Houston-United-States-of-America/Graphical-Software-Developer_JR101297-1 2026-12-10
+Workday:/job/Houston-United-States-of-America/ML-Engineer--Agentic-Systems_JR101529-1 2026-12-10
+Workday:/job/Houston-United-States-of-America/Scientific-Software-Developer_JR101436-2 2026-12-10
 Workday:/job/Huntsville-AL/Software-Developer-SME_R0248851-1 2026-12-08
 Workday:/job/Huntsville-AL/Software-Engineer_2627-172 2026-12-09
 Workday:/job/Illinois/Advanced-AI-Engineer_26-0536 2026-12-05
@@ -1750,7 +1753,7 @@ wd:jr100873 2026-12-10
 wd:jr100929 2026-12-10
 wd:jr101117 2026-12-08
 wd:jr101279 2026-12-04
-wd:jr101573 2026-12-09
+wd:jr101573 2026-12-10
 wd:jr101768 2026-12-10
 wd:jr102285 2026-11-30
 wd:jr102286 2026-11-30

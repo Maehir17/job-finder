@@ -720,6 +720,7 @@ Workday:/job/Malvern-PA/Data-Engineer_183239-1 2026-12-03
 Workday:/job/Malvern-PA/Quantitative-Model-Developer--Specialist_182994-1 2026-12-04
 Workday:/job/Malvern-PA/Quantitative-Model-Developer_184478-1 2026-12-07
 Workday:/job/Massachusetts/Business-Development-Representative--Application-Security-_R0350410-1 2026-12-04
+Workday:/job/McLean-VA/Associate--Data-Scientist---US-Card_R1005289-1 2026-12-11
 Workday:/job/McLean-VA/Cloud-Engineer--Multi-Cloud-Architecture-Patterns----CORE-Technologies_R1006944-1 2026-12-07
 Workday:/job/Midland-MI-USA/Software-Engineer_R2069649-1 2026-12-06
 Workday:/job/Milpitas-CA/AI-engineer_2642695-1 2026-12-09
@@ -1203,6 +1204,7 @@ gh:8355577 2026-12-11
 gh:8355591 2026-12-11
 gh:8375179 2026-12-10
 gh:8375181 2026-12-10
+gh:8379556 2026-12-11
 gh:8384186 2026-12-11
 gh:8385931 2026-12-11
 gh:8396809 2026-12-11
@@ -1708,6 +1710,7 @@ vanshb03:eb1550e2-c9b8-4d81-84d2-7bc6c9738efb 2026-12-11
 vanshb03:eb26890d-0453-44a0-8caf-d1227c95c0d8 2026-12-11
 vanshb03:ebe28036-3cfd-4e88-bd0f-c41c1a18a492 2026-12-01
 vanshb03:ec25440e-8e31-41ca-8c52-90becd34c299 2026-12-09
+vanshb03:ec26fa80-3419-4e45-9ea2-d0aad3a51b7d 2026-12-11
 vanshb03:ec873a84-f310-495d-9f5e-2d96c0c7a6c9 2026-11-30
 vanshb03:ed575980-8cfd-434e-869b-91f8f7eb7908 2026-11-27
 vanshb03:eee6960d-b6cc-4729-95bf-e3967560d725 2026-12-11

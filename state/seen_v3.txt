@@ -760,7 +760,7 @@ Workday:/job/Peachtree-Corners-GA-United-States/Software-Engineer_JR_055928-1 20
 Workday:/job/Remote---Texas/Human-Health-Data-Scientist-Radiation-Epidemiologist_R-100856-1 2026-11-27
 Workday:/job/Remote-PA-United-States-of-America/Storage-Engineer--Capacity---Data-Protection----Federal-Civilian_REQ577564-1 2026-12-11
 Workday:/job/Remote/AI-Developer_R12673-1 2026-12-02
-Workday:/job/Remote/Full-Stack-Net---UI-Focus---Remote-US_JR02936-1 2026-12-10
+Workday:/job/Remote/Full-Stack-Net---UI-Focus---Remote-US_JR02936-1 2026-12-11
 Workday:/job/Reno-NV/Associate-Software-Engineer_R322882-1 2026-11-27
 Workday:/job/Reston-VA/AI-Software-Developer_R-00198633-1 2026-12-08
 Workday:/job/Reston-VA/Salesforce-Developer--Remote_R2603890-1 2026-11-30
@@ -1874,7 +1874,7 @@ wd:jr003190 2026-12-11
 wd:jr003191 2026-12-01
 wd:jr0033471 2026-11-29
 wd:jr0289887 2026-12-11
-wd:jr02900 2026-12-10
+wd:jr02900 2026-12-11
 wd:jr10016029 2026-12-02
 wd:jr10016033 2026-12-02
 wd:jr100873 2026-12-11
@@ -2096,7 +2096,7 @@ wd:r9027 2026-12-01
 wd:r9079 2026-12-08
 wd:r90814 2026-11-30
 wd:r9093 2026-12-08
-wd:r9116 2026-12-10
+wd:r9116 2026-12-11
 wd:r9639 2026-12-11
 wd:r9809 2026-11-30
 wd:rc6650 2026-12-08

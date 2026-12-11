@@ -788,10 +788,12 @@ Workday:/job/US-CA-Santa-Clara/Datacenter-Software-Systems-Engineer_JR2030349-1 
 Workday:/job/US-MA-Chelmsford-Alpha/Engineer--Software-Support-Engineering_R269184-1 2026-12-09
 Workday:/job/US-Nationwide-FIELD/Engineer--Genesys-Cloud-CX_20192014-1 2026-12-08
 Workday:/job/US-TX-Texas-Remote-Employees/Infrastructure-Linux-Engineer--Red-Hat-_R249737-1 2026-12-03
+Workday:/job/USA---Berkeley-MO/Associate-Real-Time-Software-Engineer_JR2026530281-1 2026-12-11
 Workday:/job/USA---Berkeley-MO/Experienced-Configuration---Data-Management-Engineer_JR2026529456-1 2026-11-30
 Workday:/job/USA---El-Segundo-CA/Spacecraft-Command-and-Data-Handling--C-DH--Engineer---Millennium-Space-Systems_JR2026524451-1 2026-12-09
 Workday:/job/USA---Herndon-VA/Full-Stack-Software-Engineer--Associate-Experienced-_JR2026522836-1 2026-11-30
 Workday:/job/USA---Herndon-VA/Java-Software-Engineer--Associate-Experienced-_JR2026522825-1 2026-11-30
+Workday:/job/USA---Mesa-AZ/Numerical-Control-Programmer---Associate_JR2026529480-1 2026-12-11
 Workday:/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382-1 2026-12-07
 Workday:/job/USA---Richardson-TX/Real-Time-Software-Engineer---Simulation--Associate-or-Experienced-_JR2026530798-1 2026-11-30
 Workday:/job/USA---Saint-Charles-MO/Experienced-Configuration---Data-Management-Engineer_JR2026522068-1 2026-11-30
@@ -1191,6 +1193,10 @@ gh:5504369008 2026-12-11
 gh:5504963008 2026-12-11
 gh:5505258008 2026-12-11
 gh:5505294008 2026-12-11
+gh:5505322008 2026-12-11
+gh:5509010008 2026-12-11
+gh:5509024008 2026-12-11
+gh:5509033008 2026-12-11
 gh:6150691004 2026-12-11
 gh:6195153004 2026-12-04
 gh:6231582004 2026-11-28
@@ -1259,6 +1265,7 @@ gh:8419044 2026-12-11
 gh:8430228 2026-12-11
 gh:8430252 2026-12-06
 gh:8431244 2026-12-01
+gh:8431751 2026-12-11
 gh:8435659 2026-12-06
 gh:8435728 2026-12-06
 gh:8439954 2026-12-07
@@ -1470,6 +1477,7 @@ lv:b6214bce-71f6-4368-b4eb-055ff3742e86 2026-12-09
 lv:bddc710c-bba9-46ea-804b-91718d58f753 2026-11-29
 lv:c8bf3861-22f7-4c78-a055-f173dbdaf452 2026-12-11
 lv:ca222ecd-b659-4e3e-aee5-d85655c7bbc8 2026-12-02
+lv:ca7625e3-2cdb-4f9d-b0a4-8d4c3d172a10 2026-12-11
 lv:cd92d274-47d8-45e7-b0ad-d3fc2efa56ba 2026-12-11
 lv:ced2c220-6b5c-4e74-8e06-37d50985097c 2026-12-05
 lv:e2129679-a470-4812-81a5-61006ed6e78e 2026-12-11

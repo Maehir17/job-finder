@@ -400,6 +400,7 @@ Keugene11:eightfold-apply.careers.microsoft.com-1970393557045558 2026-12-10
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557073425 2026-12-01
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557075456 2026-11-27
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557113257 2026-12-09
+Keugene11:eightfold-apply.careers.microsoft.com-1970393557113270 2026-12-11
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557113820 2026-12-11
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557113844 2026-12-11
 Keugene11:eightfold-lockheedmartin-996476521448 2026-12-08
@@ -428,6 +429,7 @@ Keugene11:eightfold-lockheedmartin-996478285876 2026-12-07
 Keugene11:eightfold-paypal-274923791064 2026-12-11
 Keugene11:eightfold-qualcomm-446720702341 2026-12-11
 Keugene11:eightfold-qualcomm-446722449905 2026-12-09
+Keugene11:eightfold-qualcomm-446722543799 2026-12-11
 Keugene11:external--01be2107-628e-452c-8aaa-2e2adf5e2556 2026-12-09
 Keugene11:external--08abb7cd-e955-459b-845d-51bc3b6726fe 2026-11-28
 Keugene11:external--09b85c76-5ea9-4efa-a54a-fe5548e6c474 2026-12-11
@@ -438,6 +440,7 @@ Keugene11:external--216d218c-5382-4100-8109-8dce34044642 2026-12-07
 Keugene11:external--243a6652-1866-46ac-8e2e-1d9ce0acb1c1 2026-12-07
 Keugene11:external--2a4fc5cd-3165-402d-a00e-640f1d8031f4 2026-12-08
 Keugene11:external--2c8b5a58-c9ab-4efb-be82-8047d25e6570 2026-11-29
+Keugene11:external--3168621f-69ad-4b8c-a676-123c23423068 2026-12-11
 Keugene11:external--358a0331-c9a9-4924-9308-963a6a2eafed 2026-12-11
 Keugene11:external--4b3c6758-4e4f-445e-b36a-3708176b147a 2026-12-11
 Keugene11:external--4c7913ef-eae2-41a0-99be-27f42e791a56 2026-12-09
@@ -452,9 +455,11 @@ Keugene11:external--72fab0a8-114e-4990-8287-969e18eca449 2026-12-06
 Keugene11:external--7441ed91-836c-4b97-83ef-304a97f7a752 2026-11-28
 Keugene11:external--7b6e2944-fc68-4914-b5b5-040f83650899 2026-12-08
 Keugene11:external--8031cb65-408a-4978-abf9-b86f85d503d9 2026-12-05
+Keugene11:external--837f942e-61d6-40e0-82c6-fc70ed62102c 2026-12-11
 Keugene11:external--8897b0b8-300d-49d6-ae33-16dbce5038e7 2026-11-30
 Keugene11:external--8ceb6dc2-349d-4498-97eb-022150ca754e 2026-12-09
 Keugene11:external--966cc1c0-ecc9-404e-8599-652f546489b8 2026-12-11
+Keugene11:external--9c2337d8-a56b-4b2f-bc32-c2dd2f03d08a 2026-12-11
 Keugene11:external--a21e3a2e-d864-4af3-b91d-fdc9d345dec3 2026-12-09
 Keugene11:external--a5b0c457-adcc-42d8-8b16-785d591a20d3 2026-12-06
 Keugene11:external--a79f182b-2a97-4e9f-a7fc-22c3f46efa10 2026-12-11
@@ -467,6 +472,7 @@ Keugene11:external--c36a93cb-1d62-4d09-8c75-624edc803b38 2026-12-11
 Keugene11:external--c53bbe46-fa57-4eb0-ba61-89d943546e78 2026-12-11
 Keugene11:external--c5e70d7d-27e5-4a31-8461-7071143a1fad 2026-12-06
 Keugene11:external--d1793677-6679-4021-a52b-75b87bbb2676 2026-11-30
+Keugene11:external--d2f92f7f-1bdf-4b3d-ae01-3875a040704d 2026-12-11
 Keugene11:external--d3b1b57b-fec7-4885-88e4-b966925bde6e 2026-12-10
 Keugene11:external--d92ade5b-88f7-47df-9f1f-ba50026faa6b 2026-12-07
 Keugene11:external--e6cacc81-542e-4bda-8cb8-94e57cda058b 2026-12-01
@@ -484,6 +490,8 @@ Keugene11:icims-careers-peraton.icims.com-178214 2026-11-30
 Keugene11:icims-careers-powerschool.icims.com-53182 2026-12-07
 Keugene11:icims-datasciencecareers-analysisgroup.icims.com-3023 2026-12-08
 Keugene11:icims-jobs-vincir.icims.com-12637 2026-12-09
+Keugene11:jibe-careers.bge.com-30192 2026-12-11
+Keugene11:jibe-careers.comed.com-30192 2026-12-11
 Keugene11:jibe-careers.ctg.com-20643 2026-12-11
 Keugene11:jibe-careers.ctg.com-20709 2026-12-11
 Keugene11:jibe-careers.garmin.com-19953 2026-11-29
@@ -496,6 +504,7 @@ Keugene11:jibe-se.jibeapply.com-141336 2026-12-06
 Keugene11:jibe-simventions.jibeapply.com-1769 2026-12-09
 Keugene11:oracle-edyy.fa.us2.oraclecloud.com|cx_2002-17757 2026-12-11
 Keugene11:oracle-eeho.fa.us2.oraclecloud.com|cx_45001-350824 2026-11-27
+Keugene11:oracle-eeho.fa.us2.oraclecloud.com|cx_45001-351466 2026-12-11
 Keugene11:oracle-eeho.fa.us2.oraclecloud.com|cx_45001-352615 2026-12-11
 Keugene11:oracle-eihu.fa.us8.oraclecloud.com|cx-2619464 2026-11-27
 Keugene11:oracle-ejov.fa.ca2.oraclecloud.com|cx-29509 2026-11-28
@@ -529,6 +538,7 @@ Keugene11:workable-serko-ltd-2bd3d4f4de 2026-11-29
 Keugene11:workable-third-wave-systems-ca3b53b825 2026-12-11
 Keugene11:workable-thorlabs-40bc2a67b2 2026-12-11
 Keugene11:workday-amat|external-r2635328-1 2026-12-09
+Keugene11:workday-broadviewfcu|broadviewfcucareers-r4254-1 2026-12-11
 Keugene11:workday-cae|career-124607-1 2026-12-05
 Keugene11:workday-generalmotors|careers_gm-jr-202625246-1 2026-12-09
 Keugene11:workday-intuitive|irtc_careers-2627-168 2026-12-06
@@ -1516,6 +1526,7 @@ vanshb03:01cd3b84-db7b-469d-8f33-e2065ef6fe27 2026-12-03
 vanshb03:02aea57e-2c6b-46df-a40e-55fd4e43e154 2026-12-06
 vanshb03:02f5a6be-f355-4fa0-88cf-abc8c0d07495 2026-12-01
 vanshb03:03176a5a-ac86-4e1a-a8a4-9fb2042575dd 2026-12-01
+vanshb03:0334a29f-70e8-462f-ba9e-bb02d285e788 2026-12-11
 vanshb03:047cf6ae-da6b-4911-973b-57093d7dc6bb 2026-12-01
 vanshb03:050bd27a-b46a-4e3c-b622-b52a6fbd0d12 2026-11-30
 vanshb03:05139e4d-c774-4c62-b03b-199b08695f40 2026-12-01
@@ -1546,6 +1557,7 @@ vanshb03:288221b5-d327-4316-bfb5-3f5520c9ccfb 2026-12-01
 vanshb03:2a6f82d4-1182-482d-a4b6-7a4b89425637 2026-12-01
 vanshb03:2c156413-d7a1-48c1-a0a3-1be539abd981 2026-12-01
 vanshb03:2cd0ebba-7313-44bb-a451-38148691cc05 2026-12-01
+vanshb03:2d8f841a-62ca-4df9-8323-8c581bd26c7d 2026-12-11
 vanshb03:309e6b66-9be7-48c7-b284-39335711db75 2026-12-07
 vanshb03:329d13e8-c506-4848-8165-de736e273df8 2026-12-01
 vanshb03:332e9711-bc9d-4656-b204-8e3e2f92dbe5 2026-12-11
@@ -1977,6 +1989,7 @@ wd:r121940 2026-12-10
 wd:r141445 2026-11-28
 wd:r143475 2026-11-29
 wd:r143498 2026-12-01
+wd:r1661 2026-12-11
 wd:r171719 2026-12-11
 wd:r173462 2026-12-02
 wd:r173575 2026-12-11

@@ -755,6 +755,7 @@ Workday:/job/Midland-MI-USA/Software-Engineer_R2069649-1 2026-12-06
 Workday:/job/Milpitas-CA/AI-engineer_2642695-1 2026-12-09
 Workday:/job/Minneapolis-Minnesota/Cloud-Engineer_R26_4393-1 2026-11-30
 Workday:/job/NYC-1285/Payment-Platform-Implementation-Engineer_R7377-1 2026-12-02
+Workday:/job/New-York-NY/Advanced-Software-Developer--CRIT_104459-1 2026-12-11
 Workday:/job/Peachtree-Corners-GA-United-States/Software-Engineer_JR_055928-1 2026-12-01
 Workday:/job/Remote---Texas/Human-Health-Data-Scientist-Radiation-Epidemiologist_R-100856-1 2026-11-27
 Workday:/job/Remote-PA-United-States-of-America/Storage-Engineer--Capacity---Data-Protection----Federal-Civilian_REQ577564-1 2026-12-11
@@ -871,6 +872,7 @@ ash:3605bac9-3791-4778-a338-8d8beaa4a270 2026-11-30
 ash:37b29b15-09e4-41fb-90ef-848d00f00f25 2026-12-11
 ash:37ca661e-e3ba-40af-875f-934c12bc82d6 2026-12-08
 ash:38df792d-73c5-494e-8ad4-c51618614e1b 2026-12-06
+ash:39d7a585-76f5-4c39-9a5a-b4e8002cdd43 2026-12-11
 ash:3b34eb10-25b0-4a97-bd6d-05fc90ad4981 2026-12-11
 ash:3bc0ab1f-fac8-4390-9c89-471c942725c3 2026-12-08
 ash:3cfbf693-58e3-423f-87a8-a93dbd0839b0 2026-12-11
@@ -1056,6 +1058,7 @@ ash:f568de05-d557-4e70-aa12-256c637c7ef5 2026-12-11
 ash:f6cada21-0f54-4d8a-884e-e3c64edd4789 2026-12-11
 ash:f7f3523e-70c0-4c4f-bf5d-6f8e39f68d1a 2026-12-08
 ash:f8e13e37-c559-49e1-9b52-5871ce5cf2ae 2026-12-08
+ash:fb30ca50-20f9-4d2c-bb99-6687eaf519ed 2026-12-11
 ash:fd535fd3-735c-4339-ad65-864c15229d67 2026-12-09
 ash:fd8dadd2-64c9-4465-8868-dc32cdc8271d 2026-12-11
 ash:fe19209e-20bc-49c5-bb4c-04cbca8afbc6 2026-11-28
@@ -1187,6 +1190,7 @@ gh:5504138008 2026-12-09
 gh:5504369008 2026-12-11
 gh:5504963008 2026-12-11
 gh:5505258008 2026-12-11
+gh:5505294008 2026-12-11
 gh:6150691004 2026-12-11
 gh:6195153004 2026-12-04
 gh:6231582004 2026-11-28

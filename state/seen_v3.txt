@@ -390,6 +390,7 @@ Adzuna:5998623297 2026-12-11
 Adzuna:5998624799 2026-12-11
 Adzuna:5998719558 2026-12-11
 Adzuna:5998727746 2026-12-11
+Adzuna:5998828324 2026-12-11
 Keugene11:amazon-amazon-10624863 2026-12-11
 Keugene11:apple-apple-200695350-3543 2026-12-02
 Keugene11:eightfold-apply.careers.microsoft.com-1970393556972217 2026-12-04
@@ -678,7 +679,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-10
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-09
 Workday:/job/Arden---North-Carolina---USA/Software-Support-Engineer_R2026-4562 2026-12-09
-Workday:/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD 2026-12-10
+Workday:/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD 2026-12-11
 Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-07
 Workday:/job/Austin-Texas-United-States-of-America/Embedded-Software-Engineer_3165869-1 2026-12-09
 Workday:/job/Austin-Texas-United-States-of-America/Security-Platform-Engineer_3170361-1 2026-12-09
@@ -1971,7 +1972,7 @@ wd:r121940 2026-12-10
 wd:r141445 2026-11-28
 wd:r143475 2026-11-29
 wd:r143498 2026-12-01
-wd:r171719 2026-12-10
+wd:r171719 2026-12-11
 wd:r173462 2026-12-02
 wd:r173575 2026-12-11
 wd:r173577 2026-12-10

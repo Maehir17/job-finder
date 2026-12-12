@@ -400,6 +400,8 @@ Adzuna:6000213937 2026-12-12
 Adzuna:6000300346 2026-12-12
 Adzuna:6000302655 2026-12-12
 Adzuna:6000384426 2026-12-12
+Adzuna:6000487822 2026-12-12
+Adzuna:6000488112 2026-12-12
 Keugene11:amazon-amazon-10624863 2026-12-12
 Keugene11:apple-apple-200695350-3543 2026-12-02
 Keugene11:eightfold-apply.careers.microsoft.com-1970393556972217 2026-12-04
@@ -569,6 +571,7 @@ RemoteOK:1138763 2026-12-09
 Simplify:01be2107-628e-452c-8aaa-2e2adf5e2556 2026-12-09
 Simplify:02f41834-2a2e-4964-8780-2ad1148d6a18 2026-12-05
 Simplify:041afb84-f081-4dcf-9678-2ce391f86a0c 2026-11-30
+Simplify:083d3c3d-2c2a-4b76-b862-7134e9c9a2f5 2026-12-12
 Simplify:08abb7cd-e955-459b-845d-51bc3b6726fe 2026-11-28
 Simplify:08ed91de-26c8-449f-a4b1-c48f2f815636 2026-11-29
 Simplify:09b85c76-5ea9-4efa-a54a-fe5548e6c474 2026-12-12
@@ -679,6 +682,7 @@ Simplify:d78eb9fa-a618-4d48-978e-3a1aa5ea275d 2026-11-29
 Simplify:d7b313a9-3d43-43d9-80f7-e056826423db 2026-12-10
 Simplify:dbb07a3f-5d8e-4780-a9d1-5ba224ebc7de 2026-12-04
 Simplify:de9a9ad9-6f04-4abe-91d6-e8d89c552e48 2026-12-02
+Simplify:e660a39a-5321-40ed-b8e3-faaf848c2305 2026-12-12
 Simplify:e6cacc81-542e-4bda-8cb8-94e57cda058b 2026-12-01
 Simplify:e754d67f-4d8a-4fd5-854a-c19db8a64c0e 2026-12-12
 Simplify:eb6c7eef-df83-46b0-a229-541b0fc0f578 2026-12-12
@@ -706,7 +710,7 @@ Workday:/job/9777-Hydradyne---Dallas-DFW--Corp-Offices/Applications-Engineer---D
 Workday:/job/Albany-NY/AI-Context-Engineer_R4254-1 2026-12-11
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-10
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-09
-Workday:/job/Arden---North-Carolina---USA/Software-Development-Engineer_R2026-4746 2026-12-11
+Workday:/job/Arden---North-Carolina---USA/Software-Development-Engineer_R2026-4746 2026-12-12
 Workday:/job/Arden---North-Carolina---USA/Software-Support-Engineer_R2026-4562 2026-12-09
 Workday:/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD 2026-12-11
 Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-07
@@ -809,6 +813,7 @@ Workday:/job/Westminster-CO/Backend-Developer--Discovery-API_R24554-1 2026-12-07
 Workday:/job/Wright-Patt-AFB-OH---NASIC/DevOps-Engineer_HR102606-1 2026-12-12
 Workday:/job/Wright-Patterson-AFB-OH/Software-Engineer_124607-1 2026-12-03
 ash:02ca6e34-9827-4183-b05c-b73d06038640 2026-12-12
+ash:03286169-2a35-41db-b096-0044c13cfe44 2026-12-12
 ash:0336e012-d51b-49a8-a1ee-d124fa4e3fdd 2026-12-12
 ash:040aa508-cf64-4de2-b609-abb114a62e5a 2026-12-12
 ash:0634670b-946f-4ed0-b05b-1f8b41fc0fe7 2026-12-10

@@ -703,6 +703,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/climavision-data-platform-
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/macmillan-content-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-11
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/miratech-middle-full-stack-engineer-react-java?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-10
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/one-applied-scientist-foundation-models 2026-12-02
+WeWorkRemotely:https://weworkremotely.com/remote-jobs/onekey-mls-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-12
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/protective-life-associate-data-engineer-obsidian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-12
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer 2026-12-05
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-08

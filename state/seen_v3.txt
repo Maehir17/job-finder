@@ -781,7 +781,7 @@ Workday:/job/Sunnyvale-California-United-States-of-America/Cloud-Engineer-Gradua
 Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202625246-1 2026-12-08
 Workday:/job/TG---HQ---Dallas-Office/Data-Engineer_JR2023-23738 2026-12-11
 Workday:/job/Taylor-TX/Applied-AI-Engineer_R2497-1 2026-12-09
-Workday:/job/Texas-USA/AI-Engineer_R2026-1360 2026-12-10
+Workday:/job/Texas-USA/AI-Engineer_R2026-1360 2026-12-12
 Workday:/job/US---Austin-TX/Data-Engineer_REF090714W-1 2026-12-01
 Workday:/job/US---California/Forward-Deployed-AI-Engineer_R0019158-1 2026-12-08
 Workday:/job/US---Denver-CO/Software-Engineer--Agentic-Developer_REF090196W 2026-12-11

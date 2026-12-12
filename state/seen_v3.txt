@@ -403,6 +403,7 @@ Adzuna:6000384426 2026-12-12
 Adzuna:6000394808 2026-12-12
 Adzuna:6000487822 2026-12-12
 Adzuna:6000488112 2026-12-12
+Adzuna:6000759405 2026-12-12
 Keugene11:amazon-amazon-10624863 2026-12-12
 Keugene11:apple-apple-200695350-3543 2026-12-02
 Keugene11:eightfold-apply.careers.microsoft.com-1970393556972217 2026-12-04
@@ -714,7 +715,7 @@ Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communicatio
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-09
 Workday:/job/Arden---North-Carolina---USA/Software-Development-Engineer_R2026-4746 2026-12-12
 Workday:/job/Arden---North-Carolina---USA/Software-Support-Engineer_R2026-4562 2026-12-09
-Workday:/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD 2026-12-11
+Workday:/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD 2026-12-12
 Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-07
 Workday:/job/Austin-Texas-United-States-of-America/Embedded-Software-Engineer_3165869-1 2026-12-09
 Workday:/job/Austin-Texas-United-States-of-America/Security-Platform-Engineer_3170361-1 2026-12-09

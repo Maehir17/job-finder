@@ -386,7 +386,7 @@ Adzuna:5998729711 2026-12-11
 Adzuna:5998759383 2026-12-11
 Adzuna:5998762387 2026-12-11
 Adzuna:5998828324 2026-12-12
-Adzuna:5999137492 2026-12-11
+Adzuna:5999137492 2026-12-12
 Adzuna:5999139290 2026-12-11
 Adzuna:5999147468 2026-12-11
 Adzuna:5999633717 2026-12-12
@@ -797,6 +797,7 @@ Workday:/job/US-Nationwide-FIELD/Engineer--Genesys-Cloud-CX_20192014-1 2026-12-0
 Workday:/job/US-TX-Texas-Remote-Employees/Infrastructure-Linux-Engineer--Red-Hat-_R249737-1 2026-12-03
 Workday:/job/USA---Berkeley-MO/Associate-Real-Time-Software-Engineer_JR2026530281-1 2026-12-11
 Workday:/job/USA---Berkeley-MO/Experienced-Configuration---Data-Management-Engineer_JR2026529456-1 2026-11-30
+Workday:/job/USA---El-Segundo-CA/Entry-level-Software-Engineer-Developers_JR2026529869-1 2026-12-12
 Workday:/job/USA---El-Segundo-CA/Spacecraft-Command-and-Data-Handling--C-DH--Engineer---Millennium-Space-Systems_JR2026524451-1 2026-12-09
 Workday:/job/USA---Herndon-VA/Full-Stack-Software-Engineer--Associate-Experienced-_JR2026522836-1 2026-11-30
 Workday:/job/USA---Herndon-VA/Java-Software-Engineer--Associate-Experienced-_JR2026522825-1 2026-11-30

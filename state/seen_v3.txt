@@ -709,7 +709,7 @@ Workday:/job/Chicago-IL/Platform-Developer-I--Business-Applications_R11317-1 202
 Workday:/job/Chicago-IL/Senior-ServiceNow-Platform-Engineer_R10438-1 2026-11-29
 Workday:/job/Cincinnati-OH-USA/CUBE-API-Senior-Developer_R9886-1 2026-12-04
 Workday:/job/Client-Site---Alexandria-VA/Data-Scientist_JR2026001473-1 2026-11-30
-Workday:/job/Client-Site---Washington-DC/AI-assisted-Full-Stack-Developer_JR2026001491-1 2026-12-11
+Workday:/job/Client-Site---Washington-DC/AI-assisted-Full-Stack-Developer_JR2026001491-1 2026-12-12
 Workday:/job/Durham-NC/Full-Stack-Engineer_2137800-1 2026-12-10
 Workday:/job/FL-St-Petersburg/Platform-Engineer_R13025-1 2026-12-01
 Workday:/job/Farmington-Connecticut/CMM-Programmer_R-10474-1 2026-12-05
@@ -727,7 +727,7 @@ Workday:/job/Huntsville-AL/Software-Engineer_2627-172 2026-12-09
 Workday:/job/Illinois/Advanced-AI-Engineer_26-0536 2026-12-05
 Workday:/job/Illinois/Advanced-Security-Engineer---Adaptive-Security_26-0560 2026-12-05
 Workday:/job/Illinois/Advanced-Software-Engineer_26-0320 2026-12-05
-Workday:/job/Illinois/Advanced-Software-Engineer_26-0573 2026-12-09
+Workday:/job/Illinois/Advanced-Software-Engineer_26-0573 2026-12-12
 Workday:/job/Jackson-MS/Data-Scientist---MIND-Center-Clinical-Research_R00054453-1 2026-12-11
 Workday:/job/Jersey-City-NJ/Software-Developer--AVP_10080145-WD 2026-12-09
 Workday:/job/Langley-AFB-VA/Data-Scientist_R0254141-1 2026-12-02
@@ -794,6 +794,7 @@ Workday:/job/United-States---Massachusetts---Cambridge/Informatics-and-AI-Engine
 Workday:/job/University-of-Nevada-Reno---Main-Campus/Multimedia-Programmer--Libraries_R0154403-1 2026-12-03
 Workday:/job/WV---Home/DevOps-Engineer_HR102606-1 2026-12-07
 Workday:/job/Waltham-MA/AI-Engineer-I_R-971 2026-12-04
+Workday:/job/Washington/Advanced-AI-Engineer_26-0533 2026-12-12
 Workday:/job/Westlake-TX/Full-Stack-Engineer_2137801-2 2026-12-10
 Workday:/job/Westminster-CO/Backend-Developer--Discovery-API_R24554-1 2026-12-07
 Workday:/job/Wright-Patt-AFB-OH---NASIC/DevOps-Engineer_HR102606-1 2026-12-12
@@ -1655,6 +1656,7 @@ vanshb03:7803ce9c-7595-45b1-8288-ee7794d42d92 2026-12-02
 vanshb03:78b9daf6-13af-4bab-9e61-b888d3694430 2026-11-29
 vanshb03:792f2acf-1f76-43d2-94b2-6346e423ddb7 2026-12-01
 vanshb03:7ae6fd19-c6d8-4ba8-9c35-ccc5dd237326 2026-11-30
+vanshb03:7afc768c-5f3b-4b02-aa76-c73b7589aa5c 2026-12-12
 vanshb03:7b35cad9-e4f4-4e0b-9bff-05fe69a5192e 2026-12-12
 vanshb03:7c10417c-172b-4a4e-a570-d4275e6c2d1e 2026-12-01
 vanshb03:7c9ec11c-8b8a-40fb-a6c5-1251c7334a0e 2026-12-01
@@ -1802,7 +1804,7 @@ wd:10325070 2026-11-30
 wd:10332851 2026-11-30
 wd:10340846 2026-12-10
 wd:10340953 2026-12-06
-wd:10341888 2026-12-11
+wd:10341888 2026-12-12
 wd:1216528 2026-12-11
 wd:1218496 2026-12-06
 wd:14677 2026-12-11
@@ -1824,7 +1826,7 @@ wd:3165869 2026-12-09
 wd:3170361 2026-12-09
 wd:333075 2026-12-02
 wd:334491 2026-11-30
-wd:334997 2026-12-11
+wd:334997 2026-12-12
 wd:335293 2026-11-28
 wd:335372 2026-12-09
 wd:335559 2026-11-29

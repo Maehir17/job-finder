@@ -554,6 +554,7 @@ Keugene11:workable-serko-ltd-2bd3d4f4de 2026-11-29
 Keugene11:workable-third-wave-systems-ca3b53b825 2026-12-12
 Keugene11:workable-thorlabs-40bc2a67b2 2026-12-12
 Keugene11:workday-amat|external-r2635328-1 2026-12-09
+Keugene11:workday-boeing|external_careers-jr2026529869-1 2026-12-12
 Keugene11:workday-broadviewfcu|broadviewfcucareers-r4254-1 2026-12-12
 Keugene11:workday-cae|career-124607-1 2026-12-05
 Keugene11:workday-generalmotors|careers_gm-jr-202625246-1 2026-12-09
@@ -563,6 +564,7 @@ Keugene11:workday-ms|private-pt-jr047262 2026-12-07
 Keugene11:workday-pae|amentum_careers-r0174735-3 2026-12-10
 Keugene11:workday-snc|snc_external_career_site-r0031452-1 2026-11-28
 Keugene11:workday-stjude|stjude-jr8286-1 2026-12-12
+Keugene11:workday-trinzic|trinzic_careers-r3002155-1 2026-12-12
 Recruitee:2856151 2026-12-08
 RemoteOK:1138104 2026-11-28
 RemoteOK:1138185 2026-12-01
@@ -1223,6 +1225,8 @@ gh:5509010008 2026-12-12
 gh:5509024008 2026-12-12
 gh:5509033008 2026-12-12
 gh:5509035008 2026-12-12
+gh:5509038008 2026-12-12
+gh:5509041008 2026-12-12
 gh:5509047008 2026-12-12
 gh:5509055008 2026-12-12
 gh:5509058008 2026-12-12

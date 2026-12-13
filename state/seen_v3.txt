@@ -732,6 +732,7 @@ Workday:/job/Memphis-TN/AI-Scientific-Computing-Engineer_JR8286-1 2026-12-12
 Workday:/job/Miami-FL-Job-Posting-Location/Future-Builder---Software-Engineer_R26_0000004247-1 2026-12-12
 Workday:/job/Midland-MI-USA/Software-Engineer_R2069649-1 2026-12-06
 Workday:/job/Milpitas-CA/AI-engineer_2642695-1 2026-12-09
+Workday:/job/Milwaukee-Wisconsin-United-States/Project-Software-Engineer_R26-9047 2026-12-13
 Workday:/job/Minneapolis-Minnesota/Cloud-Engineer_R26_4393-1 2026-11-30
 Workday:/job/NYC-1285/Payment-Platform-Implementation-Engineer_R7377-1 2026-12-02
 Workday:/job/New-York-NY/Advanced-Software-Developer--CRIT_104459-1 2026-12-13
@@ -777,7 +778,7 @@ Workday:/job/USA---Mesa-AZ/Numerical-Control-Programmer---Associate_JR2026529480
 Workday:/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382-1 2026-12-07
 Workday:/job/USA---Richardson-TX/Real-Time-Software-Engineer---Simulation--Associate-or-Experienced-_JR2026530798-1 2026-11-30
 Workday:/job/USA---Saint-Charles-MO/Experienced-Configuration---Data-Management-Engineer_JR2026522068-1 2026-11-30
-Workday:/job/USA-IL-Scott-AFB/Dashboard-Developer--Mid-Level_RQ224500-1 2026-12-12
+Workday:/job/USA-IL-Scott-AFB/Dashboard-Developer--Mid-Level_RQ224500-1 2026-12-13
 Workday:/job/USA-OH-Cincinnati/Software-Support-Engineer_R0098542-2 2026-12-04
 Workday:/job/USA-OH-Columbus/Software-Engineer---Identity---Access-Management_JR0157497-1 2026-12-06
 Workday:/job/USA-VA-Falls-Church/Cloud-DevOps-Engineer_RQ233132-1 2026-12-08
@@ -2009,7 +2010,7 @@ wd:r028178 2026-12-08
 wd:r028180 2026-12-09
 wd:r030779 2026-12-10
 wd:r05032 2026-12-12
-wd:r078903 2026-12-12
+wd:r078903 2026-12-13
 wd:r08915 2026-11-29
 wd:r10262843 2026-12-05
 wd:r10263121 2026-12-12
@@ -2023,7 +2024,7 @@ wd:r143475 2026-11-29
 wd:r143498 2026-12-01
 wd:r1661 2026-12-13
 wd:r171719 2026-12-13
-wd:r171932 2026-12-12
+wd:r171932 2026-12-13
 wd:r173462 2026-12-02
 wd:r173575 2026-12-13
 wd:r173577 2026-12-10

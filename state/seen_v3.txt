@@ -740,7 +740,7 @@ Workday:/job/New-York-NY/ML-Engineer_R-2026-1250 2026-12-12
 Workday:/job/Peachtree-Corners-GA-United-States/Software-Engineer_JR_055928-1 2026-12-01
 Workday:/job/Remote-PA-United-States-of-America/Storage-Engineer--Capacity---Data-Protection----Federal-Civilian_REQ577564-1 2026-12-11
 Workday:/job/Remote/AI-Developer_R12673-1 2026-12-02
-Workday:/job/Remote/Full-Stack-Net---UI-Focus---Remote-US_JR02936-1 2026-12-12
+Workday:/job/Remote/Full-Stack-Net---UI-Focus---Remote-US_JR02936-1 2026-12-13
 Workday:/job/Reston-VA/AI-Software-Developer_R-00198633-1 2026-12-08
 Workday:/job/Reston-VA/Salesforce-Developer--Remote_R2603890-1 2026-11-30
 Workday:/job/SAN-JOSE/Cloud-Support-Engineer_R56415-1 2026-12-12
@@ -769,6 +769,7 @@ Workday:/job/US-MA-Chelmsford-Alpha/Engineer--Software-Support-Engineering_R2691
 Workday:/job/US-Nationwide-FIELD/Engineer--Genesys-Cloud-CX_20192014-1 2026-12-08
 Workday:/job/US-TX-Texas-Remote-Employees/Infrastructure-Linux-Engineer--Red-Hat-_R249737-1 2026-12-03
 Workday:/job/USA---Berkeley-MO/Associate-Real-Time-Software-Engineer_JR2026530281-1 2026-12-11
+Workday:/job/USA---Berkeley-MO/Associate-Software-Engineer_JR2026524131-2 2026-12-13
 Workday:/job/USA---Berkeley-MO/Experienced-Configuration---Data-Management-Engineer_JR2026529456-1 2026-11-30
 Workday:/job/USA---El-Segundo-CA/Entry-level-Software-Engineer-Developers_JR2026529869-1 2026-12-13
 Workday:/job/USA---El-Segundo-CA/Spacecraft-Command-and-Data-Handling--C-DH--Engineer---Millennium-Space-Systems_JR2026524451-1 2026-12-09
@@ -1859,7 +1860,7 @@ wd:jr003190 2026-12-12
 wd:jr003191 2026-12-01
 wd:jr0033471 2026-11-29
 wd:jr0289887 2026-12-13
-wd:jr02900 2026-12-12
+wd:jr02900 2026-12-13
 wd:jr10016029 2026-12-02
 wd:jr10016033 2026-12-02
 wd:jr10017126 2026-12-13

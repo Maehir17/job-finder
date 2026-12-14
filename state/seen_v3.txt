@@ -727,7 +727,7 @@ Workday:/job/US-MA-Chelmsford-Alpha/Engineer--Software-Support-Engineering_R2691
 Workday:/job/US-Nationwide-FIELD/Engineer--Genesys-Cloud-CX_20192014-1 2026-12-08
 Workday:/job/US-TX-Texas-Remote-Employees/Infrastructure-Linux-Engineer--Red-Hat-_R249737-1 2026-12-03
 Workday:/job/USA---Berkeley-MO/Associate-Real-Time-Software-Engineer_JR2026530281-1 2026-12-11
-Workday:/job/USA---Berkeley-MO/Associate-Software-Engineer_JR2026524131-2 2026-12-13
+Workday:/job/USA---Berkeley-MO/Associate-Software-Engineer_JR2026524131-2 2026-12-14
 Workday:/job/USA---Berkeley-MO/Experienced-Configuration---Data-Management-Engineer_JR2026529456-1 2026-11-30
 Workday:/job/USA---El-Segundo-CA/Entry-level-Software-Engineer-Developers_JR2026529869-1 2026-12-13
 Workday:/job/USA---El-Segundo-CA/Spacecraft-Command-and-Data-Handling--C-DH--Engineer---Millennium-Space-Systems_JR2026524451-1 2026-12-09

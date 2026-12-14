@@ -696,7 +696,7 @@ Workday:/job/Malvern-PA/Quantitative-Model-Developer_184478-1 2026-12-07
 Workday:/job/Massachusetts/Business-Development-Representative--Application-Security-_R0350410-1 2026-12-04
 Workday:/job/McLean-VA/Associate--Data-Scientist---US-Card_R1005289-1 2026-12-11
 Workday:/job/McLean-VA/Cloud-Engineer--Multi-Cloud-Architecture-Patterns----CORE-Technologies_R1006944-1 2026-12-07
-Workday:/job/Memphis-TN/AI-Scientific-Computing-Engineer_JR8286-1 2026-12-12
+Workday:/job/Memphis-TN/AI-Scientific-Computing-Engineer_JR8286-1 2026-12-14
 Workday:/job/Miami-FL-Job-Posting-Location/Future-Builder---Software-Engineer_R26_0000004247-1 2026-12-14
 Workday:/job/Midland-MI-USA/Software-Engineer_R2069649-1 2026-12-06
 Workday:/job/Milpitas-CA/AI-engineer_2642695-1 2026-12-09

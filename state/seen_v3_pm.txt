@@ -16,6 +16,8 @@ Adzuna:6002679898 2026-12-14
 Breezy:85b8909d6cc7 2026-12-14
 Simplify:065058c2-54dc-4886-8c9b-b8b3487fa044 2026-12-14
 Simplify:d214353d-3393-460d-802e-6966a8fbac28 2026-12-06
+Workday:/job/California---San-Francisco/Summer-2027-Intern---Product-Marketing--Missionforce_JR369152-1 2026-12-14
+Workday:/job/California---San-Francisco/Summer-2027-Intern---Product-Marketing--Missionforce_JR369152-3 2026-12-14
 Workday:/job/California---San-Francisco/Summer-2027-Intern---Product-Solutions---Strategy--Financial-Services_JR369852-1 2026-12-01
 Workday:/job/Fremont-CA/Associate-Technical-Program-Manager_R58303-1 2026-12-03
 Workday:/job/New-York-NY/Investment-Strategist_R0011791-1 2026-11-30

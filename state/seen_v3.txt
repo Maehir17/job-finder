@@ -405,6 +405,7 @@ Keugene11:eightfold-lockheedmartin-996478247901 2026-12-12
 Keugene11:eightfold-lockheedmartin-996478257782 2026-12-07
 Keugene11:eightfold-lockheedmartin-996478279706 2026-12-08
 Keugene11:eightfold-lockheedmartin-996478285876 2026-12-07
+Keugene11:eightfold-lockheedmartin-996478494863 2026-12-14
 Keugene11:eightfold-paypal-274923791064 2026-12-11
 Keugene11:eightfold-qualcomm-446720702341 2026-12-11
 Keugene11:eightfold-qualcomm-446722449905 2026-12-09
@@ -413,9 +414,11 @@ Keugene11:external--01be2107-628e-452c-8aaa-2e2adf5e2556 2026-12-09
 Keugene11:external--083d3c3d-2c2a-4b76-b862-7134e9c9a2f5 2026-12-14
 Keugene11:external--09b85c76-5ea9-4efa-a54a-fe5548e6c474 2026-12-14
 Keugene11:external--0ec07291-13ab-4c54-9e72-6cd5860c6f55 2026-12-14
+Keugene11:external--127c2c68-37d3-4f23-9b36-558d6f11ae5b 2026-12-14
 Keugene11:external--13259da7-f6c2-464e-8a37-950bc47ad4d3 2026-12-06
 Keugene11:external--16c2d7a3-1fe5-4717-afa8-6f92a77428c4 2026-12-02
 Keugene11:external--1c2c0fd1-4c1b-4a1b-a756-0b7d56e7aea3 2026-12-13
+Keugene11:external--1ca27197-f747-42a8-9d9e-8798f95af621 2026-12-14
 Keugene11:external--216d218c-5382-4100-8109-8dce34044642 2026-12-07
 Keugene11:external--243a6652-1866-46ac-8e2e-1d9ce0acb1c1 2026-12-07
 Keugene11:external--2a4fc5cd-3165-402d-a00e-640f1d8031f4 2026-12-08
@@ -428,6 +431,7 @@ Keugene11:external--4ddd3857-d361-49d5-8681-942b34a1fbb4 2026-12-11
 Keugene11:external--55c81698-7c96-4416-a407-d50dd5bc93fb 2026-12-05
 Keugene11:external--57cd1391-688b-4573-80e7-d8644566e77f 2026-12-14
 Keugene11:external--5cf6a2cd-9809-4187-89d7-3fe3471e592d 2026-12-07
+Keugene11:external--5d6370f7-6e0a-4440-b30b-01e126691703 2026-12-14
 Keugene11:external--72fab0a8-114e-4990-8287-969e18eca449 2026-12-06
 Keugene11:external--7b6e2944-fc68-4914-b5b5-040f83650899 2026-12-08
 Keugene11:external--8031cb65-408a-4978-abf9-b86f85d503d9 2026-12-05
@@ -466,6 +470,8 @@ Keugene11:icims-careers-cotiviti.icims.com-20757 2026-12-04
 Keugene11:icims-careers-cotiviti.icims.com-22412 2026-12-09
 Keugene11:icims-careers-cotiviti.icims.com-24250 2026-12-14
 Keugene11:icims-careers-peraton.icims.com-178214 2026-11-30
+Keugene11:icims-careers-peraton.icims.com-183654 2026-12-14
+Keugene11:icims-careers-peraton.icims.com-184207 2026-12-14
 Keugene11:icims-careers-powerschool.icims.com-53182 2026-12-07
 Keugene11:icims-datasciencecareers-analysisgroup.icims.com-3023 2026-12-08
 Keugene11:icims-jobs-vincir.icims.com-12637 2026-12-09
@@ -483,6 +489,7 @@ Keugene11:oracle-edyy.fa.us2.oraclecloud.com|cx_2002-17757 2026-12-14
 Keugene11:oracle-eeho.fa.us2.oraclecloud.com|cx_45001-351465 2026-12-14
 Keugene11:oracle-eeho.fa.us2.oraclecloud.com|cx_45001-351466 2026-12-12
 Keugene11:oracle-eeho.fa.us2.oraclecloud.com|cx_45001-352615 2026-12-11
+Keugene11:oracle-eihu.fa.us8.oraclecloud.com|cx-2619997 2026-12-14
 Keugene11:oracle-fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-397292 2026-12-12
 Keugene11:oracle-hdjq.fa.us2.oraclecloud.com|cx_1-26014464 2026-12-06
 Keugene11:oracle-iawmqy.fa.ocs.oraclecloud.com|careers-297772 2026-12-09
@@ -939,6 +946,7 @@ ash:ada3a2c2-69f6-4e9e-a787-5ec9d9afb233 2026-12-13
 ash:ae1d4c72-7e9a-491b-bc8b-babffe19f48a 2026-12-14
 ash:aed82c6d-3de1-45a2-927b-374397f35d8a 2026-12-14
 ash:af814647-d15d-476e-88d6-c9bcae7877ce 2026-12-14
+ash:afbb911e-31db-4cfc-959a-87bbe8912f09 2026-12-14
 ash:b188e3dd-8a02-4fcf-aa3a-13b04cdf19c9 2026-12-10
 ash:b4cce243-31a6-425e-9bda-abe650630e24 2026-12-12
 ash:b7384773-a966-48ef-a92c-b64b6f70fd90 2026-12-05
@@ -1239,6 +1247,7 @@ gh:8476926 2026-12-14
 gh:8477977 2026-12-14
 gh:8484197 2026-12-14
 gh:8484198 2026-12-14
+gh:8485159 2026-12-14
 gh:8485348 2026-12-14
 gh:8728737002 2026-12-06
 gh:8743440002 2026-12-13
@@ -1415,6 +1424,7 @@ gh:8982051002 2026-12-14
 gh:8983728002 2026-12-14
 lv:04574532-71bf-401a-ad8a-7f0cf7ea0f95 2026-12-14
 lv:07e86c64-97a7-4140-928c-21936d90224a 2026-12-07
+lv:0ace7e70-b83d-44e1-b895-b9176662fbf2 2026-12-14
 lv:0e67e841-a3a2-4151-a4e5-bdaae058332e 2026-12-08
 lv:1716a82a-2aed-4473-8bc1-76fd683cd8b3 2026-12-12
 lv:1c81d5e6-89e8-4445-b938-c871c37d68d8 2026-12-14
@@ -1865,6 +1875,7 @@ wd:jr105333 2026-12-14
 wd:jr105826 2026-12-14
 wd:jr106399 2026-12-10
 wd:jr106400 2026-12-01
+wd:jr106462 2026-12-14
 wd:jr106482 2026-12-14
 wd:jr106835 2026-12-07
 wd:jr107241 2026-12-06
@@ -1965,6 +1976,7 @@ wd:r017198 2026-12-07
 wd:r017305 2026-12-04
 wd:r017338 2026-12-02
 wd:r017354 2026-12-08
+wd:r017410 2026-12-14
 wd:r0175096 2026-12-01
 wd:r0175863 2026-12-14
 wd:r0177513 2026-12-12

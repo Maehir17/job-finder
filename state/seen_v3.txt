@@ -370,6 +370,7 @@ Adzuna:6001151765 2026-12-13
 Adzuna:6001167544 2026-12-14
 Adzuna:6001531566 2026-12-14
 Adzuna:6002020097 2026-12-14
+Adzuna:6003220407 2026-12-14
 Keugene11:amazon-amazon-10624863 2026-12-14
 Keugene11:apple-apple-200695350-3543 2026-12-02
 Keugene11:eightfold-apply.careers.microsoft.com-1970393556972217 2026-12-04
@@ -693,7 +694,7 @@ Workday:/job/Milwaukee-Wisconsin-United-States/Project-Software-Engineer_R26-904
 Workday:/job/Minneapolis-Minnesota/Cloud-Engineer_R26_4393-1 2026-11-30
 Workday:/job/NYC-1285/Payment-Platform-Implementation-Engineer_R7377-1 2026-12-02
 Workday:/job/New-York-NY/Advanced-Software-Developer--CRIT_104459-1 2026-12-14
-Workday:/job/New-York-NY/ML-Engineer_R-2026-1250 2026-12-13
+Workday:/job/New-York-NY/ML-Engineer_R-2026-1250 2026-12-14
 Workday:/job/Peachtree-Corners-GA-United-States/Software-Engineer_JR_055928-1 2026-12-01
 Workday:/job/Remote-PA-United-States-of-America/Storage-Engineer--Capacity---Data-Protection----Federal-Civilian_REQ577564-1 2026-12-14
 Workday:/job/Remote/AI-Developer_R12673-1 2026-12-02
@@ -1819,6 +1820,7 @@ wd:jr122210 2026-12-09
 wd:jr141551 2026-12-02
 wd:jr14340 2026-11-30
 wd:jr2026001479 2026-12-06
+wd:jr2026001492 2026-12-14
 wd:jr2026001501 2026-12-14
 wd:jr2026001502 2026-12-14
 wd:jr202640731 2026-12-12
@@ -1862,7 +1864,7 @@ wd:r-436474 2026-11-30
 wd:r-501346 2026-12-08
 wd:r-501477 2026-12-13
 wd:r-52187 2026-12-08
-wd:r-83513 2026-12-12
+wd:r-83513 2026-12-14
 wd:r-97294 2026-12-14
 wd:r-97300 2026-12-11
 wd:r-98392 2026-12-14

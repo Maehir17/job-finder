@@ -688,7 +688,7 @@ Workday:/job/Memphis-TN/AI-Scientific-Computing-Engineer_JR8286-1 2026-12-12
 Workday:/job/Miami-FL-Job-Posting-Location/Future-Builder---Software-Engineer_R26_0000004247-1 2026-12-13
 Workday:/job/Midland-MI-USA/Software-Engineer_R2069649-1 2026-12-06
 Workday:/job/Milpitas-CA/AI-engineer_2642695-1 2026-12-09
-Workday:/job/Milwaukee-Wisconsin-United-States/Project-Software-Engineer_R26-9047 2026-12-13
+Workday:/job/Milwaukee-Wisconsin-United-States/Project-Software-Engineer_R26-9047 2026-12-14
 Workday:/job/Minneapolis-Minnesota/Cloud-Engineer_R26_4393-1 2026-11-30
 Workday:/job/NYC-1285/Payment-Platform-Implementation-Engineer_R7377-1 2026-12-02
 Workday:/job/New-York-NY/Advanced-Software-Developer--CRIT_104459-1 2026-12-14
@@ -1722,9 +1722,9 @@ wd:3165869 2026-12-09
 wd:3170361 2026-12-09
 wd:333075 2026-12-02
 wd:334491 2026-11-30
-wd:334997 2026-12-13
+wd:334997 2026-12-14
 wd:335372 2026-12-09
-wd:335520 2026-12-13
+wd:335520 2026-12-14
 wd:335569 2026-12-01
 wd:335608 2026-12-01
 wd:335625 2026-12-01
@@ -1732,8 +1732,8 @@ wd:335741 2026-12-04
 wd:335775 2026-12-09
 wd:335816 2026-12-11
 wd:335885 2026-12-09
-wd:336038 2026-12-13
-wd:336046 2026-12-13
+wd:336038 2026-12-14
+wd:336046 2026-12-14
 wd:38181 2026-11-30
 wd:44827 2026-12-01
 wd:46400 2026-12-09
@@ -1759,8 +1759,8 @@ wd:j290145 2026-12-09
 wd:j290565 2026-12-08
 wd:jr-0002406 2026-11-30
 wd:jr-000811 2026-12-14
-wd:jr-0110471 2026-12-12
-wd:jr-0110475 2026-12-12
+wd:jr-0110471 2026-12-14
+wd:jr-0110475 2026-12-14
 wd:jr-024572 2026-12-10
 wd:jr-025145 2026-12-01
 wd:jr-026778 2026-12-08

@@ -457,6 +457,7 @@ Keugene11:external--a21e3a2e-d864-4af3-b91d-fdc9d345dec3 2026-12-09
 Keugene11:external--a5b0c457-adcc-42d8-8b16-785d591a20d3 2026-12-06
 Keugene11:external--a79f182b-2a97-4e9f-a7fc-22c3f46efa10 2026-12-14
 Keugene11:external--b1a19e54-e96c-4e29-95ee-dc7e81fe9592 2026-12-04
+Keugene11:external--b42047f7-23eb-4bdc-bab9-356e7d25acbb 2026-12-15
 Keugene11:external--b4349e33-b12e-4057-8473-34b53b9b10d3 2026-12-06
 Keugene11:external--b4da1054-8bb0-4994-ab28-a7d8190f5116 2026-12-02
 Keugene11:external--bbc03bbb-2a83-4010-a2ea-2910c3618c69 2026-12-09
@@ -493,6 +494,8 @@ Keugene11:jibe-careers.ctg.com-20709 2026-12-14
 Keugene11:jibe-careers.garmin.com-23237 2026-12-07
 Keugene11:jibe-careers.jhuapl.edu-59653 2026-12-04
 Keugene11:jibe-jobs.incommpayments.com-22566 2026-12-07
+Keugene11:jibe-peraton.jibeapply.com-183654 2026-12-15
+Keugene11:jibe-peraton.jibeapply.com-184207 2026-12-15
 Keugene11:jibe-se.jibeapply.com-141336 2026-12-06
 Keugene11:jibe-simventions.jibeapply.com-1769 2026-12-09
 Keugene11:oracle-edyy.fa.us2.oraclecloud.com|cx_2002-17757 2026-12-14
@@ -526,7 +529,7 @@ Keugene11:workable-third-wave-systems-ca3b53b825 2026-12-12
 Keugene11:workable-thorlabs-40bc2a67b2 2026-12-13
 Keugene11:workday-amat|external-r2635328-1 2026-12-09
 Keugene11:workday-boeing|external_careers-jr2026529869-1 2026-12-14
-Keugene11:workday-broadviewfcu|broadviewfcucareers-r4254-1 2026-12-12
+Keugene11:workday-broadviewfcu|broadviewfcucareers-r4254-1 2026-12-15
 Keugene11:workday-cae|career-124607-1 2026-12-05
 Keugene11:workday-generalmotors|careers_gm-jr-202625246-1 2026-12-09
 Keugene11:workday-intuitive|irtc_careers-2627-168 2026-12-06
@@ -1235,6 +1238,7 @@ gh:8396809 2026-12-15
 gh:8401961 2026-12-08
 gh:8405807 2026-12-15
 gh:8406591 2026-12-11
+gh:8410762002 2026-12-15
 gh:8414742 2026-12-08
 gh:8419044 2026-12-15
 gh:8430228 2026-12-13

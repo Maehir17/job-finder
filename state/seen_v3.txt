@@ -690,6 +690,7 @@ Workday:/job/Illinois/Advanced-Software-Engineer_26-0320 2026-12-05
 Workday:/job/Illinois/Advanced-Software-Engineer_26-0573 2026-12-12
 Workday:/job/Jackson-MS/Data-Scientist---MIND-Center-Clinical-Research_R00054453-1 2026-12-11
 Workday:/job/Jersey-City-NJ/Software-Developer--AVP_10080145-WD 2026-12-09
+Workday:/job/Karnataka-IN/Software-Engineer---AI_JR0000047516-1 2026-12-15
 Workday:/job/Langley-AFB-VA/Data-Scientist_R0254141-1 2026-12-02
 Workday:/job/Lincoln-NE/Applications-Developer_JR2026-00030953-1 2026-12-07
 Workday:/job/Lincoln-NE/XMLNAME-NET-Software-Developer_JR2026-00031029 2026-12-10

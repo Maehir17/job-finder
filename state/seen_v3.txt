@@ -395,6 +395,7 @@ Adzuna:6004997995 2026-12-15
 Adzuna:6005155015 2026-12-15
 Adzuna:6005155209 2026-12-15
 Adzuna:6005204211 2026-12-15
+Adzuna:6005333295 2026-12-15
 Keugene11:amazon-amazon-10624863 2026-12-15
 Keugene11:apple-apple-200695350-3543 2026-12-02
 Keugene11:eightfold-apply.careers.microsoft.com-1970393556972217 2026-12-04
@@ -754,6 +755,7 @@ Workday:/job/Silver-Spring-MD/BI-QlikSense-Software-Developer_R9858-1 2026-12-15
 Workday:/job/South-San-Francisco/Machine-Learning-Engineer--Agentic-Science-Generative-Models--AI-for-Biology---Translation_202612-132158 2026-12-14
 Workday:/job/Spring-Texas-United-States-of-America/AI-and-Machine-Learning-Engineer_1209939-2 2026-12-07
 Workday:/job/Spring-Texas-United-States-of-America/Software-Engineer--HPC-High-Speed-Fabric-Options-Qualification-_1218496-2 2026-12-06
+Workday:/job/Spring-Texas-United-States/Data-Scientist_3171880-1 2026-12-15
 Workday:/job/Sunnyvale-California-United-States-of-America/Cloud-Engineer-Graduate_1218395-2 2026-12-07
 Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202625246-1 2026-12-08
 Workday:/job/TG---HQ---Dallas-Office/Data-Engineer_JR2023-23738 2026-12-11
@@ -1031,6 +1033,7 @@ ash:f34f48b7-9890-4426-878f-5ee92e8dc119 2026-12-12
 ash:f3f3ba4c-cc37-44fe-a8b1-5aa4553c3092 2026-12-15
 ash:f49a041e-de9d-4bf3-9500-18e30908202b 2026-12-15
 ash:f4cba44f-827b-4e1b-8600-d45f8e2865c7 2026-12-11
+ash:f4e8a433-ae96-44ac-a7f9-97070335395f 2026-12-15
 ash:f524ef6b-6a8a-4d73-b7ff-eac85bd6c887 2026-12-04
 ash:f568de05-d557-4e70-aa12-256c637c7ef5 2026-12-15
 ash:f6cada21-0f54-4d8a-884e-e3c64edd4789 2026-12-15
@@ -1793,6 +1796,7 @@ wd:2642402 2026-12-15
 wd:2642917 2026-12-15
 wd:3165869 2026-12-09
 wd:3170361 2026-12-09
+wd:3171880 2026-12-15
 wd:333075 2026-12-02
 wd:334997 2026-12-14
 wd:335372 2026-12-09

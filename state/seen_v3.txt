@@ -358,8 +358,10 @@ Adzuna:6001167544 2026-12-15
 Adzuna:6001228653 2026-12-15
 Adzuna:6001531566 2026-12-15
 Adzuna:6002020097 2026-12-14
+Adzuna:6002582006 2026-12-15
 Adzuna:6002666821 2026-12-15
 Adzuna:6002941027 2026-12-15
+Adzuna:6003130304 2026-12-15
 Adzuna:6003220407 2026-12-14
 Adzuna:6003578579 2026-12-15
 Adzuna:6003672650 2026-12-15
@@ -379,6 +381,7 @@ Adzuna:6004225280 2026-12-15
 Adzuna:6004507483 2026-12-15
 Adzuna:6004524947 2026-12-15
 Adzuna:6004609612 2026-12-15
+Adzuna:6004845558 2026-12-15
 Keugene11:amazon-amazon-10624863 2026-12-15
 Keugene11:apple-apple-200695350-3543 2026-12-02
 Keugene11:eightfold-apply.careers.microsoft.com-1970393556972217 2026-12-04
@@ -653,6 +656,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/onekey-mls-data-engineer?u
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/protective-life-associate-data-engineer-obsidian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-15
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer 2026-12-05
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/sentilink-founding-mobile-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-08
+WeWorkRemotely:https://weworkremotely.com/remote-jobs/unisys-storage-engineer-capacity-data-protection-federal-civilian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-15
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/vetsez-junior-appian-integration-developer-remote-opportunity 2026-12-02
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-engineer 2026-12-05
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-07

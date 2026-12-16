@@ -703,6 +703,7 @@ Workday:/job/Karnataka-IN/Software-Engineer---AI_JR0000047516-1 2026-12-15
 Workday:/job/Langley-AFB-VA/Data-Scientist_R0254141-1 2026-12-02
 Workday:/job/Lincoln-NE/Applications-Developer_JR2026-00030953-1 2026-12-07
 Workday:/job/Lincoln-NE/XMLNAME-NET-Software-Developer_JR2026-00031029 2026-12-10
+Workday:/job/Longmont-CO/Scientific-Software-Engineer_R24594-1 2026-12-16
 Workday:/job/Louisville-KY/Software-Engineer_R-434202-1 2026-12-10
 Workday:/job/Lynnwood-WA/Software-Engineer_R-00198625-1 2026-12-14
 Workday:/job/MN---St-Paul/Cloud-Automation-Developer_R-54059-1 2026-12-16
@@ -1989,7 +1990,7 @@ wd:req-04131 2026-12-15
 wd:req-13097 2026-12-09
 wd:req-13137 2026-12-09
 wd:req-22659 2026-12-16
-wd:req-48662 2026-12-15
+wd:req-48662 2026-12-16
 wd:req-49293 2026-12-15
 wd:req102244 2026-12-09
 wd:req383432 2026-12-13

@@ -723,6 +723,7 @@ Workday:/job/Chicago-IL/Data-Engineer_JR-1065782-1 2026-12-16
 Workday:/job/Chicago-IL/Platform-Developer-I--Business-Applications_R11317-1 2026-12-09
 Workday:/job/Cincinnati-OH-USA/CUBE-API-Senior-Developer_R9886-1 2026-12-04
 Workday:/job/Client-Site---Washington-DC/AI-assisted-Full-Stack-Developer_JR2026001491-1 2026-12-15
+Workday:/job/Client-Site---Washington-DC/Cloud-Developer_JR2026001531-1 2026-12-16
 Workday:/job/Conshohocken-PA/Enterprise-Applications-Salesforce-Developer_REQ26-1180 2026-12-16
 Workday:/job/Dallas/AI-Engineer_R0020633-1 2026-12-15
 Workday:/job/Durham-NC/Full-Stack-Engineer_2137800-1 2026-12-10
@@ -1335,6 +1336,7 @@ gh:8743440002 2026-12-13
 gh:8753321002 2026-12-16
 gh:8802854002 2026-12-16
 gh:8886620002 2026-12-05
+gh:8889311002 2026-12-16
 gh:8922042002 2026-12-03
 gh:8922361002 2026-12-02
 gh:8926072002 2026-12-06
@@ -1875,6 +1877,7 @@ wd:jr2026001479 2026-12-06
 wd:jr2026001492 2026-12-15
 wd:jr2026001501 2026-12-14
 wd:jr2026001502 2026-12-14
+wd:jr2026001532 2026-12-16
 wd:jr202640731 2026-12-12
 wd:jr2026524131 2026-12-14
 wd:jr2026524451 2026-12-09
@@ -1893,6 +1896,7 @@ wd:jr368953 2026-12-10
 wd:jr370566 2026-12-11
 wd:jr371805 2026-12-13
 wd:jr38524 2026-12-04
+wd:jr38650 2026-12-16
 wd:jr500763 2026-12-12
 wd:jr5077 2026-12-05
 wd:jr5129 2026-12-07

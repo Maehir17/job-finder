@@ -704,6 +704,7 @@ Workday:/job/Durham-NC/Full-Stack-Engineer_2137800-1 2026-12-10
 Workday:/job/Farmington-Connecticut/CMM-Programmer_R-10474-1 2026-12-05
 Workday:/job/Ft-Collins-Colorado-United-States-of-America/Systems-Software-Engineer_1214694-2 2026-12-08
 Workday:/job/Ft-George-G-Meade-MD/CNO-Developer_JR101594-1 2026-12-15
+Workday:/job/Georgia--Home-Based/Installation-Engineer--Software_R2026-1478 2026-12-16
 Workday:/job/Houston-TX-USA/Junior-Java-Developer_73078-1 2026-12-14
 Workday:/job/Houston-United-States-of-America/Graphical-Software-Developer_JR101297-1 2026-12-10
 Workday:/job/Houston-United-States-of-America/ML-Engineer--Agentic-Systems_JR101529-1 2026-12-14

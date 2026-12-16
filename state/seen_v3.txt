@@ -540,6 +540,7 @@ Simplify:151e40b2-9133-4372-aaaf-9abf682abc11 2026-12-09
 Simplify:15343a9f-8596-4e85-8334-745e019dad63 2026-12-07
 Simplify:16c2d7a3-1fe5-4717-afa8-6f92a77428c4 2026-12-16
 Simplify:1848ff70-3e41-44c2-9070-8e9091a9c9c8 2026-12-15
+Simplify:185cc5fc-d8d0-48d4-a243-58dd6784f750 2026-12-16
 Simplify:188a38a1-4785-459b-a478-891d98adf1d6 2026-12-04
 Simplify:1a6786b0-124e-4cef-8339-bfc1223a65e7 2026-12-09
 Simplify:1c2c0fd1-4c1b-4a1b-a756-0b7d56e7aea3 2026-12-13
@@ -721,6 +722,7 @@ Workday:/job/NYC-1285/Payment-Platform-Implementation-Engineer_R7377-1 2026-12-0
 Workday:/job/New-York-NY/Advanced-Software-Developer--CRIT_104459-1 2026-12-15
 Workday:/job/New-York-NY/ML-Engineer_R-2026-1250 2026-12-15
 Workday:/job/Omaha-Nebraska/Associate-Automation---AI-Engineer_Req-041581-1 2026-12-16
+Workday:/job/Remote---VA/Information-Assurance--IA--Security-Engineer_JR2026001523-1 2026-12-16
 Workday:/job/Remote-PA-United-States-of-America/Storage-Engineer--Capacity---Data-Protection----Federal-Civilian_REQ577564-1 2026-12-14
 Workday:/job/Remote/AI-Developer_R12673-1 2026-12-02
 Workday:/job/Remote/Full-Stack-Net---UI-Focus---Remote-US_JR02936-1 2026-12-13
@@ -760,8 +762,8 @@ Workday:/job/USA-IL-Scott-AFB/Dashboard-Developer--Mid-Level_RQ224500-1 2026-12-
 Workday:/job/USA-NC-Fort-Bragg/Full-Stack-Engineer--DevOps-Focus-_RQ232088-1 2026-12-15
 Workday:/job/USA-OH-Cincinnati/Software-Support-Engineer_R0098542-2 2026-12-04
 Workday:/job/USA-OH-Columbus/Software-Engineer---Identity---Access-Management_JR0157497-1 2026-12-06
-Workday:/job/USA-Remote/Cloud-Engineer_JR2026001504-1 2026-12-15
-Workday:/job/USA-Remote/Cloud-Engineer_JR2026001508-1 2026-12-15
+Workday:/job/USA-Remote/Cloud-Engineer_JR2026001504-1 2026-12-16
+Workday:/job/USA-Remote/Cloud-Engineer_JR2026001508-1 2026-12-16
 Workday:/job/USA-VA-Falls-Church/Cloud-DevOps-Engineer_RQ233132-1 2026-12-08
 Workday:/job/United-States---Massachusetts---Cambridge/Informatics-and-AI-Engineer--Biotherapeutics_4966440-1 2026-12-09
 Workday:/job/University-of-Nevada-Reno---Main-Campus/Multimedia-Programmer--Libraries_R0154403-1 2026-12-03
@@ -1696,6 +1698,7 @@ wd:50730 2026-12-07
 wd:580726 2026-12-14
 wd:7351 2026-12-02
 wd:84812 2026-12-16
+wd:9638 2026-12-16
 wd:hr102514 2026-12-08
 wd:hr102604 2026-12-03
 wd:hr102605 2026-12-13
@@ -1953,6 +1956,9 @@ wd:r260031409 2026-12-09
 wd:r2601580 2026-12-05
 wd:r2602147 2026-12-03
 wd:r2603954 2026-12-02
+wd:r2603961 2026-12-16
+wd:r2604106 2026-12-16
+wd:r2604107 2026-12-16
 wd:r2613668 2026-12-03
 wd:r266266 2026-12-04
 wd:r29361 2026-12-16

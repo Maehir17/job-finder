@@ -672,6 +672,7 @@ Simplify:fc96342b-9d7c-4f3f-a93e-70d935ac86b4 2026-12-02
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/brillio-ai-full-stack-developer-r01574587?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-10
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/climavision-data-platform-engineer 2026-12-05
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/climavision-data-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-09
+WeWorkRemotely:https://weworkremotely.com/remote-jobs/m3usa-software-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-16
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/macmillan-content-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-11
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/miratech-middle-full-stack-engineer-react-java?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-10
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/one-applied-scientist-foundation-models 2026-12-02
@@ -809,6 +810,7 @@ ash:0336e012-d51b-49a8-a1ee-d124fa4e3fdd 2026-12-14
 ash:040aa508-cf64-4de2-b609-abb114a62e5a 2026-12-15
 ash:0634670b-946f-4ed0-b05b-1f8b41fc0fe7 2026-12-10
 ash:06c2599d-4dd5-4f97-843f-7194b546f042 2026-12-09
+ash:08024ed8-a6e4-4f71-922e-4164627f06ae 2026-12-16
 ash:0861b9c6-fa81-475b-98b3-5c15667e818b 2026-12-07
 ash:08f6edf4-3314-4cb8-855f-f08b32fab0c8 2026-12-02
 ash:0ad40d59-6e70-4081-8123-4864fc1b12d8 2026-12-16
@@ -937,6 +939,7 @@ ash:903aed62-86b7-4fe1-8c61-4d29442fac93 2026-12-12
 ash:90e5e445-c726-4a0a-95eb-6787ca809ce0 2026-12-06
 ash:92427d56-1621-4662-b71e-c1166f51e5ed 2026-12-16
 ash:92762061-bc95-4569-b55e-8e019ec09018 2026-12-16
+ash:927bbf18-fe12-4cca-8ee2-3dfaa500a4a3 2026-12-16
 ash:939892e5-5273-4bfc-8c41-a6c51cabb228 2026-12-09
 ash:96816505-e1c3-4c64-a11c-46604998a0e5 2026-12-05
 ash:9a76592e-9e71-40b2-bf8c-54144a07df6b 2026-12-12
@@ -1215,6 +1218,7 @@ gh:6283943004 2026-12-16
 gh:6284137004 2026-12-13
 gh:6284304004 2026-12-13
 gh:6288624004 2026-12-15
+gh:6288853004 2026-12-16
 gh:6294059004 2026-12-16
 gh:712321 2026-12-09
 gh:712325 2026-12-09

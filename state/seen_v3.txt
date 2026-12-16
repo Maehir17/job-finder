@@ -312,6 +312,7 @@ Adzuna:5999838270 2026-12-14
 Adzuna:5999838768 2026-12-14
 Adzuna:6000213937 2026-12-16
 Adzuna:6000300346 2026-12-15
+Adzuna:6000302196 2026-12-16
 Adzuna:6000302655 2026-12-16
 Adzuna:6000384426 2026-12-15
 Adzuna:6000394808 2026-12-15
@@ -402,11 +403,13 @@ Keugene11:eightfold-lockheedmartin-996476614776 2026-12-07
 Keugene11:eightfold-lockheedmartin-996476941037 2026-12-07
 Keugene11:eightfold-lockheedmartin-996477266764 2026-12-06
 Keugene11:eightfold-lockheedmartin-996477413298 2026-12-16
+Keugene11:eightfold-lockheedmartin-996477413305 2026-12-16
 Keugene11:eightfold-lockheedmartin-996477470812 2026-12-06
 Keugene11:eightfold-lockheedmartin-996477503118 2026-12-08
 Keugene11:eightfold-lockheedmartin-996477672236 2026-12-05
 Keugene11:eightfold-lockheedmartin-996477795467 2026-12-14
 Keugene11:eightfold-lockheedmartin-996477987748 2026-12-06
+Keugene11:eightfold-lockheedmartin-996477990513 2026-12-16
 Keugene11:eightfold-lockheedmartin-996478246659 2026-12-05
 Keugene11:eightfold-lockheedmartin-996478247901 2026-12-12
 Keugene11:eightfold-lockheedmartin-996478257782 2026-12-07
@@ -418,6 +421,7 @@ Keugene11:eightfold-qualcomm-446720702341 2026-12-11
 Keugene11:eightfold-qualcomm-446722449905 2026-12-09
 Keugene11:eightfold-qualcomm-446722543799 2026-12-16
 Keugene11:external--01be2107-628e-452c-8aaa-2e2adf5e2556 2026-12-09
+Keugene11:external--0382be13-ec9a-4047-baf2-2978cbe7e73b 2026-12-16
 Keugene11:external--083d3c3d-2c2a-4b76-b862-7134e9c9a2f5 2026-12-16
 Keugene11:external--09b85c76-5ea9-4efa-a54a-fe5548e6c474 2026-12-15
 Keugene11:external--0e681e89-b9ed-4e19-9f6f-acbece0337cc 2026-12-16
@@ -444,6 +448,7 @@ Keugene11:external--5cf6a2cd-9809-4187-89d7-3fe3471e592d 2026-12-07
 Keugene11:external--5d6370f7-6e0a-4440-b30b-01e126691703 2026-12-16
 Keugene11:external--72fab0a8-114e-4990-8287-969e18eca449 2026-12-06
 Keugene11:external--7b6e2944-fc68-4914-b5b5-040f83650899 2026-12-08
+Keugene11:external--7d09d6b7-8e44-4532-a634-d53d9d9c7d0d 2026-12-16
 Keugene11:external--8031cb65-408a-4978-abf9-b86f85d503d9 2026-12-05
 Keugene11:external--837f942e-61d6-40e0-82c6-fc70ed62102c 2026-12-15
 Keugene11:external--8ceb6dc2-349d-4498-97eb-022150ca754e 2026-12-09
@@ -452,9 +457,11 @@ Keugene11:external--966cc1c0-ecc9-404e-8599-652f546489b8 2026-12-16
 Keugene11:external--99862a1c-0ee4-48da-b1f2-cedb287f4aa1 2026-12-16
 Keugene11:external--9c2337d8-a56b-4b2f-bc32-c2dd2f03d08a 2026-12-15
 Keugene11:external--9e8cb023-db8b-4685-9ad8-992b79b5d934 2026-12-16
+Keugene11:external--9f14147b-5770-4e13-bb8a-1cb0477dbc57 2026-12-16
 Keugene11:external--a21e3a2e-d864-4af3-b91d-fdc9d345dec3 2026-12-09
 Keugene11:external--a5b0c457-adcc-42d8-8b16-785d591a20d3 2026-12-06
 Keugene11:external--a79f182b-2a97-4e9f-a7fc-22c3f46efa10 2026-12-14
+Keugene11:external--a87d4727-74ae-4e3e-8895-a7ee09e70026 2026-12-16
 Keugene11:external--afd28428-b573-4eca-9081-28b2a369f806 2026-12-16
 Keugene11:external--b1a19e54-e96c-4e29-95ee-dc7e81fe9592 2026-12-04
 Keugene11:external--b42047f7-23eb-4bdc-bab9-356e7d25acbb 2026-12-16
@@ -474,6 +481,7 @@ Keugene11:external--d3b1b57b-fec7-4885-88e4-b966925bde6e 2026-12-10
 Keugene11:external--d42625ac-cea4-4554-9034-c0f91fd192a8 2026-12-16
 Keugene11:external--d92ade5b-88f7-47df-9f1f-ba50026faa6b 2026-12-07
 Keugene11:external--e660a39a-5321-40ed-b8e3-faaf848c2305 2026-12-16
+Keugene11:external--edb6c91f-a9bd-4c37-845b-ee36e97b561f 2026-12-16
 Keugene11:external--ef97a765-1fbc-480b-ba36-77cd4ce26007 2026-12-06
 Keugene11:external--f2f72f52-8cb1-435f-8aaf-e674750e8315 2026-12-05
 Keugene11:external--f40b30d4-bec6-411a-88e9-7307cfbd07f8 2026-12-04
@@ -494,6 +502,7 @@ Keugene11:jibe-careers.comed.com-30192 2026-12-12
 Keugene11:jibe-careers.ctg.com-20643 2026-12-13
 Keugene11:jibe-careers.ctg.com-20709 2026-12-14
 Keugene11:jibe-careers.garmin.com-23237 2026-12-07
+Keugene11:jibe-careers.international.com-62578 2026-12-16
 Keugene11:jibe-careers.jhuapl.edu-59653 2026-12-04
 Keugene11:jibe-jobs.incommpayments.com-22566 2026-12-07
 Keugene11:jibe-peraton.jibeapply.com-183654 2026-12-16
@@ -505,6 +514,7 @@ Keugene11:oracle-eeho.fa.us2.oraclecloud.com|cx_45001-351465 2026-12-16
 Keugene11:oracle-eeho.fa.us2.oraclecloud.com|cx_45001-351466 2026-12-16
 Keugene11:oracle-eeho.fa.us2.oraclecloud.com|cx_45001-352615 2026-12-11
 Keugene11:oracle-eihu.fa.us8.oraclecloud.com|cx-2619997 2026-12-16
+Keugene11:oracle-fa-espx-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-2441628 2026-12-16
 Keugene11:oracle-fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-3004087 2026-12-16
 Keugene11:oracle-fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-397292 2026-12-12
 Keugene11:oracle-fa-extu-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-3505 2026-12-16
@@ -522,6 +532,7 @@ Keugene11:workable-dsn-3dcc791fce 2026-12-07
 Keugene11:workable-hirehawk-75f5135280 2026-12-13
 Keugene11:workable-hirehawk-e300ae4f78 2026-12-02
 Keugene11:workable-monarch-quantum-a4277c493d 2026-12-08
+Keugene11:workable-neurohire-dot-a-i-05c3f4ef3f 2026-12-16
 Keugene11:workable-neurohire-dot-a-i-c81e83eefa 2026-12-02
 Keugene11:workable-neurohire-dot-a-i-e9df458526 2026-12-08
 Keugene11:workable-persimmons-ai-36b8626d97 2026-12-06
@@ -720,6 +731,7 @@ Workday:/job/Ft-Collins-Colorado-United-States-of-America/Systems-Software-Engin
 Workday:/job/Ft-George-G-Meade-MD/CNO-Developer_JR101594-1 2026-12-15
 Workday:/job/Georgia--Home-Based/Installation-Engineer--Software_R2026-1478 2026-12-16
 Workday:/job/Houston-TX-USA/Junior-Java-Developer_73078-1 2026-12-14
+Workday:/job/Houston-Texas-United-States-of-America/HPC---AI-Performance-Engineer_1206826-3 2026-12-16
 Workday:/job/Houston-United-States-of-America/Graphical-Software-Developer_JR101297-1 2026-12-10
 Workday:/job/Houston-United-States-of-America/ML-Engineer--Agentic-Systems_JR101529-1 2026-12-14
 Workday:/job/Houston-United-States-of-America/Scientific-Software-Developer_JR101436-2 2026-12-10
@@ -953,6 +965,7 @@ ash:927bbf18-fe12-4cca-8ee2-3dfaa500a4a3 2026-12-16
 ash:939892e5-5273-4bfc-8c41-a6c51cabb228 2026-12-09
 ash:96816505-e1c3-4c64-a11c-46604998a0e5 2026-12-05
 ash:9a76592e-9e71-40b2-bf8c-54144a07df6b 2026-12-12
+ash:9bc256fa-6ca6-4dbf-b954-60d5b77467d5 2026-12-16
 ash:9c1aa1f3-b4d0-48fa-814b-37d36ad0ad2e 2026-12-05
 ash:9cccd88a-e87d-46cc-ad09-cd5d039ff742 2026-12-12
 ash:9d0d825c-08be-4460-82f1-ef464029d588 2026-12-08
@@ -1069,6 +1082,7 @@ ash:f8e13e37-c559-49e1-9b52-5871ce5cf2ae 2026-12-08
 ash:fb30ca50-20f9-4d2c-bb99-6687eaf519ed 2026-12-16
 ash:fd535fd3-735c-4339-ad65-864c15229d67 2026-12-09
 ash:fd8dadd2-64c9-4465-8868-dc32cdc8271d 2026-12-16
+ash:fe581188-2bc1-4fce-856d-2df0936a7f56 2026-12-16
 ash:ffc62ec0-01f8-435e-ad5d-6d482a756d53 2026-12-13
 gh:4505107009 2026-12-06
 gh:4526002009 2026-12-05
@@ -1160,6 +1174,9 @@ gh:5323298007 2026-12-16
 gh:5326415007 2026-12-16
 gh:5327218007 2026-12-16
 gh:5327273007 2026-12-16
+gh:5328427007 2026-12-16
+gh:5328511007 2026-12-16
+gh:5329017007 2026-12-16
 gh:5329241007 2026-12-16
 gh:5468939008 2026-12-05
 gh:5471539008 2026-12-04
@@ -1295,11 +1312,13 @@ gh:8469139 2026-12-16
 gh:8469242 2026-12-16
 gh:8469399 2026-12-16
 gh:8469412 2026-12-16
+gh:8469448 2026-12-16
 gh:8469643 2026-12-16
 gh:8470849 2026-12-16
 gh:8476922 2026-12-16
 gh:8476924 2026-12-16
 gh:8476926 2026-12-16
+gh:8477099 2026-12-16
 gh:8477674 2026-12-16
 gh:8477977 2026-12-16
 gh:8484197 2026-12-14
@@ -1544,6 +1563,8 @@ sr:3743990017451476 2026-12-16
 sr:3743990017470206 2026-12-16
 sr:3743990017471636 2026-12-16
 sr:3743990017492606 2026-12-16
+sr:3743990017496466 2026-12-16
+sr:3743990017496516 2026-12-16
 sr:744000159509479 2026-12-03
 sr:744000159511839 2026-12-03
 sr:744000159977020 2026-12-05
@@ -2032,6 +2053,7 @@ wd:r2314 2026-12-16
 wd:r23274 2026-12-05
 wd:r23394 2026-12-07
 wd:r23435 2026-12-08
+wd:r23452 2026-12-16
 wd:r23515 2026-12-16
 wd:r24290 2026-12-14
 wd:r24766 2026-12-07
@@ -2063,6 +2085,7 @@ wd:r57476 2026-12-03
 wd:r57806 2026-12-16
 wd:r6980 2026-12-09
 wd:r70673 2026-12-10
+wd:r8497 2026-12-16
 wd:r9079 2026-12-08
 wd:r9093 2026-12-08
 wd:r9116 2026-12-13
@@ -2102,6 +2125,7 @@ wk:539019225b 2026-12-16
 wk:57c5a446bd 2026-12-12
 wk:77bb1c64e0 2026-12-06
 wk:978be86c01 2026-12-08
+wk:992f511f7e 2026-12-16
 wk:9cc75fb6ce 2026-12-16
 wk:a4277c493d 2026-12-08
 wk:a9dc1388ba 2026-12-07

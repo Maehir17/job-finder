@@ -744,6 +744,7 @@ Workday:/job/Longmont-CO/Scientific-Software-Engineer_R24594-1 2026-12-16
 Workday:/job/Louisville-KY/Software-Engineer_R-434202-1 2026-12-10
 Workday:/job/Lynnwood-WA/Software-Engineer_R-00198625-1 2026-12-14
 Workday:/job/MN---St-Paul/Cloud-Automation-Developer_R-54059-1 2026-12-16
+Workday:/job/Madison-WI/Front-end-Developer_JR10017529-1 2026-12-17
 Workday:/job/Malvern-PA/Cloud-Engineer--Specialist_179294-1 2026-12-13
 Workday:/job/Malvern-PA/Data-Engineer_183239-1 2026-12-03
 Workday:/job/Malvern-PA/Quantitative-Model-Developer--Specialist_182994-1 2026-12-04

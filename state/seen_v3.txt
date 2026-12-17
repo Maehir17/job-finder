@@ -704,7 +704,7 @@ Workday:/job/Chicago-IL/Data-Engineer_JR-1065782-1 2026-12-17
 Workday:/job/Chicago-IL/Platform-Developer-I--Business-Applications_R11317-1 2026-12-09
 Workday:/job/Cincinnati-OH-USA/CUBE-API-Senior-Developer_R9886-1 2026-12-04
 Workday:/job/Client-Site---Washington-DC/AI-assisted-Full-Stack-Developer_JR2026001491-1 2026-12-15
-Workday:/job/Client-Site---Washington-DC/Cloud-Developer_JR2026001531-1 2026-12-16
+Workday:/job/Client-Site---Washington-DC/Cloud-Developer_JR2026001531-1 2026-12-17
 Workday:/job/Conshohocken-PA/Enterprise-Applications-Salesforce-Developer_REQ26-1180 2026-12-17
 Workday:/job/Dallas/AI-Engineer_R0020633-1 2026-12-15
 Workday:/job/Durham-NC/Full-Stack-Engineer_2137800-1 2026-12-10
@@ -748,7 +748,7 @@ Workday:/job/Milwaukee-Wisconsin-United-States/Project-Software-Engineer_R26-904
 Workday:/job/New-York-NY/Advanced-Software-Developer--CRIT_104459-1 2026-12-15
 Workday:/job/New-York-NY/ML-Engineer_R-2026-1250 2026-12-16
 Workday:/job/Omaha-Nebraska/Associate-Automation---AI-Engineer_Req-041581-1 2026-12-17
-Workday:/job/Remote---VA/Information-Assurance--IA--Security-Engineer_JR2026001523-1 2026-12-16
+Workday:/job/Remote---VA/Information-Assurance--IA--Security-Engineer_JR2026001523-1 2026-12-17
 Workday:/job/Remote-PA-United-States-of-America/Storage-Engineer--Capacity---Data-Protection----Federal-Civilian_REQ577564-1 2026-12-14
 Workday:/job/Remote/Full-Stack-Net---UI-Focus---Remote-US_JR02936-1 2026-12-13
 Workday:/job/Reston-VA/AI-Software-Developer_R-00198633-1 2026-12-08
@@ -791,8 +791,8 @@ Workday:/job/USA-IL-Scott-AFB/Dashboard-Developer--Mid-Level_RQ224500-1 2026-12-
 Workday:/job/USA-NC-Fort-Bragg/Full-Stack-Engineer--DevOps-Focus-_RQ232088-1 2026-12-16
 Workday:/job/USA-OH-Cincinnati/Software-Support-Engineer_R0098542-2 2026-12-04
 Workday:/job/USA-OH-Columbus/Software-Engineer---Identity---Access-Management_JR0157497-1 2026-12-06
-Workday:/job/USA-Remote/Cloud-Engineer_JR2026001504-1 2026-12-16
-Workday:/job/USA-Remote/Cloud-Engineer_JR2026001508-1 2026-12-16
+Workday:/job/USA-Remote/Cloud-Engineer_JR2026001504-1 2026-12-17
+Workday:/job/USA-Remote/Cloud-Engineer_JR2026001508-1 2026-12-17
 Workday:/job/USA-VA-Falls-Church/Cloud-DevOps-Engineer_RQ233132-1 2026-12-08
 Workday:/job/United-States---Massachusetts---Cambridge/Informatics-and-AI-Engineer--Biotherapeutics_4966440-1 2026-12-09
 Workday:/job/University-of-Nevada-Reno---Main-Campus/Multimedia-Programmer--Libraries_R0154403-1 2026-12-03
@@ -1777,8 +1777,8 @@ wd:j-00357114 2026-12-06
 wd:j290145 2026-12-09
 wd:j290565 2026-12-08
 wd:jr-000811 2026-12-16
-wd:jr-0110471 2026-12-16
-wd:jr-0110475 2026-12-16
+wd:jr-0110471 2026-12-17
+wd:jr-0110475 2026-12-17
 wd:jr-024572 2026-12-10
 wd:jr-026778 2026-12-08
 wd:jr-026780 2026-12-08
@@ -1845,7 +1845,7 @@ wd:jr2026001479 2026-12-06
 wd:jr2026001492 2026-12-15
 wd:jr2026001501 2026-12-14
 wd:jr2026001502 2026-12-14
-wd:jr2026001532 2026-12-16
+wd:jr2026001532 2026-12-17
 wd:jr202640731 2026-12-12
 wd:jr2026524131 2026-12-14
 wd:jr2026524451 2026-12-09

@@ -23,6 +23,7 @@ Workday:/job/New-York-NY/Marketing---Events-Coordinator_R-2026-1223 2026-12-14
 Workday:/job/New-York-NY/Marketing-Performance-Associate_JR2026-106982 2026-12-10
 Workday:/job/New-York-New-York/Strategic-Sourcing-Analyst_JR100594-1 2026-12-16
 Workday:/job/US---Foster-City-CA/Analyst--Global-Pricing-Strategy_REF090892W 2026-12-06
+Workday:/job/US---Foster-City-CA/Pricing-Analyst--Global-Interchange-Governance-and-Deal-Strategy_REF091495W-1 2026-12-17
 Workday:/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W 2026-12-16
 Workday:/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W-1 2026-12-11
 Workday:/job/US---San-Francisco-CA/Corporate-Strategy-MBA-Intern---Summer-2027_REF091130W 2026-12-07
@@ -39,6 +40,7 @@ ash:61b376cf-3449-48d3-b85d-38c139f94b4a 2026-12-17
 ash:78746989-7ea3-45c9-be34-1357a8d3680b 2026-12-03
 ash:78a901c0-e6be-4b02-aea6-093b701a84cf 2026-12-17
 ash:87e74756-24cf-44c7-b850-cebc6c6022ea 2026-12-15
+ash:b03f6cf5-3129-40d8-a263-ef2c4fab9a6e 2026-12-17
 ash:b87e898f-8d8b-447d-b3d5-9073ccf7d109 2026-12-13
 ash:ba8a6b0a-f791-4d06-8f1a-b960825cd7f8 2026-12-14
 ash:bec3a7d9-3ee0-4fdf-8918-81f7a36f08b9 2026-12-17

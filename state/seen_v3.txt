@@ -759,11 +759,14 @@ Workday:/job/South-San-Francisco/Machine-Learning-Engineer--Agentic-Science-Gene
 Workday:/job/Spring-Texas-United-States-of-America/AI-and-Machine-Learning-Engineer_1209939-2 2026-12-07
 Workday:/job/Spring-Texas-United-States-of-America/Software-Engineer--HPC-High-Speed-Fabric-Options-Qualification-_1218496-2 2026-12-06
 Workday:/job/Spring-Texas-United-States/Data-Scientist_3171880-1 2026-12-15
+Workday:/job/Spring-Texas-United-States/Retail-Software-Engineer_3169047-1 2026-12-17
 Workday:/job/Sunnyvale-California-United-States-of-America/Cloud-Engineer-Graduate_1218395-2 2026-12-07
 Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202625246-1 2026-12-08
 Workday:/job/TG---HQ---Dallas-Office/Data-Engineer_JR2023-23738 2026-12-11
 Workday:/job/Taylor-TX/Applied-AI-Engineer_R2497-1 2026-12-09
 Workday:/job/Texas-USA/AI-Engineer_R2026-1360 2026-12-14
+Workday:/job/US---Austin-TX/SW-Engineer--Software-Engineering---Specialist---Associate_REF088773W 2026-12-17
+Workday:/job/US---Austin-TX/Software-Engineer_REF088720W 2026-12-17
 Workday:/job/US---California/Forward-Deployed-AI-Engineer_R0019158-1 2026-12-08
 Workday:/job/US---Denver-CO/Software-Engineer--Agentic-Developer_REF090196W 2026-12-11
 Workday:/job/US-AZ-TUCSON-805--1151-E-Hermans-Rd--BLDG-805/Software-Engineer-I_01861317-1 2026-12-03
@@ -1011,6 +1014,7 @@ ash:d1183b00-6590-4fe4-a585-28d84e578fe3 2026-12-09
 ash:d1eb1bee-f888-4af2-8933-e4425ee6556d 2026-12-12
 ash:d22b6934-3bdc-459f-b801-87195d79be8a 2026-12-17
 ash:d2b97783-e212-4914-beda-5646c14581e1 2026-12-17
+ash:d3868a9c-ddc2-420b-8a2d-d1ec02d60cf5 2026-12-17
 ash:d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b 2026-12-17
 ash:d5346efc-51b9-44f8-89f6-41f6178825c9 2026-12-13
 ash:d699971b-0c25-48e4-8733-7e8bd2328536 2026-12-12
@@ -1531,6 +1535,8 @@ sr:3743990017471636 2026-12-17
 sr:3743990017492606 2026-12-17
 sr:3743990017496466 2026-12-17
 sr:3743990017496516 2026-12-17
+sr:3743990017498726 2026-12-17
+sr:3743990017498786 2026-12-17
 sr:744000159509479 2026-12-03
 sr:744000159511839 2026-12-03
 sr:744000159977020 2026-12-05
@@ -1707,10 +1713,10 @@ wd:100000483 2026-12-15
 wd:100000537 2026-12-16
 wd:10017656 2026-12-03
 wd:101754 2026-12-16
-wd:10334425 2026-12-16
+wd:10334425 2026-12-17
 wd:10340846 2026-12-10
 wd:10340953 2026-12-06
-wd:10341888 2026-12-16
+wd:10341888 2026-12-17
 wd:1216528 2026-12-11
 wd:1218496 2026-12-06
 wd:1220196 2026-12-17
@@ -1753,6 +1759,7 @@ wd:50730 2026-12-07
 wd:580726 2026-12-14
 wd:84812 2026-12-16
 wd:9638 2026-12-16
+wd:asu0022264 2026-12-17
 wd:hr102168 2026-12-17
 wd:hr102514 2026-12-08
 wd:hr102604 2026-12-03
@@ -1839,6 +1846,7 @@ wd:jr2027661 2026-12-10
 wd:jr2030894 2026-12-17
 wd:jr2030928 2026-12-17
 wd:jr2031159 2026-12-03
+wd:jr2031924 2026-12-17
 wd:jr2707 2026-12-06
 wd:jr36052 2026-12-16
 wd:jr36103 2026-12-11
@@ -1876,6 +1884,7 @@ wd:r-190283 2026-12-17
 wd:r-2206 2026-12-17
 wd:r-2207 2026-12-17
 wd:r-43738 2026-12-14
+wd:r-43757 2026-12-17
 wd:r-501346 2026-12-08
 wd:r-501477 2026-12-13
 wd:r-51999 2026-12-16
@@ -1964,8 +1973,8 @@ wd:r028180 2026-12-09
 wd:r030779 2026-12-10
 wd:r0490098 2026-12-14
 wd:r05032 2026-12-14
-wd:r078903 2026-12-16
-wd:r101388 2026-12-16
+wd:r078903 2026-12-17
+wd:r101388 2026-12-17
 wd:r10262843 2026-12-05
 wd:r10263121 2026-12-12
 wd:r10263338 2026-12-12

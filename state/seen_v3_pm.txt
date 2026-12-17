@@ -19,6 +19,7 @@ Simplify:d214353d-3393-460d-802e-6966a8fbac28 2026-12-06
 Workday:/job/California---San-Francisco/Summer-2027-Intern---Product-Marketing--Missionforce_JR369152-1 2026-12-14
 Workday:/job/California---San-Francisco/Summer-2027-Intern---Product-Marketing--Missionforce_JR369152-3 2026-12-14
 Workday:/job/Fremont-CA/Associate-Technical-Program-Manager_R58303-1 2026-12-03
+Workday:/job/New-York-NY/Associate--Strategic-Financing--PFS---New-York_R265418-1 2026-12-17
 Workday:/job/New-York-NY/Marketing---Events-Coordinator_R-2026-1223 2026-12-14
 Workday:/job/New-York-NY/Marketing-Performance-Associate_JR2026-106982 2026-12-10
 Workday:/job/New-York-New-York/Strategic-Sourcing-Analyst_JR100594-1 2026-12-16

@@ -385,6 +385,7 @@ Keugene11:amazon-amazon-10624863 2026-12-16
 Keugene11:amazon-amazon-10629606 2026-12-17
 Keugene11:eightfold-apply.careers.microsoft.com-1970393556972217 2026-12-04
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557045558 2026-12-10
+Keugene11:eightfold-apply.careers.microsoft.com-1970393557054037 2026-12-17
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557113257 2026-12-09
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557113270 2026-12-17
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557113820 2026-12-16
@@ -427,6 +428,7 @@ Keugene11:external--243a6652-1866-46ac-8e2e-1d9ce0acb1c1 2026-12-07
 Keugene11:external--2a4fc5cd-3165-402d-a00e-640f1d8031f4 2026-12-08
 Keugene11:external--3168621f-69ad-4b8c-a676-123c23423068 2026-12-17
 Keugene11:external--358a0331-c9a9-4924-9308-963a6a2eafed 2026-12-11
+Keugene11:external--39667119-9873-4056-9ab6-55558bf51c54 2026-12-17
 Keugene11:external--44fa0d1d-bf91-4b45-a7cc-ae38d6ed84a1 2026-12-17
 Keugene11:external--4b3c6758-4e4f-445e-b36a-3708176b147a 2026-12-12
 Keugene11:external--4c7913ef-eae2-41a0-99be-27f42e791a56 2026-12-09
@@ -442,15 +444,18 @@ Keugene11:external--7d09d6b7-8e44-4532-a634-d53d9d9c7d0d 2026-12-17
 Keugene11:external--8031cb65-408a-4978-abf9-b86f85d503d9 2026-12-05
 Keugene11:external--837f942e-61d6-40e0-82c6-fc70ed62102c 2026-12-15
 Keugene11:external--8ceb6dc2-349d-4498-97eb-022150ca754e 2026-12-09
+Keugene11:external--8fef5219-fbc2-4356-9873-1dbf7abe7b3b 2026-12-17
 Keugene11:external--95ed956b-cce6-4ac7-92e6-4710d56abf6d 2026-12-17
 Keugene11:external--966cc1c0-ecc9-404e-8599-652f546489b8 2026-12-16
 Keugene11:external--99862a1c-0ee4-48da-b1f2-cedb287f4aa1 2026-12-17
 Keugene11:external--9c2337d8-a56b-4b2f-bc32-c2dd2f03d08a 2026-12-15
 Keugene11:external--9e8cb023-db8b-4685-9ad8-992b79b5d934 2026-12-17
 Keugene11:external--9f14147b-5770-4e13-bb8a-1cb0477dbc57 2026-12-17
+Keugene11:external--9f703ad6-b751-4ff2-be04-d920f0df3fa2 2026-12-17
 Keugene11:external--a21e3a2e-d864-4af3-b91d-fdc9d345dec3 2026-12-09
 Keugene11:external--a5b0c457-adcc-42d8-8b16-785d591a20d3 2026-12-06
 Keugene11:external--a79f182b-2a97-4e9f-a7fc-22c3f46efa10 2026-12-14
+Keugene11:external--a851d90e-5032-4be5-8103-3e3ee49bb2ab 2026-12-17
 Keugene11:external--a87d4727-74ae-4e3e-8895-a7ee09e70026 2026-12-17
 Keugene11:external--afd28428-b573-4eca-9081-28b2a369f806 2026-12-17
 Keugene11:external--b1a19e54-e96c-4e29-95ee-dc7e81fe9592 2026-12-04
@@ -476,6 +481,7 @@ Keugene11:external--f2f72f52-8cb1-435f-8aaf-e674750e8315 2026-12-05
 Keugene11:external--f40b30d4-bec6-411a-88e9-7307cfbd07f8 2026-12-04
 Keugene11:icims-career-schwab.icims.com-132095 2026-12-04
 Keugene11:icims-career-schwab.icims.com-132753 2026-12-10
+Keugene11:icims-career-schwab.icims.com-135574 2026-12-17
 Keugene11:icims-careers-cotiviti.icims.com-20757 2026-12-04
 Keugene11:icims-careers-cotiviti.icims.com-22412 2026-12-09
 Keugene11:icims-careers-cotiviti.icims.com-24250 2026-12-15
@@ -514,6 +520,7 @@ Keugene11:oracle-icfcjb.fa.ocs.oraclecloud.com|aerospace-129960 2026-12-04
 Keugene11:rippling-intelliguard-0ab880d4-8285-4c96-aaaf-ac3190746c6c 2026-12-14
 Keugene11:rippling-intelliguard-b79c546a-bd49-4a90-b666-7ca4948272cb 2026-12-14
 Keugene11:rippling-marcus-thomas-careers-59d4c6f9-0547-4c73-9832-2e467f01ff92 2026-12-07
+Keugene11:workable-ace-it-careers-1-6bd9358146 2026-12-17
 Keugene11:workable-coldquanta-f1497f18f3 2026-12-06
 Keugene11:workable-datavisor-jobs-26662d53c4 2026-12-07
 Keugene11:workable-dsn-3dcc791fce 2026-12-07
@@ -1758,6 +1765,7 @@ wd:335885 2026-12-09
 wd:336014 2026-12-16
 wd:336038 2026-12-14
 wd:336046 2026-12-14
+wd:336055 2026-12-17
 wd:46400 2026-12-09
 wd:47046 2026-12-15
 wd:47301 2026-12-15

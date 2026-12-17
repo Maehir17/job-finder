@@ -722,6 +722,7 @@ Workday:/job/Cincinnati-OH-USA/CUBE-API-Senior-Developer_R9886-1 2026-12-04
 Workday:/job/Client-Site---Washington-DC/AI-assisted-Full-Stack-Developer_JR2026001491-1 2026-12-15
 Workday:/job/Client-Site---Washington-DC/Cloud-Developer_JR2026001531-1 2026-12-17
 Workday:/job/Conshohocken-PA/Enterprise-Applications-Salesforce-Developer_REQ26-1180 2026-12-17
+Workday:/job/DE-Bundesweit/Specialist-IT-Security_JR_055110-1 2026-12-17
 Workday:/job/Dallas/AI-Engineer_R0020633-1 2026-12-15
 Workday:/job/Durham-NC/Full-Stack-Engineer_2137800-1 2026-12-10
 Workday:/job/Farmington-Connecticut/CMM-Programmer_R-10474-1 2026-12-05

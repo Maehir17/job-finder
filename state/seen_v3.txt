@@ -795,7 +795,7 @@ Workday:/job/University-of-Nevada-Reno---Main-Campus/Multimedia-Programmer--Libr
 Workday:/job/WV---Home/DevOps-Engineer_HR102606-1 2026-12-07
 Workday:/job/Waltham-MA/AI-Engineer-I_R-971 2026-12-14
 Workday:/job/Washington/Advanced-AI-Engineer_26-0533 2026-12-16
-Workday:/job/Weatherford-TX/Automation-Tech-PLC-Programmer_R8636-2 2026-12-16
+Workday:/job/Weatherford-TX/Automation-Tech-PLC-Programmer_R8636-2 2026-12-17
 Workday:/job/Westlake-TX/Full-Stack-Engineer_2137801-2 2026-12-10
 Workday:/job/Westminster-CO/Backend-Developer--Discovery-API_R24554-1 2026-12-07
 Workday:/job/Wright-Patt-AFB-OH---NASIC/DevOps-Engineer_HR102606-1 2026-12-13
@@ -1721,7 +1721,7 @@ wd:1216528 2026-12-11
 wd:1218496 2026-12-06
 wd:1220196 2026-12-17
 wd:13785 2026-12-14
-wd:14677 2026-12-16
+wd:14677 2026-12-17
 wd:14944850 2026-12-15
 wd:15026 2026-12-13
 wd:15529 2026-12-08
@@ -1988,7 +1988,7 @@ wd:r123070 2026-12-16
 wd:r1323390 2026-12-15
 wd:r1586158 2026-12-15
 wd:r1661 2026-12-15
-wd:r171719 2026-12-16
+wd:r171719 2026-12-17
 wd:r171932 2026-12-13
 wd:r173575 2026-12-17
 wd:r173577 2026-12-10

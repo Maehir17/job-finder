@@ -413,6 +413,7 @@ Keugene11:eightfold-lockheedmartin-996478257782 2026-12-07
 Keugene11:eightfold-lockheedmartin-996478279706 2026-12-08
 Keugene11:eightfold-lockheedmartin-996478285876 2026-12-07
 Keugene11:eightfold-lockheedmartin-996478494863 2026-12-17
+Keugene11:eightfold-lockheedmartin-996478597866 2026-12-17
 Keugene11:eightfold-paypal-274923791064 2026-12-11
 Keugene11:eightfold-qualcomm-446720702341 2026-12-11
 Keugene11:eightfold-qualcomm-446722449905 2026-12-09
@@ -454,6 +455,7 @@ Keugene11:external--8fef5219-fbc2-4356-9873-1dbf7abe7b3b 2026-12-17
 Keugene11:external--95ed956b-cce6-4ac7-92e6-4710d56abf6d 2026-12-17
 Keugene11:external--966cc1c0-ecc9-404e-8599-652f546489b8 2026-12-16
 Keugene11:external--99862a1c-0ee4-48da-b1f2-cedb287f4aa1 2026-12-17
+Keugene11:external--9ad96b8f-7cff-412b-8ac0-8cc952fa542f 2026-12-17
 Keugene11:external--9c2337d8-a56b-4b2f-bc32-c2dd2f03d08a 2026-12-15
 Keugene11:external--9e8cb023-db8b-4685-9ad8-992b79b5d934 2026-12-17
 Keugene11:external--9f14147b-5770-4e13-bb8a-1cb0477dbc57 2026-12-17
@@ -486,6 +488,7 @@ Keugene11:external--e660a39a-5321-40ed-b8e3-faaf848c2305 2026-12-17
 Keugene11:external--edb6c91f-a9bd-4c37-845b-ee36e97b561f 2026-12-17
 Keugene11:external--ef97a765-1fbc-480b-ba36-77cd4ce26007 2026-12-06
 Keugene11:external--f2f72f52-8cb1-435f-8aaf-e674750e8315 2026-12-05
+Keugene11:external--f35b3cad-8b66-4199-bd06-5719c1b60cac 2026-12-17
 Keugene11:external--f40b30d4-bec6-411a-88e9-7307cfbd07f8 2026-12-04
 Keugene11:icims-career-schwab.icims.com-132095 2026-12-04
 Keugene11:icims-career-schwab.icims.com-132753 2026-12-10
@@ -525,6 +528,7 @@ Keugene11:oracle-iawmqy.fa.ocs.oraclecloud.com|careers-297772 2026-12-09
 Keugene11:oracle-iaziqy.fa.ocs.oraclecloud.com|cx_1-305884 2026-12-11
 Keugene11:oracle-iaziqy.fa.ocs.oraclecloud.com|cx_1-305890 2026-12-11
 Keugene11:oracle-icfcjb.fa.ocs.oraclecloud.com|aerospace-129960 2026-12-04
+Keugene11:oracle-icfcjb.fa.ocs.oraclecloud.com|aerospace-131499 2026-12-17
 Keugene11:rippling-intelliguard-0ab880d4-8285-4c96-aaaf-ac3190746c6c 2026-12-14
 Keugene11:rippling-intelliguard-b79c546a-bd49-4a90-b666-7ca4948272cb 2026-12-14
 Keugene11:rippling-marcus-thomas-careers-59d4c6f9-0547-4c73-9832-2e467f01ff92 2026-12-07
@@ -543,6 +547,7 @@ Keugene11:workable-raydar-e6c88de2d5 2026-12-09
 Keugene11:workable-third-wave-systems-ca3b53b825 2026-12-12
 Keugene11:workable-thorlabs-40bc2a67b2 2026-12-13
 Keugene11:workday-amat|external-r2635328-1 2026-12-09
+Keugene11:workday-bah|bah_jobs-r0255454-1 2026-12-17
 Keugene11:workday-boeing|external_careers-jr2026529869-1 2026-12-14
 Keugene11:workday-broadviewfcu|broadviewfcucareers-r4254-1 2026-12-15
 Keugene11:workday-cae|career-124607-1 2026-12-05
@@ -695,6 +700,7 @@ Simplify:ef166231-ad4d-4eef-86bf-fcf90eefa4bb 2026-12-14
 Simplify:ef97a765-1fbc-480b-ba36-77cd4ce26007 2026-12-06
 Simplify:f1b1c661-0809-4889-88e9-c4621b017968 2026-12-17
 Simplify:f2f72f52-8cb1-435f-8aaf-e674750e8315 2026-12-05
+Simplify:f35b3cad-8b66-4199-bd06-5719c1b60cac 2026-12-17
 Simplify:f8dff735-83eb-4c12-bafc-e9568cf30001 2026-12-05
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/brillio-ai-full-stack-developer-r01574587?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-10
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/climavision-data-platform-engineer 2026-12-05
@@ -916,6 +922,7 @@ ash:4c48d0d7-65be-40b9-a394-be0a8df955fa 2026-12-05
 ash:4d3b7dba-bfca-45f1-867b-0b1a14e805a9 2026-12-09
 ash:4f2d9849-ad00-48d5-a22f-0cb943723999 2026-12-03
 ash:4f9e0d9c-877d-492a-afb6-e4313f5cc6be 2026-12-17
+ash:5019267a-84cf-4cea-9878-1057ec2b3a71 2026-12-17
 ash:50618cb1-bd34-4b5b-99b1-dd51a4a3c457 2026-12-17
 ash:51400881-fbf6-470d-a089-54c64d7bdea8 2026-12-17
 ash:537d8432-d351-4bc8-9243-d9c7a47e707c 2026-12-17
@@ -983,6 +990,7 @@ ash:92762061-bc95-4569-b55e-8e019ec09018 2026-12-17
 ash:927bbf18-fe12-4cca-8ee2-3dfaa500a4a3 2026-12-17
 ash:939892e5-5273-4bfc-8c41-a6c51cabb228 2026-12-09
 ash:96816505-e1c3-4c64-a11c-46604998a0e5 2026-12-05
+ash:9a625bed-2432-43c2-a31e-05e862633819 2026-12-17
 ash:9a76592e-9e71-40b2-bf8c-54144a07df6b 2026-12-12
 ash:9bc256fa-6ca6-4dbf-b954-60d5b77467d5 2026-12-17
 ash:9c1aa1f3-b4d0-48fa-814b-37d36ad0ad2e 2026-12-05
@@ -1177,6 +1185,7 @@ gh:4764364005 2026-12-17
 gh:4764468005 2026-12-17
 gh:4764911005 2026-12-17
 gh:4764941005 2026-12-17
+gh:4765515005 2026-12-17
 gh:5039502101 2026-12-06
 gh:5206870008 2026-12-17
 gh:5303453007 2026-12-07
@@ -1527,6 +1536,7 @@ gh:8977341002 2026-12-13
 gh:8978284002 2026-12-14
 gh:8980338002 2026-12-17
 gh:8980602002 2026-12-16
+gh:8980964002 2026-12-17
 gh:8982046002 2026-12-16
 gh:8982048002 2026-12-16
 gh:8982051002 2026-12-16
@@ -1978,6 +1988,7 @@ wd:r-83513 2026-12-14
 wd:r-97294 2026-12-16
 wd:r-97300 2026-12-11
 wd:r-98392 2026-12-17
+wd:r-99041 2026-12-17
 wd:r0000407987 2026-12-04
 wd:r000110245 2026-12-16
 wd:r000162440 2026-12-13

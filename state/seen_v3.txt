@@ -707,7 +707,7 @@ Workday:/job/Durham-NC/Full-Stack-Engineer_2137800-1 2026-12-10
 Workday:/job/Farmington-Connecticut/CMM-Programmer_R-10474-1 2026-12-05
 Workday:/job/Ft-Collins-Colorado-United-States-of-America/Systems-Software-Engineer_1214694-2 2026-12-08
 Workday:/job/Ft-George-G-Meade-MD/CNO-Developer_JR101594-1 2026-12-15
-Workday:/job/Georgia--Home-Based/Installation-Engineer--Software_R2026-1478 2026-12-16
+Workday:/job/Georgia--Home-Based/Installation-Engineer--Software_R2026-1478 2026-12-17
 Workday:/job/Houston-TX-USA/Junior-Java-Developer_73078-1 2026-12-14
 Workday:/job/Houston-Texas-United-States-of-America/HPC---AI-Performance-Engineer_1206826-3 2026-12-16
 Workday:/job/Houston-United-States-of-America/Graphical-Software-Developer_JR101297-1 2026-12-10
@@ -1872,6 +1872,7 @@ wd:r-100693 2026-12-14
 wd:r-100769 2026-12-15
 wd:r-100882 2026-12-14
 wd:r-15991 2026-12-08
+wd:r-190283 2026-12-17
 wd:r-2206 2026-12-17
 wd:r-2207 2026-12-17
 wd:r-43738 2026-12-14
@@ -2011,9 +2012,9 @@ wd:r260031409 2026-12-09
 wd:r2601580 2026-12-05
 wd:r2601602 2026-12-16
 wd:r2602147 2026-12-03
-wd:r2603954 2026-12-16
+wd:r2603954 2026-12-17
 wd:r2603961 2026-12-16
-wd:r2604106 2026-12-16
+wd:r2604106 2026-12-17
 wd:r2604107 2026-12-16
 wd:r2613668 2026-12-03
 wd:r266266 2026-12-04

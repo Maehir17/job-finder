@@ -401,6 +401,7 @@ Adzuna:6009323473 2026-12-18
 Adzuna:6009323724 2026-12-18
 Adzuna:6009323761 2026-12-18
 Adzuna:6009460438 2026-12-18
+Adzuna:6009570228 2026-12-18
 Keugene11:amazon-amazon-10624863 2026-12-16
 Keugene11:amazon-amazon-10629606 2026-12-18
 Keugene11:eightfold-apply.careers.microsoft.com-1970393556972217 2026-12-04
@@ -704,6 +705,7 @@ Simplify:c6183245-ad17-49a7-96db-41e43441af2d 2026-12-08
 Simplify:c8afb14d-3e7e-4f6e-ac28-74b7a1abdb95 2026-12-05
 Simplify:c8c50165-d35f-4602-80f2-503f352ecf92 2026-12-06
 Simplify:cd9d19c7-f330-48bf-9f7d-7595a948d952 2026-12-18
+Simplify:cf7aed1a-b2ca-4cc5-9d23-d6747ed65eaf 2026-12-18
 Simplify:d062290a-e9c2-4f17-86d9-cb19e959476e 2026-12-06
 Simplify:d18ce786-d375-4b3d-acfe-4579dc770617 2026-12-18
 Simplify:d2f92f7f-1bdf-4b3d-ae01-3875a040704d 2026-12-18
@@ -753,7 +755,7 @@ Workday:/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD 2026-12-12
 Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-07
 Workday:/job/Austin-Texas-United-States-of-America/Embedded-Software-Engineer_3165869-1 2026-12-09
 Workday:/job/Austin-Texas-United-States-of-America/Security-Platform-Engineer_3170361-1 2026-12-09
-Workday:/job/Bingen-WA/Software-Developer-3---Remote_R0003848-1 2026-12-17
+Workday:/job/Bingen-WA/Software-Developer-3---Remote_R0003848-1 2026-12-18
 Workday:/job/Boise-ID---Main-Site/Cyber-Security-Operations-Center-Analyst---AI-Automation-Engineer_JR118097-1 2026-12-13
 Workday:/job/Boston-MA-Main-Campus/Data-Scientist_R143534-1 2026-12-07
 Workday:/job/Boston-Massachusetts/Distribution---Analytics-GenAI-Forward-Deployed-Engineer_R26_4808-1 2026-12-15
@@ -1691,6 +1693,7 @@ sr:744000167321087 2026-12-18
 sr:744000167458896 2026-12-18
 sr:744000167517149 2026-12-18
 sr:744000167761005 2026-12-18
+sr:744000167866589 2026-12-18
 vanshb03:02aea57e-2c6b-46df-a40e-55fd4e43e154 2026-12-06
 vanshb03:0334a29f-70e8-462f-ba9e-bb02d285e788 2026-12-14
 vanshb03:078b6818-fc81-4d2f-a236-ec54696f1971 2026-12-18

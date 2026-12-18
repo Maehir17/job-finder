@@ -365,7 +365,7 @@ Adzuna:6006954579 2026-12-18
 Adzuna:6006956188 2026-12-17
 Adzuna:6007047566 2026-12-18
 Adzuna:6007389843 2026-12-18
-Adzuna:6007401193 2026-12-17
+Adzuna:6007401193 2026-12-18
 Adzuna:6007530518 2026-12-18
 Adzuna:6007544113 2026-12-18
 Adzuna:6008019371 2026-12-18
@@ -729,7 +729,7 @@ Workday:/job/Cincinnati-OH-USA/CUBE-API-Senior-Developer_R9886-1 2026-12-04
 Workday:/job/Client-Site---Washington-DC/AI-assisted-Full-Stack-Developer_JR2026001491-1 2026-12-15
 Workday:/job/Client-Site---Washington-DC/Cloud-Developer_JR2026001531-1 2026-12-17
 Workday:/job/Conshohocken-PA/Enterprise-Applications-Salesforce-Developer_REQ26-1180 2026-12-18
-Workday:/job/DE-Bundesweit/Specialist-IT-Security_JR_055110-1 2026-12-17
+Workday:/job/DE-Bundesweit/Specialist-IT-Security_JR_055110-1 2026-12-18
 Workday:/job/Dallas/AI-Engineer_R0020633-1 2026-12-15
 Workday:/job/Durham-NC/Full-Stack-Engineer_2137800-1 2026-12-10
 Workday:/job/Farmington-Connecticut/CMM-Programmer_R-10474-1 2026-12-05
@@ -1521,6 +1521,7 @@ gh:8987261002 2026-12-18
 gh:8987543002 2026-12-18
 gh:8989833002 2026-12-18
 gh:8989836002 2026-12-18
+gh:8991867002 2026-12-18
 lv:04574532-71bf-401a-ad8a-7f0cf7ea0f95 2026-12-15
 lv:07e86c64-97a7-4140-928c-21936d90224a 2026-12-07
 lv:0ace7e70-b83d-44e1-b895-b9176662fbf2 2026-12-18
@@ -1724,6 +1725,7 @@ vanshb03:c9e2bbca-e54b-4f09-bbb5-92d27f08891c 2026-12-08
 vanshb03:caf13ac0-d984-4f1c-93b2-9bfc48ae2275 2026-12-18
 vanshb03:cafc1e7d-3e9a-4321-b793-9a5d1261b2b3 2026-12-18
 vanshb03:cb297c7a-59d5-4986-9f29-2aebcf665141 2026-12-10
+vanshb03:cc90a462-dd44-4ccc-81f7-f20196727225 2026-12-18
 vanshb03:ce027515-69ee-4a4e-997f-bd4fbc9f8fba 2026-12-18
 vanshb03:cf0ca6c9-1423-48c3-b2ff-524e25dbede1 2026-12-18
 vanshb03:d0595d92-d4f8-4064-b965-374db50079e1 2026-12-14
@@ -2044,7 +2046,7 @@ wd:r123070 2026-12-16
 wd:r1323390 2026-12-15
 wd:r1586158 2026-12-15
 wd:r1661 2026-12-15
-wd:r171719 2026-12-17
+wd:r171719 2026-12-18
 wd:r171932 2026-12-13
 wd:r173575 2026-12-18
 wd:r173577 2026-12-10

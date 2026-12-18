@@ -767,6 +767,7 @@ Workday:/job/Conshohocken-PA/Enterprise-Applications-Salesforce-Developer_REQ26-
 Workday:/job/DE-Bundesweit/Specialist-IT-Security_JR_055110-1 2026-12-18
 Workday:/job/Dallas/AI-Engineer_R0020633-1 2026-12-15
 Workday:/job/Durham-NC/Full-Stack-Engineer_2137800-1 2026-12-10
+Workday:/job/Durham-NC/Software-Engineer_2131484-2 2026-12-18
 Workday:/job/Farmington-Connecticut/CMM-Programmer_R-10474-1 2026-12-05
 Workday:/job/Ft-Collins-Colorado-United-States-of-America/Systems-Software-Engineer_1214694-2 2026-12-08
 Workday:/job/Ft-George-G-Meade-MD/CNO-Developer_JR101594-1 2026-12-15
@@ -1802,6 +1803,7 @@ vanshb03:fbefa51b-8b58-4bd0-81c0-6eee36d64ce9 2026-12-18
 vanshb03:fe3a50c9-b467-40a8-8450-577080666a01 2026-12-18
 vanshb03:ffd4fb05-a316-49d1-8537-75478567fea8 2026-12-18
 wd:0000002143 2026-12-15
+wd:00002176 2026-12-18
 wd:00003430 2026-12-15
 wd:0038595 2026-12-13
 wd:01677525 2026-12-18

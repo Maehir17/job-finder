@@ -862,6 +862,7 @@ Workday:/job/Washington/Advanced-AI-Engineer_26-0533 2026-12-16
 Workday:/job/Weatherford-TX/Automation-Tech-PLC-Programmer_R8636-2 2026-12-17
 Workday:/job/Westlake-TX/Full-Stack-Engineer_2137801-2 2026-12-10
 Workday:/job/Westminster-CO/Backend-Developer--Discovery-API_R24554-1 2026-12-07
+Workday:/job/Wilton-CT-USA/Senior-Cloud-Engineer_J-00341708-1 2026-12-18
 Workday:/job/Wright-Patt-AFB-OH---NASIC/DevOps-Engineer_HR102606-1 2026-12-13
 Workday:/job/Wright-Patterson-AFB-OH/Software-Developer_R874 2026-12-18
 ash:02ca6e34-9827-4183-b05c-b73d06038640 2026-12-14
@@ -1868,7 +1869,7 @@ wd:50730 2026-12-07
 wd:580726 2026-12-14
 wd:84812 2026-12-18
 wd:9638 2026-12-16
-wd:asu0022264 2026-12-17
+wd:asu0022264 2026-12-18
 wd:hr102168 2026-12-18
 wd:hr102514 2026-12-08
 wd:hr102605 2026-12-13

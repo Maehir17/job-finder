@@ -782,7 +782,7 @@ Workday:/job/Illinois/Advanced-AI-Engineer_26-0536 2026-12-05
 Workday:/job/Illinois/Advanced-Security-Engineer---Adaptive-Security_26-0560 2026-12-05
 Workday:/job/Illinois/Advanced-Software-Engineer_26-0320 2026-12-05
 Workday:/job/Illinois/Advanced-Software-Engineer_26-0573 2026-12-12
-Workday:/job/Indianapolis-IN/AI-Solutions-Engineer_REQ826 2026-12-17
+Workday:/job/Indianapolis-IN/AI-Solutions-Engineer_REQ826 2026-12-18
 Workday:/job/Jackson-MS/Data-Scientist---MIND-Center-Clinical-Research_R00054453-1 2026-12-11
 Workday:/job/Jersey-City-NJ/Software-Developer--AVP_10080145-WD 2026-12-09
 Workday:/job/Karnataka-IN/Software-Engineer---AI_JR0000047516-1 2026-12-15
@@ -809,6 +809,7 @@ Workday:/job/Nationwide-Remote/Assoc-Engineer-Software_R0064121-1 2026-12-18
 Workday:/job/New-York-NY/Advanced-Software-Developer--CRIT_104459-1 2026-12-15
 Workday:/job/New-York-NY/ML-Engineer_R-2026-1250 2026-12-16
 Workday:/job/Omaha-Nebraska/Associate-Automation---AI-Engineer_Req-041581-1 2026-12-17
+Workday:/job/Remote---Austin-Metro/Full-Stack-Software-Engineer_2026-9138 2026-12-18
 Workday:/job/Remote---VA/Information-Assurance--IA--Security-Engineer_JR2026001523-1 2026-12-17
 Workday:/job/Remote-PA-United-States-of-America/Storage-Engineer--Capacity---Data-Protection----Federal-Civilian_REQ577564-1 2026-12-14
 Workday:/job/Remote-USA/DevOps-Engineer-I_JR100314-1 2026-12-18
@@ -1879,8 +1880,8 @@ wd:hr102616 2026-12-16
 wd:hr102620 2026-12-18
 wd:j-00345223 2026-12-10
 wd:j-00357114 2026-12-06
-wd:j00180560 2026-12-17
-wd:j00180797 2026-12-17
+wd:j00180560 2026-12-18
+wd:j00180797 2026-12-18
 wd:j290145 2026-12-09
 wd:j290565 2026-12-08
 wd:jr-000811 2026-12-16
@@ -1899,11 +1900,11 @@ wd:jr-202625346 2026-12-11
 wd:jr-46340 2026-12-16
 wd:jr-46544 2026-12-16
 wd:jr002905 2026-12-15
-wd:jr003086 2026-12-17
+wd:jr003086 2026-12-18
 wd:jr003190 2026-12-14
-wd:jr003245 2026-12-17
-wd:jr003249 2026-12-17
-wd:jr003264 2026-12-17
+wd:jr003245 2026-12-18
+wd:jr003249 2026-12-18
+wd:jr003264 2026-12-18
 wd:jr0158929 2026-12-18
 wd:jr0158933 2026-12-18
 wd:jr0289887 2026-12-14
@@ -1944,6 +1945,7 @@ wd:jr106462 2026-12-18
 wd:jr106482 2026-12-17
 wd:jr106835 2026-12-07
 wd:jr107241 2026-12-06
+wd:jr107729 2026-12-18
 wd:jr108949 2026-12-18
 wd:jr11219 2026-12-05
 wd:jr114516 2026-12-05

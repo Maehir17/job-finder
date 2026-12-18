@@ -405,7 +405,7 @@ Keugene11:eightfold-lockheedmartin-996476614776 2026-12-07
 Keugene11:eightfold-lockheedmartin-996476941037 2026-12-07
 Keugene11:eightfold-lockheedmartin-996477266764 2026-12-06
 Keugene11:eightfold-lockheedmartin-996477413298 2026-12-18
-Keugene11:eightfold-lockheedmartin-996477413305 2026-12-17
+Keugene11:eightfold-lockheedmartin-996477413305 2026-12-18
 Keugene11:eightfold-lockheedmartin-996477470812 2026-12-06
 Keugene11:eightfold-lockheedmartin-996477503118 2026-12-08
 Keugene11:eightfold-lockheedmartin-996477672236 2026-12-05
@@ -450,6 +450,7 @@ Keugene11:external--55c81698-7c96-4416-a407-d50dd5bc93fb 2026-12-05
 Keugene11:external--57cd1391-688b-4573-80e7-d8644566e77f 2026-12-16
 Keugene11:external--5cf6a2cd-9809-4187-89d7-3fe3471e592d 2026-12-07
 Keugene11:external--5d6370f7-6e0a-4440-b30b-01e126691703 2026-12-16
+Keugene11:external--689ad122-ae50-4900-b5d1-2256e25eb65a 2026-12-18
 Keugene11:external--72fab0a8-114e-4990-8287-969e18eca449 2026-12-06
 Keugene11:external--7b6e2944-fc68-4914-b5b5-040f83650899 2026-12-08
 Keugene11:external--7d09d6b7-8e44-4532-a634-d53d9d9c7d0d 2026-12-18
@@ -527,7 +528,9 @@ Keugene11:oracle-eihu.fa.us8.oraclecloud.com|cx-2619997 2026-12-18
 Keugene11:oracle-fa-espx-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-2441628 2026-12-18
 Keugene11:oracle-fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-3004087 2026-12-17
 Keugene11:oracle-fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-397292 2026-12-12
+Keugene11:oracle-fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com|cx_2-23855 2026-12-18
 Keugene11:oracle-fa-extu-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-3505 2026-12-18
+Keugene11:oracle-fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-261431 2026-12-18
 Keugene11:oracle-hdjq.fa.us2.oraclecloud.com|cx_1-26014464 2026-12-06
 Keugene11:oracle-iawmqy.fa.ocs.oraclecloud.com|careers-297772 2026-12-09
 Keugene11:oracle-iaziqy.fa.ocs.oraclecloud.com|cx_1-305884 2026-12-11
@@ -556,12 +559,14 @@ Keugene11:workday-bah|bah_jobs-r0255454-1 2026-12-18
 Keugene11:workday-boeing|external_careers-jr2026529869-1 2026-12-14
 Keugene11:workday-broadviewfcu|broadviewfcucareers-r4254-1 2026-12-15
 Keugene11:workday-cae|career-124607-1 2026-12-05
+Keugene11:workday-empower|empower-r0064121-1 2026-12-18
 Keugene11:workday-generalmotors|careers_gm-jr-202625246-1 2026-12-09
 Keugene11:workday-intuitive|irtc_careers-2627-168 2026-12-06
 Keugene11:workday-leidos|external-r-00198147-1 2026-12-04
 Keugene11:workday-ms|private-pt-jr047262 2026-12-07
 Keugene11:workday-pae|amentum_careers-r0174735-3 2026-12-10
 Keugene11:workday-pae|amentum_careers-r0177711-1 2026-12-17
+Keugene11:workday-pae|amentum_careers-r0178796-1 2026-12-18
 Keugene11:workday-stjude|stjude-jr8286-1 2026-12-15
 Keugene11:workday-trinzic|trinzic_careers-r3002155-1 2026-12-16
 Recruitee:2856151 2026-12-16
@@ -888,6 +893,7 @@ ash:22f06817-02e4-4e0a-b824-9ac9f6f47265 2026-12-18
 ash:2320fe69-df26-4d1d-ada6-d1a46c0e68a1 2026-12-15
 ash:23329cd4-9160-4ada-ae28-ce45449a2618 2026-12-18
 ash:23bc4e94-d63c-4933-926b-edcb69138410 2026-12-14
+ash:240b10d9-566a-4d43-9589-80e93c9dc2a9 2026-12-18
 ash:26901465-0cd7-4d2d-a201-318b46037c90 2026-12-18
 ash:26cfb873-f30a-4a13-b7b6-52833ea48ec9 2026-12-13
 ash:26d11278-e165-4525-b47b-1582f0856816 2026-12-16
@@ -969,6 +975,7 @@ ash:783704d7-5afa-45aa-899b-1d6799f73004 2026-12-05
 ash:7940ce2b-5a57-449a-b563-c2d31a82a4cb 2026-12-18
 ash:795dbbc9-998d-4c9e-885a-5598553a186c 2026-12-18
 ash:7a924016-8a7a-40d1-80b4-5c37c76142ad 2026-12-10
+ash:7abfe40f-70e9-4793-a480-398014f5dae0 2026-12-18
 ash:7b7a7b6d-13fc-4aa0-b584-f86c6a6a8bdd 2026-12-07
 ash:7d78cf68-6480-47bb-9f88-bd0968cb5581 2026-12-05
 ash:7e070354-747c-44f1-9490-aa231cdb7530 2026-12-18
@@ -1188,6 +1195,7 @@ gh:4764911005 2026-12-18
 gh:4764941005 2026-12-18
 gh:4765515005 2026-12-18
 gh:5039502101 2026-12-06
+gh:5059525101 2026-12-18
 gh:5206870008 2026-12-17
 gh:5303453007 2026-12-07
 gh:5303496007 2026-12-07

@@ -843,6 +843,7 @@ Workday:/job/USA---Berkeley-MO/Associate-Software-Engineer_JR2026524131-2 2026-1
 Workday:/job/USA---Berkeley-MO/Product-Security-Engineer_JR2026526065-2 2026-12-14
 Workday:/job/USA---El-Segundo-CA/Entry-level-Software-Engineer-Developers_JR2026529869-1 2026-12-13
 Workday:/job/USA---El-Segundo-CA/Spacecraft-Command-and-Data-Handling--C-DH--Engineer---Millennium-Space-Systems_JR2026524451-1 2026-12-09
+Workday:/job/USA---Huntsville-AL/Associate-Software-Engineer_JR2026527390-1 2026-12-18
 Workday:/job/USA---Mesa-AZ/Numerical-Control-Programmer---Associate_JR2026529480-1 2026-12-11
 Workday:/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382-1 2026-12-07
 Workday:/job/USA-IL-Scott-AFB/Dashboard-Developer--Mid-Level_RQ224500-1 2026-12-15
@@ -2057,6 +2058,7 @@ wd:r0177714 2026-12-18
 wd:r0236271 2026-12-15
 wd:r0236323 2026-12-17
 wd:r0242808 2026-12-17
+wd:r0246545 2026-12-18
 wd:r0248086 2026-12-10
 wd:r0249027 2026-12-10
 wd:r0249358 2026-12-15

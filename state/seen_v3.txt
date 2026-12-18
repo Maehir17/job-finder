@@ -874,7 +874,7 @@ Workday:/job/USA---Huntsville-AL/Associate-Software-Engineer_JR2026527390-1 2026
 Workday:/job/USA---Mesa-AZ/Numerical-Control-Programmer---Associate_JR2026529480-1 2026-12-11
 Workday:/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382-1 2026-12-07
 Workday:/job/USA-IL-Scott-AFB/Dashboard-Developer--Mid-Level_RQ224500-1 2026-12-15
-Workday:/job/USA-IL-Scott-AFB/Dashboard-Developer--Mid-Level_RQ234115-1 2026-12-17
+Workday:/job/USA-IL-Scott-AFB/Dashboard-Developer--Mid-Level_RQ234115-1 2026-12-18
 Workday:/job/USA-NC-Fort-Bragg/Full-Stack-Engineer--DevOps-Focus-_RQ232088-1 2026-12-17
 Workday:/job/USA-OH-Cincinnati/Software-Support-Engineer_R0098542-2 2026-12-04
 Workday:/job/USA-OH-Columbus/Software-Engineer---Identity---Access-Management_JR0157497-1 2026-12-06
@@ -2262,7 +2262,7 @@ wd:req38568 2026-12-07
 wd:req54101 2026-12-17
 wd:req575490 2026-12-18
 wd:req577561 2026-12-14
-wd:rq226307 2026-12-17
+wd:rq226307 2026-12-18
 wd:rq31023 2026-12-08
 wd:wd30288273 2026-12-18
 wk:05c3f4ef3f 2026-12-18

@@ -550,6 +550,7 @@ Keugene11:workable-monarch-quantum-a4277c493d 2026-12-08
 Keugene11:workable-neurohire-dot-a-i-05c3f4ef3f 2026-12-18
 Keugene11:workable-neurohire-dot-a-i-e9df458526 2026-12-08
 Keugene11:workable-persimmons-ai-36b8626d97 2026-12-06
+Keugene11:workable-raydar-26702b2a53 2026-12-18
 Keugene11:workable-raydar-8e5bb47f1a 2026-12-07
 Keugene11:workable-raydar-e6c88de2d5 2026-12-09
 Keugene11:workable-third-wave-systems-ca3b53b825 2026-12-12
@@ -564,6 +565,7 @@ Keugene11:workday-generalmotors|careers_gm-jr-202625246-1 2026-12-09
 Keugene11:workday-intuitive|irtc_careers-2627-168 2026-12-06
 Keugene11:workday-leidos|external-r-00198147-1 2026-12-04
 Keugene11:workday-ms|private-pt-jr047262 2026-12-07
+Keugene11:workday-nvidia|nvidiaexternalcareersite-jr2014130-1 2026-12-18
 Keugene11:workday-pae|amentum_careers-r0174735-3 2026-12-10
 Keugene11:workday-pae|amentum_careers-r0177711-1 2026-12-17
 Keugene11:workday-pae|amentum_careers-r0178796-1 2026-12-18
@@ -1940,6 +1942,7 @@ wd:jr2026001532 2026-12-17
 wd:jr202640731 2026-12-12
 wd:jr2026524131 2026-12-14
 wd:jr2026524451 2026-12-09
+wd:jr2026527390 2026-12-18
 wd:jr2027661 2026-12-10
 wd:jr2030894 2026-12-18
 wd:jr2030928 2026-12-18

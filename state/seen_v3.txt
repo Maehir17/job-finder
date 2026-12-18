@@ -783,7 +783,7 @@ Workday:/job/New-York-NY/ML-Engineer_R-2026-1250 2026-12-16
 Workday:/job/Omaha-Nebraska/Associate-Automation---AI-Engineer_Req-041581-1 2026-12-17
 Workday:/job/Remote---VA/Information-Assurance--IA--Security-Engineer_JR2026001523-1 2026-12-17
 Workday:/job/Remote-PA-United-States-of-America/Storage-Engineer--Capacity---Data-Protection----Federal-Civilian_REQ577564-1 2026-12-14
-Workday:/job/Remote-USA/DevOps-Engineer-I_JR100314-1 2026-12-17
+Workday:/job/Remote-USA/DevOps-Engineer-I_JR100314-1 2026-12-18
 Workday:/job/Remote/Full-Stack-Net---UI-Focus---Remote-US_JR02936-1 2026-12-13
 Workday:/job/Reston-VA/AI-Software-Developer_R-00198633-1 2026-12-08
 Workday:/job/SAN-JOSE/Cloud-Support-Engineer_R56415-1 2026-12-14

@@ -21,7 +21,7 @@ Workday:/job/California---San-Francisco/Summer-2027-Intern---Product-Marketing--
 Workday:/job/New-York-NY/Associate--Strategic-Financing--PFS---New-York_R265418-1 2026-12-17
 Workday:/job/New-York-NY/Marketing---Events-Coordinator_R-2026-1223 2026-12-19
 Workday:/job/New-York-NY/Marketing-Performance-Associate_JR2026-106982 2026-12-10
-Workday:/job/New-York-New-York/Strategic-Sourcing-Analyst_JR100594-1 2026-12-18
+Workday:/job/New-York-New-York/Strategic-Sourcing-Analyst_JR100594-1 2026-12-19
 Workday:/job/US---Foster-City-CA/Analyst--Global-Pricing-Strategy_REF090892W 2026-12-06
 Workday:/job/US---Foster-City-CA/Pricing-Analyst--Global-Interchange-Governance-and-Deal-Strategy_REF091495W-1 2026-12-17
 Workday:/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W 2026-12-19

@@ -1,5 +1,5 @@
 Adzuna:5983514415 2026-12-06
-Adzuna:5989742744 2026-12-05
+Adzuna:5989742744 2026-12-19
 Adzuna:5992110218 2026-12-16
 Adzuna:5992339630 2026-12-16
 Adzuna:5994737492 2026-12-16
@@ -24,7 +24,7 @@ Workday:/job/New-York-NY/Marketing-Performance-Associate_JR2026-106982 2026-12-1
 Workday:/job/New-York-New-York/Strategic-Sourcing-Analyst_JR100594-1 2026-12-18
 Workday:/job/US---Foster-City-CA/Analyst--Global-Pricing-Strategy_REF090892W 2026-12-06
 Workday:/job/US---Foster-City-CA/Pricing-Analyst--Global-Interchange-Governance-and-Deal-Strategy_REF091495W-1 2026-12-17
-Workday:/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W 2026-12-18
+Workday:/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W 2026-12-19
 Workday:/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W-1 2026-12-11
 Workday:/job/US---San-Francisco-CA/Corporate-Strategy-MBA-Intern---Summer-2027_REF091130W 2026-12-07
 Workday:/job/US---San-Francisco-CA/Marketing-Analyst--US-Marketing-Services--Community_REF090890W 2026-12-06
@@ -105,7 +105,7 @@ wd:r0018916 2026-12-17
 wd:r18488 2026-12-06
 wd:r2635818 2026-12-19
 wd:r39946 2026-12-18
-wd:req20261072 2026-12-18
+wd:req20261072 2026-12-19
 wk:359ef5934d 2026-12-16
 wk:8de46a2607 2026-12-19
 wk:9ad642de9b 2026-12-09

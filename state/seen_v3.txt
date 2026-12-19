@@ -742,7 +742,7 @@ Workday:/job/Chicago-IL/Platform-Developer-I--Business-Applications_R11317-1 202
 Workday:/job/Client-Site---Washington-DC/AI-assisted-Full-Stack-Developer_JR2026001491-1 2026-12-15
 Workday:/job/Client-Site---Washington-DC/Cloud-Developer_JR2026001531-1 2026-12-18
 Workday:/job/Conshohocken-PA/Enterprise-Applications-Salesforce-Developer_REQ26-1180 2026-12-18
-Workday:/job/DE-Bundesweit/Specialist-IT-Security_JR_055110-1 2026-12-18
+Workday:/job/DE-Bundesweit/Specialist-IT-Security_JR_055110-1 2026-12-19
 Workday:/job/Dallas/AI-Engineer_R0020633-1 2026-12-15
 Workday:/job/Durham-NC/Full-Stack-Engineer_2137800-1 2026-12-10
 Workday:/job/Durham-NC/Software-Engineer_2131484-2 2026-12-18
@@ -1037,6 +1037,7 @@ ash:b0852329-0862-4a02-85d1-e1806282b246 2026-12-19
 ash:b188e3dd-8a02-4fcf-aa3a-13b04cdf19c9 2026-12-10
 ash:b3b0d1b8-80f3-41af-89f5-f5dbac039411 2026-12-19
 ash:b4cce243-31a6-425e-9bda-abe650630e24 2026-12-12
+ash:b5c36095-9588-437e-ab75-f46925517b0c 2026-12-19
 ash:b7384773-a966-48ef-a92c-b64b6f70fd90 2026-12-05
 ash:b73a7d23-9901-4c28-aefc-67bca23e88e1 2026-12-09
 ash:b808758a-c5c7-45fd-b3f6-d332a63cff8a 2026-12-05
@@ -1872,7 +1873,7 @@ wd:50541 2026-12-07
 wd:50542 2026-12-15
 wd:50730 2026-12-07
 wd:580726 2026-12-14
-wd:84812 2026-12-18
+wd:84812 2026-12-19
 wd:9638 2026-12-16
 wd:asu0022264 2026-12-18
 wd:hr102168 2026-12-18
@@ -2115,7 +2116,7 @@ wd:r123070 2026-12-16
 wd:r1323390 2026-12-15
 wd:r1586158 2026-12-15
 wd:r1661 2026-12-15
-wd:r171719 2026-12-18
+wd:r171719 2026-12-19
 wd:r171932 2026-12-13
 wd:r173575 2026-12-19
 wd:r173577 2026-12-10

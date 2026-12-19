@@ -751,7 +751,7 @@ Workday:/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD 2026-12-12
 Workday:/job/Auburn-Hills---Michigan---USA/IAM-Security-Engineer_R2026-3599 2026-12-07
 Workday:/job/Austin-Texas-United-States-of-America/Embedded-Software-Engineer_3165869-1 2026-12-09
 Workday:/job/Austin-Texas-United-States-of-America/Security-Platform-Engineer_3170361-1 2026-12-09
-Workday:/job/Bingen-WA/Software-Developer-3---Remote_R0003848-1 2026-12-18
+Workday:/job/Bingen-WA/Software-Developer-3---Remote_R0003848-1 2026-12-19
 Workday:/job/Boise-ID---Main-Site/Cyber-Security-Operations-Center-Analyst---AI-Automation-Engineer_JR118097-1 2026-12-13
 Workday:/job/Boston-MA-Main-Campus/Data-Scientist_R143534-1 2026-12-07
 Workday:/job/Boston-Massachusetts/Distribution---Analytics-GenAI-Forward-Deployed-Engineer_R26_4808-1 2026-12-15

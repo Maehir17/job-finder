@@ -376,6 +376,7 @@ Adzuna:6009982585 2026-12-19
 Adzuna:6009982602 2026-12-19
 Adzuna:6009984008 2026-12-19
 Adzuna:6010297774 2026-12-19
+Adzuna:6010348948 2026-12-19
 Keugene11:amazon-amazon-10624863 2026-12-16
 Keugene11:amazon-amazon-10629606 2026-12-19
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557045558 2026-12-10
@@ -829,7 +830,7 @@ Workday:/job/USA---Huntsville-AL/Associate-Software-Engineer_JR2026527390-1 2026
 Workday:/job/USA---Mesa-AZ/Numerical-Control-Programmer---Associate_JR2026529480-1 2026-12-11
 Workday:/job/USA---Richardson-TX/Entry-Level-Software-Engineer-Developer_JR2026523382-1 2026-12-07
 Workday:/job/USA-IL-Scott-AFB/Dashboard-Developer--Mid-Level_RQ224500-1 2026-12-15
-Workday:/job/USA-IL-Scott-AFB/Dashboard-Developer--Mid-Level_RQ234115-1 2026-12-18
+Workday:/job/USA-IL-Scott-AFB/Dashboard-Developer--Mid-Level_RQ234115-1 2026-12-19
 Workday:/job/USA-NC-Fort-Bragg/Full-Stack-Engineer--DevOps-Focus-_RQ232088-1 2026-12-17
 Workday:/job/USA-OH-Columbus/Software-Engineer---Identity---Access-Management_JR0157497-1 2026-12-06
 Workday:/job/USA-Remote/Cloud-Engineer_JR2026001504-1 2026-12-17
@@ -1712,6 +1713,7 @@ vanshb03:3d498178-156c-44b7-8f93-20c5211879d8 2026-12-16
 vanshb03:410f4ee6-ba7d-40ff-aa83-0a5ded8136f9 2026-12-11
 vanshb03:41ef9a42-381a-4d02-b729-22922056319c 2026-12-19
 vanshb03:4271ce2b-e117-4fc0-a45a-b44ad5eb17b8 2026-12-12
+vanshb03:47b28436-8277-4b18-8046-94aee518fa63 2026-12-19
 vanshb03:48e8168b-7e6c-4ca6-8ad9-db092de378b5 2026-12-05
 vanshb03:48fba231-cbc8-4ed6-a486-fcb0bc4972ec 2026-12-19
 vanshb03:51185829-542b-4cc9-8417-692a3b9b3ae0 2026-12-14
@@ -1783,6 +1785,7 @@ vanshb03:d55c2ab3-1b89-428f-b96e-89ea62d346bc 2026-12-19
 vanshb03:db3fba2d-022d-428f-afcc-058b8a882fb8 2026-12-08
 vanshb03:df5fb8fa-02c5-41e5-9156-b8b501d729e8 2026-12-19
 vanshb03:e6a310fe-76df-4b00-bd8a-f5d1e0ce9406 2026-12-17
+vanshb03:e6a33b34-7e64-4a19-a489-22e752ce5129 2026-12-19
 vanshb03:eb0da105-f983-42b1-85f4-2723187d0458 2026-12-19
 vanshb03:eb1550e2-c9b8-4d81-84d2-7bc6c9738efb 2026-12-14
 vanshb03:eb26890d-0453-44a0-8caf-d1227c95c0d8 2026-12-19
@@ -2189,7 +2192,7 @@ wd:req38568 2026-12-07
 wd:req54101 2026-12-17
 wd:req575490 2026-12-18
 wd:req577561 2026-12-14
-wd:rq226307 2026-12-18
+wd:rq226307 2026-12-19
 wd:rq31023 2026-12-08
 wd:wd30288273 2026-12-19
 wk:05c3f4ef3f 2026-12-19

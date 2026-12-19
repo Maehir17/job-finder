@@ -820,7 +820,7 @@ Workday:/job/Reston-VA/AI-Software-Developer_R-00198633-1 2026-12-08
 Workday:/job/Reston-VA/Cyber-Security-Systems-Engineer_REQ_0000077635-1 2026-12-18
 Workday:/job/SAN-JOSE/Cloud-Support-Engineer_R56415-1 2026-12-14
 Workday:/job/Saint-Paul-MN-Campus/Software-Developer--Hybrid-_R-011037-1 2026-12-14
-Workday:/job/San-Antonio-TX---One-Frost/Enterprise-Security-Engineer_R262524-1 2026-12-18
+Workday:/job/San-Antonio-TX---One-Frost/Enterprise-Security-Engineer_R262524-1 2026-12-19
 Workday:/job/San-Antonio-TX/DevSecOps-Security-Engineer_R0014790-1 2026-12-19
 Workday:/job/San-Diego-CA-United-States/Machine-Learning-Engineer_JR_054695-1 2026-12-10
 Workday:/job/San-Diego-CA-United-States/Software-Engineer_JR_052274-1 2026-12-06
@@ -2226,7 +2226,7 @@ wd:req383432 2026-12-13
 wd:req38567 2026-12-08
 wd:req38568 2026-12-07
 wd:req54101 2026-12-17
-wd:req575490 2026-12-18
+wd:req575490 2026-12-19
 wd:req577561 2026-12-14
 wd:rq226307 2026-12-19
 wd:rq31023 2026-12-08

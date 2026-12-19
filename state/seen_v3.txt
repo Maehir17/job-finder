@@ -759,7 +759,7 @@ Workday:/job/Burlington-Massachusetts/Trainer---Content-Developer---Charles-Rive
 Workday:/job/Chicago-IL/Data-Engineer_JR-1065782-1 2026-12-17
 Workday:/job/Chicago-IL/Platform-Developer-I--Business-Applications_R11317-1 2026-12-09
 Workday:/job/Client-Site---Washington-DC/AI-assisted-Full-Stack-Developer_JR2026001491-1 2026-12-15
-Workday:/job/Client-Site---Washington-DC/Cloud-Developer_JR2026001531-1 2026-12-18
+Workday:/job/Client-Site---Washington-DC/Cloud-Developer_JR2026001531-1 2026-12-19
 Workday:/job/Conshohocken-PA/Enterprise-Applications-Salesforce-Developer_REQ26-1180 2026-12-19
 Workday:/job/DE-Bundesweit/Specialist-IT-Security_JR_055110-1 2026-12-19
 Workday:/job/Dallas/AI-Engineer_R0020633-1 2026-12-15
@@ -807,7 +807,7 @@ Workday:/job/New-York-NY/Advanced-Software-Developer--CRIT_104459-1 2026-12-15
 Workday:/job/New-York-NY/ML-Engineer_R-2026-1250 2026-12-16
 Workday:/job/Omaha-Nebraska/Associate-Automation---AI-Engineer_Req-041581-1 2026-12-17
 Workday:/job/Remote---Austin-Metro/Full-Stack-Software-Engineer_2026-9138 2026-12-19
-Workday:/job/Remote---VA/Information-Assurance--IA--Security-Engineer_JR2026001523-1 2026-12-18
+Workday:/job/Remote---VA/Information-Assurance--IA--Security-Engineer_JR2026001523-1 2026-12-19
 Workday:/job/Remote-PA-United-States-of-America/Storage-Engineer--Capacity---Data-Protection----Federal-Civilian_REQ577564-1 2026-12-14
 Workday:/job/Remote-USA/DevOps-Engineer-I_JR100314-1 2026-12-18
 Workday:/job/Remote/Full-Stack-Net---UI-Focus---Remote-US_JR02936-1 2026-12-13
@@ -1985,11 +1985,11 @@ wd:jr2026001479 2026-12-06
 wd:jr2026001492 2026-12-15
 wd:jr2026001501 2026-12-14
 wd:jr2026001502 2026-12-14
-wd:jr2026001532 2026-12-18
-wd:jr2026001533 2026-12-18
-wd:jr2026001534 2026-12-18
-wd:jr2026001536 2026-12-18
-wd:jr2026001539 2026-12-18
+wd:jr2026001532 2026-12-19
+wd:jr2026001533 2026-12-19
+wd:jr2026001534 2026-12-19
+wd:jr2026001536 2026-12-19
+wd:jr2026001539 2026-12-19
 wd:jr202640731 2026-12-12
 wd:jr2026524131 2026-12-14
 wd:jr2026524451 2026-12-09

@@ -390,6 +390,10 @@ Adzuna:6010547932 2026-12-19
 Adzuna:6010566641 2026-12-19
 Keugene11:amazon-amazon-10624863 2026-12-16
 Keugene11:amazon-amazon-10629606 2026-12-19
+Keugene11:amazon-amazon-10633686 2026-12-19
+Keugene11:amazon-amazon-10633694 2026-12-19
+Keugene11:amazon-amazon-10633738 2026-12-19
+Keugene11:apple-apple-200700499-3543 2026-12-19
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557045558 2026-12-10
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557054037 2026-12-19
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557113257 2026-12-09
@@ -401,7 +405,7 @@ Keugene11:eightfold-lockheedmartin-996476614776 2026-12-07
 Keugene11:eightfold-lockheedmartin-996476941037 2026-12-07
 Keugene11:eightfold-lockheedmartin-996477266764 2026-12-06
 Keugene11:eightfold-lockheedmartin-996477413298 2026-12-19
-Keugene11:eightfold-lockheedmartin-996477413305 2026-12-18
+Keugene11:eightfold-lockheedmartin-996477413305 2026-12-19
 Keugene11:eightfold-lockheedmartin-996477470812 2026-12-06
 Keugene11:eightfold-lockheedmartin-996477503118 2026-12-08
 Keugene11:eightfold-lockheedmartin-996477672236 2026-12-05
@@ -444,6 +448,8 @@ Keugene11:external--4b3c6758-4e4f-445e-b36a-3708176b147a 2026-12-12
 Keugene11:external--4c7913ef-eae2-41a0-99be-27f42e791a56 2026-12-09
 Keugene11:external--4c89f10a-860e-47f2-9a1f-251053e69bc4 2026-12-11
 Keugene11:external--4ddd3857-d361-49d5-8681-942b34a1fbb4 2026-12-11
+Keugene11:external--52c41999-ffe4-42cd-853e-189bd63c7e09 2026-12-19
+Keugene11:external--54b21254-9142-4483-9c6d-a0186697bf7f 2026-12-19
 Keugene11:external--55c81698-7c96-4416-a407-d50dd5bc93fb 2026-12-05
 Keugene11:external--57cd1391-688b-4573-80e7-d8644566e77f 2026-12-16
 Keugene11:external--5cf6a2cd-9809-4187-89d7-3fe3471e592d 2026-12-07
@@ -470,6 +476,7 @@ Keugene11:external--a79f182b-2a97-4e9f-a7fc-22c3f46efa10 2026-12-14
 Keugene11:external--a851d90e-5032-4be5-8103-3e3ee49bb2ab 2026-12-19
 Keugene11:external--a87d4727-74ae-4e3e-8895-a7ee09e70026 2026-12-18
 Keugene11:external--afd28428-b573-4eca-9081-28b2a369f806 2026-12-19
+Keugene11:external--b00fa69c-9498-4085-8fff-51ea26c09f35 2026-12-19
 Keugene11:external--b42047f7-23eb-4bdc-bab9-356e7d25acbb 2026-12-19
 Keugene11:external--b4349e33-b12e-4057-8473-34b53b9b10d3 2026-12-06
 Keugene11:external--ba49b242-a429-4b5a-afa0-9d88a14961d6 2026-12-19
@@ -520,6 +527,7 @@ Keugene11:oracle-eeho.fa.us2.oraclecloud.com|cx_45001-352615 2026-12-11
 Keugene11:oracle-eihu.fa.us8.oraclecloud.com|cx-2619997 2026-12-19
 Keugene11:oracle-fa-espx-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-2441628 2026-12-19
 Keugene11:oracle-fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-3004087 2026-12-17
+Keugene11:oracle-fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-3004547 2026-12-19
 Keugene11:oracle-fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-397292 2026-12-12
 Keugene11:oracle-fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com|cx_2-23855 2026-12-19
 Keugene11:oracle-fa-extu-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-3505 2026-12-19
@@ -731,7 +739,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/unisys-storage-engineer-ca
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-engineer 2026-12-05
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-07
 Workday:/job/9777-Hydradyne---Dallas-DFW--Corp-Offices/Applications-Engineer---Data-Center_JR105980-2 2026-12-15
-Workday:/job/Albany-NY/AI-Context-Engineer_R4254-1 2026-12-18
+Workday:/job/Albany-NY/AI-Context-Engineer_R4254-1 2026-12-19
 Workday:/job/Andover-Massachusetts-United-States-of-America/Software-Engineer-GenAI_1219550-1 2026-12-16
 Workday:/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220195-2 2026-12-16
 Workday:/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-2 2026-12-16

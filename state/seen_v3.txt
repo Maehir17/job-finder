@@ -686,6 +686,7 @@ Simplify:d18ce786-d375-4b3d-acfe-4579dc770617 2026-12-19
 Simplify:d2f92f7f-1bdf-4b3d-ae01-3875a040704d 2026-12-19
 Simplify:d31ecdc9-7b95-47ca-b2b0-be65fe847a81 2026-12-19
 Simplify:d32f26d3-d5b3-4f75-9cb2-9e1885d4bdec 2026-12-16
+Simplify:d3724099-f566-449c-b3a1-6c9c2e3fadf3 2026-12-19
 Simplify:d3b1b57b-fec7-4885-88e4-b966925bde6e 2026-12-10
 Simplify:d42625ac-cea4-4554-9034-c0f91fd192a8 2026-12-19
 Simplify:d48c43d0-bb2a-488e-981e-b4850f5087fe 2026-12-09
@@ -790,7 +791,7 @@ Workday:/job/Remote---VA/Information-Assurance--IA--Security-Engineer_JR20260015
 Workday:/job/Remote-PA-United-States-of-America/Storage-Engineer--Capacity---Data-Protection----Federal-Civilian_REQ577564-1 2026-12-14
 Workday:/job/Remote-USA/DevOps-Engineer-I_JR100314-1 2026-12-18
 Workday:/job/Remote/Full-Stack-Net---UI-Focus---Remote-US_JR02936-1 2026-12-13
-Workday:/job/Remote/Machine-Learning-Engineer_R4050887-1 2026-12-18
+Workday:/job/Remote/Machine-Learning-Engineer_R4050887-1 2026-12-19
 Workday:/job/Reston-VA/AI-Software-Developer_R-00198633-1 2026-12-08
 Workday:/job/Reston-VA/Cyber-Security-Systems-Engineer_REQ_0000077635-1 2026-12-18
 Workday:/job/SAN-JOSE/Cloud-Support-Engineer_R56415-1 2026-12-14
@@ -2067,6 +2068,7 @@ wd:r0177710 2026-12-19
 wd:r0177712 2026-12-19
 wd:r0177713 2026-12-19
 wd:r0177714 2026-12-19
+wd:r0178908 2026-12-19
 wd:r0236271 2026-12-15
 wd:r0236323 2026-12-17
 wd:r0242808 2026-12-17
@@ -2141,7 +2143,7 @@ wd:r24981 2026-12-07
 wd:r260031409 2026-12-09
 wd:r2601580 2026-12-05
 wd:r2601602 2026-12-18
-wd:r2603445 2026-12-18
+wd:r2603445 2026-12-19
 wd:r2603954 2026-12-17
 wd:r2603961 2026-12-16
 wd:r2604100 2026-12-18

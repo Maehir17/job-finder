@@ -705,6 +705,7 @@ Simplify:f1b1c661-0809-4889-88e9-c4621b017968 2026-12-19
 Simplify:f2f72f52-8cb1-435f-8aaf-e674750e8315 2026-12-05
 Simplify:f35b3cad-8b66-4199-bd06-5719c1b60cac 2026-12-19
 Simplify:f8dff735-83eb-4c12-bafc-e9568cf30001 2026-12-05
+Simplify:fb4266cc-3f6c-4d65-a1fd-a99a883ad9a1 2026-12-19
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/brillio-ai-full-stack-developer-r01574587?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-10
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/climavision-data-platform-engineer 2026-12-05
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/climavision-data-platform-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-09
@@ -838,7 +839,7 @@ Workday:/job/USA-OH-Columbus/Software-Engineer---Identity---Access-Management_JR
 Workday:/job/USA-Remote/Cloud-Engineer_JR2026001504-1 2026-12-17
 Workday:/job/USA-Remote/Cloud-Engineer_JR2026001508-1 2026-12-17
 Workday:/job/USA-VA-Falls-Church/Cloud-DevOps-Engineer_RQ233132-1 2026-12-08
-Workday:/job/United-States---Exton-PA/Software-Engineer_JR_15376-1 2026-12-18
+Workday:/job/United-States---Exton-PA/Software-Engineer_JR_15376-1 2026-12-19
 Workday:/job/United-States---Massachusetts---Cambridge/Informatics-and-AI-Engineer--Biotherapeutics_4966440-1 2026-12-09
 Workday:/job/WV---Home/DevOps-Engineer_HR102606-1 2026-12-07
 Workday:/job/Waltham-MA/AI-Engineer-I_R-971 2026-12-14
@@ -947,6 +948,7 @@ ash:58b861a4-8f04-4a6a-9fb5-e41a405c3dc7 2026-12-07
 ash:58cc4c3f-3ef2-4fe3-a81f-160916e67aaa 2026-12-12
 ash:5922b018-224c-42b2-bdb5-320f08f38c78 2026-12-12
 ash:59515de7-3866-4b25-a17a-145f967b7a3f 2026-12-09
+ash:5afef5eb-a72d-4124-ae19-683254528d6e 2026-12-19
 ash:5b8a2db7-00e6-4b33-bcdc-8e39da64990f 2026-12-19
 ash:5c59d634-22d3-4454-8ad9-c8f93e04f5a9 2026-12-07
 ash:5ea771cb-099f-40e7-a73f-a813494dc037 2026-12-12
@@ -1922,6 +1924,7 @@ wd:jr100929 2026-12-15
 wd:jr101117 2026-12-08
 wd:jr101119 2026-12-18
 wd:jr101148 2026-12-19
+wd:jr101342 2026-12-19
 wd:jr101573 2026-12-14
 wd:jr101768 2026-12-14
 wd:jr102313 2026-12-13

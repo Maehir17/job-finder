@@ -744,7 +744,7 @@ Workday:/job/Chicago-IL/Platform-Developer-I--Business-Applications_R11317-1 202
 Workday:/job/Client-Site---Washington-DC/AI-assisted-Full-Stack-Developer_JR2026001491-1 2026-12-15
 Workday:/job/Client-Site---Washington-DC/Cloud-Developer_JR2026001531-1 2026-12-19
 Workday:/job/Conshohocken-PA/Enterprise-Applications-Salesforce-Developer_REQ26-1180 2026-12-20
-Workday:/job/DE-Bundesweit/Specialist-IT-Security_JR_055110-1 2026-12-19
+Workday:/job/DE-Bundesweit/Specialist-IT-Security_JR_055110-1 2026-12-20
 Workday:/job/Dallas/AI-Engineer_R0020633-1 2026-12-15
 Workday:/job/Durham-NC/Full-Stack-Engineer_2137800-1 2026-12-10
 Workday:/job/Durham-NC/Software-Engineer_2131484-2 2026-12-18

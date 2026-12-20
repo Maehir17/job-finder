@@ -791,7 +791,7 @@ Workday:/job/Omaha-Nebraska/Associate-Automation---AI-Engineer_Req-041581-1 2026
 Workday:/job/Remote---Austin-Metro/Full-Stack-Software-Engineer_2026-9138 2026-12-19
 Workday:/job/Remote---VA/Information-Assurance--IA--Security-Engineer_JR2026001523-1 2026-12-19
 Workday:/job/Remote-PA-United-States-of-America/Storage-Engineer--Capacity---Data-Protection----Federal-Civilian_REQ577564-1 2026-12-14
-Workday:/job/Remote-USA/DevOps-Engineer-I_JR100314-1 2026-12-19
+Workday:/job/Remote-USA/DevOps-Engineer-I_JR100314-1 2026-12-20
 Workday:/job/Remote/Full-Stack-Net---UI-Focus---Remote-US_JR02936-1 2026-12-13
 Workday:/job/Remote/Machine-Learning-Engineer_R4050887-1 2026-12-20
 Workday:/job/Reston-VA/AI-Software-Developer_R-00198633-1 2026-12-08

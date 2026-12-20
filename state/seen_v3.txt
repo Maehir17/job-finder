@@ -721,7 +721,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/the-copper-river-family-of
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/unisys-storage-engineer-capacity-data-protection-federal-civilian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-15
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/zact-inc-cloud-devops-sre-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-07
 Workday:/job/9777-Hydradyne---Dallas-DFW--Corp-Offices/Applications-Engineer---Data-Center_JR105980-2 2026-12-15
-Workday:/job/Albany-NY/AI-Context-Engineer_R4254-1 2026-12-19
+Workday:/job/Albany-NY/AI-Context-Engineer_R4254-1 2026-12-20
 Workday:/job/Andover-Massachusetts-United-States-of-America/Software-Engineer-GenAI_1219550-1 2026-12-16
 Workday:/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220195-2 2026-12-16
 Workday:/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-2 2026-12-16
@@ -1811,7 +1811,7 @@ wd:3163189 2026-12-17
 wd:3165869 2026-12-09
 wd:3170361 2026-12-09
 wd:3171880 2026-12-16
-wd:3172113 2026-12-19
+wd:3172113 2026-12-20
 wd:334307 2026-12-19
 wd:334997 2026-12-14
 wd:335372 2026-12-09

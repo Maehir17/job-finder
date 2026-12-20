@@ -800,7 +800,7 @@ Workday:/job/San-Antonio-TX/DevSecOps-Security-Engineer_R0014790-1 2026-12-19
 Workday:/job/San-Diego-CA-United-States/Machine-Learning-Engineer_JR_054695-1 2026-12-10
 Workday:/job/San-Diego-CA-United-States/Software-Engineer_JR_052274-1 2026-12-06
 Workday:/job/San-Jose/SEO-Data-Scientist_R0076343-1 2026-12-16
-Workday:/job/Silver-Spring-MD/BI-QlikSense-Software-Developer_R9858-1 2026-12-19
+Workday:/job/Silver-Spring-MD/BI-QlikSense-Software-Developer_R9858-1 2026-12-20
 Workday:/job/South-San-Francisco/Machine-Learning-Engineer--Agentic-Science-Generative-Models--AI-for-Biology---Translation_202612-132158 2026-12-14
 Workday:/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458 2026-12-17
 Workday:/job/Spring-Texas-United-States-of-America/AI-and-Machine-Learning-Engineer_1209939-2 2026-12-07
@@ -2078,7 +2078,7 @@ wd:r1323390 2026-12-15
 wd:r1578346 2026-12-19
 wd:r1586158 2026-12-15
 wd:r1661 2026-12-15
-wd:r171719 2026-12-19
+wd:r171719 2026-12-20
 wd:r171932 2026-12-13
 wd:r173575 2026-12-20
 wd:r173577 2026-12-10
@@ -2123,7 +2123,7 @@ wd:r346812 2026-12-14
 wd:r35112 2026-12-07
 wd:r37767 2026-12-07
 wd:r50034688 2026-12-14
-wd:r50034726 2026-12-19
+wd:r50034726 2026-12-20
 wd:r50362 2026-12-08
 wd:r505160 2026-12-16
 wd:r57457 2026-12-14
@@ -2136,7 +2136,7 @@ wd:r9079 2026-12-08
 wd:r9093 2026-12-08
 wd:r9116 2026-12-13
 wd:r9639 2026-12-13
-wd:r9861 2026-12-19
+wd:r9861 2026-12-20
 wd:rc6650 2026-12-08
 wd:req-0000130431 2026-12-11
 wd:req-0000136936 2026-12-07

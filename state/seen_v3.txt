@@ -762,7 +762,7 @@ Workday:/job/Huntsville-AL/Software-Developer-SME_R0248851-1 2026-12-08
 Workday:/job/Huntsville-AL/Software-Developer_R0255698-1 2026-12-20
 Workday:/job/Huntsville-AL/Software-Engineer_2627-172 2026-12-09
 Workday:/job/Illinois/Advanced-Software-Engineer_26-0573 2026-12-12
-Workday:/job/Indianapolis-IN/AI-Solutions-Engineer_REQ826 2026-12-19
+Workday:/job/Indianapolis-IN/AI-Solutions-Engineer_REQ826 2026-12-20
 Workday:/job/Jackson-MS/Data-Scientist---MIND-Center-Clinical-Research_R00054453-1 2026-12-11
 Workday:/job/Jersey-City-NJ/Software-Developer--AVP_10080145-WD 2026-12-09
 Workday:/job/Karnataka-IN/Software-Engineer---AI_JR0000047516-1 2026-12-15

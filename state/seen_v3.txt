@@ -743,7 +743,7 @@ Workday:/job/Chicago-IL/Data-Engineer_JR-1065782-1 2026-12-17
 Workday:/job/Chicago-IL/Platform-Developer-I--Business-Applications_R11317-1 2026-12-09
 Workday:/job/Client-Site---Washington-DC/AI-assisted-Full-Stack-Developer_JR2026001491-1 2026-12-15
 Workday:/job/Client-Site---Washington-DC/Cloud-Developer_JR2026001531-1 2026-12-19
-Workday:/job/Conshohocken-PA/Enterprise-Applications-Salesforce-Developer_REQ26-1180 2026-12-19
+Workday:/job/Conshohocken-PA/Enterprise-Applications-Salesforce-Developer_REQ26-1180 2026-12-20
 Workday:/job/DE-Bundesweit/Specialist-IT-Security_JR_055110-1 2026-12-19
 Workday:/job/Dallas/AI-Engineer_R0020633-1 2026-12-15
 Workday:/job/Durham-NC/Full-Stack-Engineer_2137800-1 2026-12-10
@@ -839,7 +839,7 @@ Workday:/job/USA-OH-Columbus/Software-Engineer---Identity---Access-Management_JR
 Workday:/job/USA-Remote/Cloud-Engineer_JR2026001504-1 2026-12-17
 Workday:/job/USA-Remote/Cloud-Engineer_JR2026001508-1 2026-12-17
 Workday:/job/USA-VA-Falls-Church/Cloud-DevOps-Engineer_RQ233132-1 2026-12-08
-Workday:/job/United-States---Exton-PA/Software-Engineer_JR_15376-1 2026-12-19
+Workday:/job/United-States---Exton-PA/Software-Engineer_JR_15376-1 2026-12-20
 Workday:/job/United-States---Massachusetts---Cambridge/Informatics-and-AI-Engineer--Biotherapeutics_4966440-1 2026-12-09
 Workday:/job/WV---Home/DevOps-Engineer_HR102606-1 2026-12-07
 Workday:/job/Waltham-MA/AI-Engineer-I_R-971 2026-12-14

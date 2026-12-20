@@ -808,6 +808,7 @@ Workday:/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--
 Workday:/job/Spring-Texas-United-States-of-America/AI-and-Machine-Learning-Engineer_1209939-2 2026-12-07
 Workday:/job/Spring-Texas-United-States-of-America/Software-Engineer--HPC-High-Speed-Fabric-Options-Qualification-_1218496-2 2026-12-06
 Workday:/job/Spring-Texas-United-States/Data-Scientist_3171880-1 2026-12-15
+Workday:/job/Spring-Texas-United-States/PC-Performance-Engineer-for-Agentic-AI-Box_3172113-1 2026-12-20
 Workday:/job/Spring-Texas-United-States/Retail-Software-Engineer_3169047-1 2026-12-17
 Workday:/job/Sunnyvale-California-United-States-of-America/Cloud-Engineer-Graduate_1218395-2 2026-12-07
 Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-Data-Collection_JR-202625246-1 2026-12-08

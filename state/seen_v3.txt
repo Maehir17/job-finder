@@ -500,6 +500,8 @@ Keugene11:workday-bah|bah_jobs-r0255454-1 2026-12-21
 Keugene11:workday-boeing|external_careers-jr2026529869-1 2026-12-14
 Keugene11:workday-broadviewfcu|broadviewfcucareers-r4254-1 2026-12-15
 Keugene11:workday-empower|empower-r0064121-1 2026-12-18
+Keugene11:workday-gdit|external_career_site-rq232954-1 2026-12-21
+Keugene11:workday-gdit|external_career_site-rq234312-1 2026-12-21
 Keugene11:workday-generalmotors|careers_gm-jr-202625246-1 2026-12-09
 Keugene11:workday-ms|private-pt-jr047262 2026-12-07
 Keugene11:workday-nvidia|nvidiaexternalcareersite-jr2014130-1 2026-12-21

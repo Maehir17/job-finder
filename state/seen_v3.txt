@@ -713,7 +713,7 @@ Workday:/job/MN---St-Paul/Cloud-Automation-Developer_R-54059-1 2026-12-16
 Workday:/job/Madison-WI/Front-end-Developer_JR10017529-1 2026-12-17
 Workday:/job/Malvern-PA/Cloud-Engineer--Specialist_179294-1 2026-12-13
 Workday:/job/Malvern-PA/Quantitative-Model-Developer_184478-1 2026-12-07
-Workday:/job/McLean-VA/Associate--Data-Scientist---US-Card_R1005289-1 2026-12-17
+Workday:/job/McLean-VA/Associate--Data-Scientist---US-Card_R1005289-1 2026-12-21
 Workday:/job/McLean-VA/Cloud-Engineer--Multi-Cloud-Architecture-Patterns----CORE-Technologies_R1006944-1 2026-12-07
 Workday:/job/Memphis-TN/AI-Scientific-Computing-Engineer_JR8286-1 2026-12-15
 Workday:/job/Miami-FL-Job-Posting-Location/Future-Builder---Software-Engineer_R26_0000004247-1 2026-12-15

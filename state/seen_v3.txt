@@ -340,7 +340,7 @@ Adzuna:6010739602 2026-12-21
 Adzuna:6010739616 2026-12-21
 Adzuna:6011133935 2026-12-21
 Adzuna:6011212648 2026-12-19
-Adzuna:6011220478 2026-12-19
+Adzuna:6011220478 2026-12-21
 Adzuna:6011344589 2026-12-20
 Adzuna:6011356811 2026-12-20
 Adzuna:6011795356 2026-12-21
@@ -350,6 +350,7 @@ Adzuna:6014911156 2026-12-21
 Adzuna:6014967403 2026-12-21
 Adzuna:6015283411 2026-12-21
 Adzuna:6015740914 2026-12-21
+Adzuna:6015820404 2026-12-21
 Keugene11:amazon-amazon-10624863 2026-12-16
 Keugene11:amazon-amazon-10629606 2026-12-21
 Keugene11:amazon-amazon-10633686 2026-12-21
@@ -734,7 +735,7 @@ Workday:/job/Reston-VA/Cyber-Security-Systems-Engineer_REQ_0000077635-1 2026-12-
 Workday:/job/SAN-JOSE/Cloud-Support-Engineer_R56415-1 2026-12-14
 Workday:/job/Saint-Paul-MN-Campus/Software-Developer--Hybrid-_R-011037-1 2026-12-14
 Workday:/job/San-Antonio-TX---One-Frost/Enterprise-Security-Engineer_R262524-1 2026-12-20
-Workday:/job/San-Antonio-TX/DevSecOps-Security-Engineer_R0014790-1 2026-12-19
+Workday:/job/San-Antonio-TX/DevSecOps-Security-Engineer_R0014790-1 2026-12-21
 Workday:/job/San-Diego-CA-United-States/Machine-Learning-Engineer_JR_054695-1 2026-12-10
 Workday:/job/San-Jose/SEO-Data-Scientist_R0076343-1 2026-12-16
 Workday:/job/Silver-Spring-MD/BI-QlikSense-Software-Developer_R9858-1 2026-12-20

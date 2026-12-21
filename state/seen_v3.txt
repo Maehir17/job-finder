@@ -345,6 +345,7 @@ Adzuna:6011344589 2026-12-20
 Adzuna:6011356811 2026-12-20
 Adzuna:6011795356 2026-12-21
 Adzuna:6012131031 2026-12-21
+Adzuna:6014967403 2026-12-21
 Keugene11:amazon-amazon-10624863 2026-12-16
 Keugene11:amazon-amazon-10629606 2026-12-21
 Keugene11:amazon-amazon-10633686 2026-12-21
@@ -688,7 +689,7 @@ Workday:/job/Houston-United-States-of-America/Graphical-Software-Developer_JR101
 Workday:/job/Houston-United-States-of-America/ML-Engineer--Agentic-Systems_JR101529-1 2026-12-14
 Workday:/job/Houston-United-States-of-America/Scientific-Software-Developer_JR101436-2 2026-12-10
 Workday:/job/Huntsville-AL/Software-Developer-SME_R0248851-1 2026-12-08
-Workday:/job/Huntsville-AL/Software-Developer_R0255698-1 2026-12-20
+Workday:/job/Huntsville-AL/Software-Developer_R0255698-1 2026-12-21
 Workday:/job/Huntsville-AL/Software-Engineer_2627-172 2026-12-09
 Workday:/job/Illinois/Advanced-Software-Engineer_26-0573 2026-12-12
 Workday:/job/Indianapolis-IN/AI-Solutions-Engineer_REQ826 2026-12-21
@@ -1928,7 +1929,7 @@ wd:r0255318 2026-12-15
 wd:r0255375 2026-12-18
 wd:r0255386 2026-12-16
 wd:r0255390 2026-12-16
-wd:r0255695 2026-12-20
+wd:r0255695 2026-12-21
 wd:r026268 2026-12-15
 wd:r027365 2026-12-08
 wd:r028178 2026-12-08

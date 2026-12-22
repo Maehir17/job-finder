@@ -501,6 +501,7 @@ Keugene11:workday-nvidia|nvidiaexternalcareersite-jr2014130-1 2026-12-22
 Keugene11:workday-pae|amentum_careers-r0174735-3 2026-12-10
 Keugene11:workday-pae|amentum_careers-r0177711-1 2026-12-17
 Keugene11:workday-pae|amentum_careers-r0178796-1 2026-12-22
+Keugene11:workday-repligen|repligen_careers-r-971 2026-12-22
 Keugene11:workday-stjude|stjude-jr8286-1 2026-12-15
 Keugene11:workday-tamus|system-wide_external-r-099752-1 2026-12-22
 Keugene11:workday-tamus|tamu_external-r-099752-2 2026-12-22

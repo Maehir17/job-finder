@@ -648,6 +648,7 @@ Workday:/job/Albany-NY/AI-Context-Engineer_R4254-1 2026-12-20
 Workday:/job/Andover-Massachusetts-United-States-of-America/Software-Engineer-GenAI_1219550-1 2026-12-16
 Workday:/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220195-2 2026-12-16
 Workday:/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-2 2026-12-16
+Workday:/job/Ann-Arbor-MI/Data-Scientist---Palantir-Developer_2638928-1 2026-12-22
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-10
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-09
 Workday:/job/Arden---North-Carolina---USA/Software-Development-Engineer_R2026-4746 2026-12-12
@@ -1634,7 +1635,7 @@ vanshb03:fd053a0d-297b-49de-80c4-08518adc8524 2026-12-22
 vanshb03:fe3a50c9-b467-40a8-8450-577080666a01 2026-12-20
 vanshb03:ffd4fb05-a316-49d1-8537-75478567fea8 2026-12-19
 wd:0000002143 2026-12-15
-wd:00002176 2026-12-21
+wd:00002176 2026-12-22
 wd:00003430 2026-12-15
 wd:0038595 2026-12-13
 wd:01677525 2026-12-20

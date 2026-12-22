@@ -30,7 +30,7 @@ Workday:/job/New-York-New-York/Strategic-Sourcing-Analyst_JR100594-1 2026-12-21
 Workday:/job/San-Jose-California-United-States-of-America/Corporate-Development---Investments-Associate_1219094-1 2026-12-21
 Workday:/job/San-Jose-California-United-States-of-America/Corporate-Development---Investments-Associate_1219094-3 2026-12-21
 Workday:/job/US---Foster-City-CA/Pricing-Analyst--Global-Interchange-Governance-and-Deal-Strategy_REF091495W-1 2026-12-17
-Workday:/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W 2026-12-21
+Workday:/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W 2026-12-22
 Workday:/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W-1 2026-12-11
 Workday:/job/Work-From-Home---New-York/Partnership-Marketing---Promotions-Coordinator_JR-93776-2 2026-12-09
 ash:03424869-528d-4db1-b099-5d7f736d1a39 2026-12-22
@@ -104,7 +104,7 @@ wd:r-02822 2026-12-21
 wd:r-173914 2026-12-16
 wd:r0018916 2026-12-17
 wd:r2635818 2026-12-22
-wd:r39946 2026-12-21
+wd:r39946 2026-12-22
 wd:req20261072 2026-12-21
 wk:359ef5934d 2026-12-16
 wk:8de46a2607 2026-12-21

@@ -666,7 +666,7 @@ Workday:/job/DE-Bundesweit/Specialist-IT-Security_JR_055110-1 2026-12-21
 Workday:/job/Dallas/AI-Engineer_R0020633-1 2026-12-15
 Workday:/job/Durham-NC/Full-Stack-Engineer_2137800-1 2026-12-10
 Workday:/job/Durham-NC/Software-Engineer_2131484-2 2026-12-18
-Workday:/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129-1 2026-12-21
+Workday:/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129-1 2026-12-22
 Workday:/job/Ft-Collins-Colorado-United-States-of-America/Systems-Software-Engineer_1214694-2 2026-12-08
 Workday:/job/Ft-George-G-Meade-MD/CNO-Developer_JR101594-1 2026-12-15
 Workday:/job/Georgia--Home-Based/Installation-Engineer--Software_R2026-1478 2026-12-20
@@ -1697,7 +1697,7 @@ wd:580726 2026-12-14
 wd:84812 2026-12-19
 wd:9638 2026-12-16
 wd:asu0022264 2026-12-21
-wd:dt-21129 2026-12-21
+wd:dt-21129 2026-12-22
 wd:hr102168 2026-12-18
 wd:hr102514 2026-12-08
 wd:hr102605 2026-12-13
@@ -1849,7 +1849,7 @@ wd:r000164500 2026-12-19
 wd:r000165031 2026-12-22
 wd:r0002583 2026-12-14
 wd:r0013531 2026-12-13
-wd:r0013915 2026-12-21
+wd:r0013915 2026-12-22
 wd:r0019205 2026-12-18
 wd:r00262901 2026-12-15
 wd:r00268572 2026-12-22

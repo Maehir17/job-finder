@@ -356,6 +356,7 @@ Keugene11:amazon-amazon-10629606 2026-12-22
 Keugene11:amazon-amazon-10633686 2026-12-22
 Keugene11:amazon-amazon-10633694 2026-12-22
 Keugene11:amazon-amazon-10633738 2026-12-22
+Keugene11:amazon-amazon-10634704 2026-12-22
 Keugene11:apple-apple-200700499-3543 2026-12-22
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557045558 2026-12-10
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557054037 2026-12-22
@@ -462,6 +463,7 @@ Keugene11:oracle-eeho.fa.us2.oraclecloud.com|cx_45001-351465 2026-12-17
 Keugene11:oracle-eeho.fa.us2.oraclecloud.com|cx_45001-351466 2026-12-16
 Keugene11:oracle-eeho.fa.us2.oraclecloud.com|cx_45001-352615 2026-12-11
 Keugene11:oracle-eihu.fa.us8.oraclecloud.com|cx-2619997 2026-12-19
+Keugene11:oracle-eihu.fa.us8.oraclecloud.com|cx-2620148 2026-12-22
 Keugene11:oracle-fa-espx-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-2441628 2026-12-21
 Keugene11:oracle-fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-3004087 2026-12-17
 Keugene11:oracle-fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-3004547 2026-12-22
@@ -477,6 +479,7 @@ Keugene11:rippling-intelliguard-0ab880d4-8285-4c96-aaaf-ac3190746c6c 2026-12-14
 Keugene11:rippling-intelliguard-b79c546a-bd49-4a90-b666-7ca4948272cb 2026-12-14
 Keugene11:rippling-steelhead-technologies-inc-c21fa91c-1028-4442-9319-617d84ef64ed 2026-12-22
 Keugene11:workable-ace-it-careers-1-6bd9358146 2026-12-21
+Keugene11:workable-alloy-partners-427d8b6a74 2026-12-22
 Keugene11:workable-hirehawk-75f5135280 2026-12-13
 Keugene11:workable-monarch-quantum-a4277c493d 2026-12-08
 Keugene11:workable-neurohire-dot-a-i-05c3f4ef3f 2026-12-21
@@ -1130,6 +1133,7 @@ gh:5511994008 2026-12-20
 gh:5513121008 2026-12-22
 gh:5513924008 2026-12-22
 gh:5515094008 2026-12-21
+gh:5517676008 2026-12-22
 gh:6150691004 2026-12-19
 gh:6260722004 2026-12-14
 gh:6264524004 2026-12-18
@@ -1386,6 +1390,7 @@ gh:8989836002 2026-12-22
 gh:8991867002 2026-12-22
 gh:8993679002 2026-12-22
 gh:8994281002 2026-12-22
+gh:8996229002 2026-12-22
 lv:04574532-71bf-401a-ad8a-7f0cf7ea0f95 2026-12-15
 lv:0ace7e70-b83d-44e1-b895-b9176662fbf2 2026-12-19
 lv:0e67e841-a3a2-4151-a4e5-bdaae058332e 2026-12-08

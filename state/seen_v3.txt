@@ -492,6 +492,7 @@ Keugene11:oracle-iawmqy.fa.ocs.oraclecloud.com|careers-297772 2026-12-09
 Keugene11:oracle-iaziqy.fa.ocs.oraclecloud.com|cx_1-305884 2026-12-11
 Keugene11:oracle-iaziqy.fa.ocs.oraclecloud.com|cx_1-305890 2026-12-11
 Keugene11:oracle-icfcjb.fa.ocs.oraclecloud.com|aerospace-131499 2026-12-22
+Keugene11:oracle-icfcjb.fa.ocs.oraclecloud.com|aerospace-131707 2026-12-22
 Keugene11:rippling-intelliguard-0ab880d4-8285-4c96-aaaf-ac3190746c6c 2026-12-14
 Keugene11:rippling-intelliguard-b79c546a-bd49-4a90-b666-7ca4948272cb 2026-12-14
 Keugene11:rippling-steelhead-technologies-inc-c21fa91c-1028-4442-9319-617d84ef64ed 2026-12-22
@@ -575,6 +576,7 @@ Simplify:59bed2c4-906c-44bc-b3e1-3e7ff5f2db52 2026-12-13
 Simplify:5cce29f9-16d8-4287-bafc-1ae5e1cdd5ed 2026-12-22
 Simplify:5d6370f7-6e0a-4440-b30b-01e126691703 2026-12-16
 Simplify:60ba5d46-1da9-4411-9d8c-797c4a1811f2 2026-12-10
+Simplify:60bc5727-fff7-47f4-b274-560b8f01ca50 2026-12-22
 Simplify:63769e52-b828-43fb-8622-a8a2774138df 2026-12-20
 Simplify:689ad122-ae50-4900-b5d1-2256e25eb65a 2026-12-22
 Simplify:6a1ef550-6898-4294-a2b6-4c513d35155c 2026-12-14
@@ -661,6 +663,7 @@ Workday:/job/Albany-NY/AI-Context-Engineer_R4254-1 2026-12-20
 Workday:/job/Andover-Massachusetts-United-States-of-America/Software-Engineer-GenAI_1219550-1 2026-12-16
 Workday:/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220195-2 2026-12-16
 Workday:/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-2 2026-12-16
+Workday:/job/Ann-Arbor-MI/AI-Software-Engineer---Operations_2640067-1 2026-12-22
 Workday:/job/Ann-Arbor-MI/Data-Scientist---Palantir-Developer_2638928-1 2026-12-22
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-10
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-09
@@ -960,6 +963,7 @@ ash:baa78673-4c25-4d61-8888-2eac4c63d8c5 2026-12-15
 ash:bb13a1bc-be92-4131-8391-d07413dd4a50 2026-12-19
 ash:bb42f37c-8a7c-434d-aae8-089820a7171d 2026-12-12
 ash:bc09cfab-c16d-4996-9a75-f61a509f077a 2026-12-20
+ash:bc58be77-e81e-4a39-bdbb-257b8f4f0dfd 2026-12-22
 ash:bc878e2a-b544-4d66-9f2a-8fd0879e90f7 2026-12-22
 ash:be75224c-854c-4a55-9da5-62ca2dcc09df 2026-12-22
 ash:beabae05-f8ac-458b-9bf6-23ae5c9d8ed0 2026-12-19
@@ -1918,6 +1922,7 @@ wd:r0177713 2026-12-20
 wd:r0177714 2026-12-20
 wd:r0178908 2026-12-21
 wd:r0178946 2026-12-21
+wd:r0179112 2026-12-22
 wd:r0236271 2026-12-15
 wd:r0236323 2026-12-17
 wd:r0242808 2026-12-17

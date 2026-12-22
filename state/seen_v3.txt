@@ -284,6 +284,7 @@ Adzuna:6008616184 2026-12-22
 Adzuna:6008616430 2026-12-18
 Adzuna:6008696679 2026-12-22
 Adzuna:6008697646 2026-12-22
+Adzuna:6008699058 2026-12-22
 Adzuna:6008699121 2026-12-22
 Adzuna:6008786114 2026-12-21
 Adzuna:6008786283 2026-12-18
@@ -363,6 +364,7 @@ Adzuna:6017147126 2026-12-22
 Adzuna:6017206213 2026-12-22
 Adzuna:6017210909 2026-12-22
 Adzuna:6017217247 2026-12-22
+Adzuna:6017307814 2026-12-22
 Breezy:08e6b727de43 2026-12-22
 Keugene11:amazon-amazon-10624863 2026-12-16
 Keugene11:amazon-amazon-10629606 2026-12-22
@@ -690,11 +692,13 @@ Workday:/job/Houston-United-States-of-America/Scientific-Software-Developer_JR10
 Workday:/job/Huntsville-AL/Software-Developer-SME_R0248851-1 2026-12-08
 Workday:/job/Huntsville-AL/Software-Developer_R0255698-1 2026-12-21
 Workday:/job/Huntsville-AL/Software-Engineer_2627-172 2026-12-09
+Workday:/job/Illinois/Advanced-Security-Engineer---Exposure-Management_26-0507 2026-12-22
 Workday:/job/Illinois/Advanced-Software-Engineer_26-0573 2026-12-12
 Workday:/job/Indianapolis-IN/AI-Solutions-Engineer_REQ826 2026-12-21
 Workday:/job/Jackson-MS/Data-Scientist---MIND-Center-Clinical-Research_R00054453-1 2026-12-11
 Workday:/job/Jersey-City-NJ/Software-Developer--AVP_10080145-WD 2026-12-09
 Workday:/job/Karnataka-IN/Software-Engineer---AI_JR0000047516-1 2026-12-15
+Workday:/job/Lincoln-NE/Legal-Assistance-Developer--Program-Coordinator_JR2026-00031295 2026-12-22
 Workday:/job/Lincoln-NE/XMLNAME-NET-Software-Developer_JR2026-00031029 2026-12-10
 Workday:/job/Longmont-CO/Scientific-Software-Engineer_R24594-1 2026-12-16
 Workday:/job/Louisville-KY/Software-Engineer_R-434202-1 2026-12-10
@@ -1011,7 +1015,9 @@ ash:eabc6d0d-c105-469d-8a58-7c05811fece5 2026-12-22
 ash:eb9377c8-d553-4cc1-9964-a96e36012c30 2026-12-13
 ash:ed478508-c732-4324-913a-647135cdad35 2026-12-19
 ash:ef51a514-82ef-46cd-b08c-5c049a901b66 2026-12-22
+ash:f00face0-0366-4970-b76f-25a04ffd0728 2026-12-22
 ash:f19cbc7b-5105-485e-a95c-ef31790e8f80 2026-12-22
+ash:f1b645f3-b214-40d0-88d1-4ca7a5df93ce 2026-12-22
 ash:f1ecf164-714c-4f1a-b672-d763f5724c03 2026-12-14
 ash:f214bf6c-2008-4eab-8943-03f5d03088c2 2026-12-22
 ash:f2b92f0a-eb68-49f4-9b90-9980b688b204 2026-12-14
@@ -1154,6 +1160,7 @@ gh:5513121008 2026-12-22
 gh:5513924008 2026-12-22
 gh:5515094008 2026-12-21
 gh:5517676008 2026-12-22
+gh:5518599008 2026-12-22
 gh:6150691004 2026-12-19
 gh:6260722004 2026-12-14
 gh:6264524004 2026-12-18
@@ -1430,6 +1437,7 @@ lv:5341371c-436e-4e0e-8542-458e18ba8a5d 2026-12-08
 lv:564f8848-2547-4a50-8d56-959acf41f49a 2026-12-22
 lv:5853e3e9-24d2-4c36-b23f-d527fa911a21 2026-12-19
 lv:5e8f5cea-8a02-4f0a-9704-15b2b1837c54 2026-12-19
+lv:61ce687a-7a53-4210-8cf2-0c0044ce58d6 2026-12-22
 lv:8afbb2ac-e144-43b9-90b3-8bfa3c87d70f 2026-12-16
 lv:8b1c3c36-9f5e-480d-9673-a7b720c32b79 2026-12-22
 lv:8ed92b23-7e85-4659-84fb-87229d35632c 2026-12-22

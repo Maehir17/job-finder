@@ -729,6 +729,7 @@ Workday:/job/San-Jose/SEO-Data-Scientist_R0076343-1 2026-12-16
 Workday:/job/Silver-Spring-MD/BI-QlikSense-Software-Developer_R9858-1 2026-12-20
 Workday:/job/South-San-Francisco/Machine-Learning-Engineer--Agentic-Science-Generative-Models--AI-for-Biology---Translation_202612-132158 2026-12-14
 Workday:/job/South-San-Francisco/Machine-Learning-Scientist--Frontier-Research--AI-for-Drug-Discovery_202612-132458 2026-12-17
+Workday:/job/South-San-Francisco/Software-Engineer---AI-ML---RDT-Global-Products---GPS_202612-131850-2 2026-12-22
 Workday:/job/Spring-Texas-United-States/Data-Scientist_3171880-1 2026-12-15
 Workday:/job/Spring-Texas-United-States/PC-Performance-Engineer-for-Agentic-AI-Box_3172113-1 2026-12-20
 Workday:/job/Spring-Texas-United-States/Retail-Software-Engineer_3169047-1 2026-12-17

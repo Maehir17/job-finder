@@ -30,6 +30,7 @@ Workday:/job/New-York-NY/Marketing-Performance-Associate_JR2026-106982 2026-12-1
 Workday:/job/New-York-New-York/Strategic-Sourcing-Analyst_JR100594-1 2026-12-22
 Workday:/job/San-Jose-California-United-States-of-America/Corporate-Development---Investments-Associate_1219094-1 2026-12-21
 Workday:/job/San-Jose-California-United-States-of-America/Corporate-Development---Investments-Associate_1219094-3 2026-12-21
+Workday:/job/South-San-Francisco/Data-Strategy---Analytics-Specialist_202612-132635-1 2026-12-22
 Workday:/job/US---Foster-City-CA/Pricing-Analyst--Global-Interchange-Governance-and-Deal-Strategy_REF091495W-1 2026-12-17
 Workday:/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W 2026-12-22
 Workday:/job/US---Foster-City-CA/Staff-Research-Scientist--Intern---PhD-Quantum-Security--Communications--and-or-Networking_REF091614W-1 2026-12-11

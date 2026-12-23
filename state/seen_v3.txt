@@ -369,6 +369,7 @@ Keugene11:eightfold-paypal-274923791064 2026-12-11
 Keugene11:eightfold-qualcomm-446720702341 2026-12-11
 Keugene11:eightfold-qualcomm-446722449905 2026-12-09
 Keugene11:eightfold-qualcomm-446722543799 2026-12-17
+Keugene11:eightfold-starbucks-481082499488 2026-12-23
 Keugene11:external--01be2107-628e-452c-8aaa-2e2adf5e2556 2026-12-09
 Keugene11:external--0382be13-ec9a-4047-baf2-2978cbe7e73b 2026-12-21
 Keugene11:external--083d3c3d-2c2a-4b76-b862-7134e9c9a2f5 2026-12-19
@@ -395,6 +396,7 @@ Keugene11:external--52c41999-ffe4-42cd-853e-189bd63c7e09 2026-12-23
 Keugene11:external--54b21254-9142-4483-9c6d-a0186697bf7f 2026-12-23
 Keugene11:external--57cd1391-688b-4573-80e7-d8644566e77f 2026-12-16
 Keugene11:external--5d6370f7-6e0a-4440-b30b-01e126691703 2026-12-16
+Keugene11:external--5d96db82-93d0-4ac6-b4f8-93318f39406a 2026-12-23
 Keugene11:external--689ad122-ae50-4900-b5d1-2256e25eb65a 2026-12-22
 Keugene11:external--6c4b22ee-51ba-421a-9de9-085ca84deb26 2026-12-23
 Keugene11:external--7d09d6b7-8e44-4532-a634-d53d9d9c7d0d 2026-12-18
@@ -433,6 +435,7 @@ Keugene11:external--d66cd60d-b39a-4db1-a633-63220427b693 2026-12-23
 Keugene11:external--e660a39a-5321-40ed-b8e3-faaf848c2305 2026-12-19
 Keugene11:external--edb6c91f-a9bd-4c37-845b-ee36e97b561f 2026-12-17
 Keugene11:external--f35b3cad-8b66-4199-bd06-5719c1b60cac 2026-12-23
+Keugene11:external--fea0962a-f41a-4ce0-96bb-cba68396ff4b 2026-12-23
 Keugene11:icims-career-schwab.icims.com-132753 2026-12-10
 Keugene11:icims-career-schwab.icims.com-135574 2026-12-23
 Keugene11:icims-careers-cotiviti.icims.com-22412 2026-12-09
@@ -481,6 +484,7 @@ Keugene11:workable-third-wave-systems-ca3b53b825 2026-12-12
 Keugene11:workable-thorlabs-40bc2a67b2 2026-12-13
 Keugene11:workable-weekday-1-d276e439b7 2026-12-23
 Keugene11:workday-amat|external-r2635328-1 2026-12-09
+Keugene11:workday-argonne|argonne_careers-423909-1 2026-12-23
 Keugene11:workday-bah|bah_jobs-r0255454-1 2026-12-22
 Keugene11:workday-boeing|external_careers-jr2026529869-1 2026-12-14
 Keugene11:workday-broadviewfcu|broadviewfcucareers-r4254-1 2026-12-15
@@ -551,6 +555,7 @@ Simplify:52c41999-ffe4-42cd-853e-189bd63c7e09 2026-12-23
 Simplify:53b82a60-3d5c-4c81-8b77-82124fd51ee5 2026-12-11
 Simplify:54b21254-9142-4483-9c6d-a0186697bf7f 2026-12-23
 Simplify:54c05737-dad4-42b3-a5f2-2fc929e0791c 2026-12-23
+Simplify:5766048d-a362-4cec-98be-e313e4e6a838 2026-12-23
 Simplify:57cd1391-688b-4573-80e7-d8644566e77f 2026-12-16
 Simplify:58ca15c2-55df-46d6-9d32-298f76e93c2f 2026-12-23
 Simplify:59bed2c4-906c-44bc-b3e1-3e7ff5f2db52 2026-12-13
@@ -632,6 +637,7 @@ Simplify:ef166231-ad4d-4eef-86bf-fcf90eefa4bb 2026-12-14
 Simplify:f1b1c661-0809-4889-88e9-c4621b017968 2026-12-22
 Simplify:f35b3cad-8b66-4199-bd06-5719c1b60cac 2026-12-23
 Simplify:f611ea58-154b-46b4-b432-75ce50130362 2026-12-23
+Simplify:fab278e9-3c24-41b6-8508-51356b68b6de 2026-12-23
 Simplify:fb4266cc-3f6c-4d65-a1fd-a99a883ad9a1 2026-12-23
 Simplify:fea0962a-f41a-4ce0-96bb-cba68396ff4b 2026-12-23
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/brillio-ai-full-stack-developer-r01574587?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-10
@@ -711,6 +717,7 @@ Workday:/job/New-York-NY/Advanced-Software-Developer--CRIT_104459-1 2026-12-15
 Workday:/job/New-York-NY/ML-Engineer_R-2026-1250 2026-12-16
 Workday:/job/New-York-NY/XMLNAME-NET-Developer--Analyst_10079740-WD-1 2026-12-21
 Workday:/job/Omaha-Nebraska/Associate-Automation---AI-Engineer_Req-041581-1 2026-12-17
+Workday:/job/Redmond-Washington/Cloud-infrastructure-Engineer_JR108792-1 2026-12-23
 Workday:/job/Remote---Austin-Metro/Full-Stack-Software-Engineer_2026-9138 2026-12-23
 Workday:/job/Remote---VA/Information-Assurance--IA--Security-Engineer_JR2026001523-1 2026-12-21
 Workday:/job/Remote-PA-United-States-of-America/Storage-Engineer--Capacity---Data-Protection----Federal-Civilian_REQ577564-1 2026-12-14
@@ -1077,6 +1084,7 @@ gh:4737446006 2026-12-23
 gh:4737545006 2026-12-23
 gh:4737915006 2026-12-23
 gh:4738156006 2026-12-23
+gh:4738163006 2026-12-23
 gh:4751594005 2026-12-11
 gh:4761821005 2026-12-10
 gh:4763058005 2026-12-23
@@ -1384,6 +1392,7 @@ gh:8975015002 2026-12-18
 gh:8975125002 2026-12-13
 gh:8975375002 2026-12-23
 gh:8975377002 2026-12-23
+gh:8975456002 2026-12-23
 gh:8977340002 2026-12-23
 gh:8977341002 2026-12-13
 gh:8978284002 2026-12-14
@@ -1647,6 +1656,7 @@ wd:01893685 2026-12-12
 wd:01894343 2026-12-23
 wd:100000483 2026-12-15
 wd:100000537 2026-12-16
+wd:10168022 2026-12-23
 wd:101754 2026-12-16
 wd:10334425 2026-12-17
 wd:10340846 2026-12-10

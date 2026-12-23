@@ -627,7 +627,7 @@ Workday:/job/Burlington-Massachusetts/Trainer---Content-Developer---Charles-Rive
 Workday:/job/Chicago-IL/Data-Engineer_JR-1065782-1 2026-12-17
 Workday:/job/Chicago-IL/Platform-Developer-I--Business-Applications_R11317-1 2026-12-09
 Workday:/job/Client-Site---Washington-DC/AI-assisted-Full-Stack-Developer_JR2026001491-1 2026-12-15
-Workday:/job/Client-Site---Washington-DC/Cloud-Developer_JR2026001531-1 2026-12-22
+Workday:/job/Client-Site---Washington-DC/Cloud-Developer_JR2026001531-1 2026-12-23
 Workday:/job/Conshohocken-PA/Enterprise-Applications-Salesforce-Developer_REQ26-1180 2026-12-20
 Workday:/job/DE-Bundesweit/Specialist-IT-Security_JR_055110-1 2026-12-21
 Workday:/job/Dallas/AI-Engineer_R0020633-1 2026-12-15
@@ -1717,10 +1717,10 @@ wd:jr2026001492 2026-12-15
 wd:jr2026001501 2026-12-14
 wd:jr2026001502 2026-12-14
 wd:jr2026001532 2026-12-22
-wd:jr2026001533 2026-12-22
-wd:jr2026001534 2026-12-22
-wd:jr2026001536 2026-12-22
-wd:jr2026001539 2026-12-22
+wd:jr2026001533 2026-12-23
+wd:jr2026001534 2026-12-23
+wd:jr2026001536 2026-12-23
+wd:jr2026001539 2026-12-23
 wd:jr202640731 2026-12-12
 wd:jr2026524131 2026-12-14
 wd:jr2026524451 2026-12-09
@@ -1859,7 +1859,7 @@ wd:r1323390 2026-12-15
 wd:r1578346 2026-12-20
 wd:r1586158 2026-12-15
 wd:r1661 2026-12-15
-wd:r171719 2026-12-22
+wd:r171719 2026-12-23
 wd:r171932 2026-12-13
 wd:r173575 2026-12-23
 wd:r173577 2026-12-10
@@ -1907,11 +1907,11 @@ wd:r6726 2026-12-22
 wd:r6980 2026-12-09
 wd:r70673 2026-12-10
 wd:r8497 2026-12-22
-wd:r8826 2026-12-22
+wd:r8826 2026-12-23
 wd:r9116 2026-12-13
 wd:r9135 2026-12-22
 wd:r9639 2026-12-13
-wd:r9861 2026-12-22
+wd:r9861 2026-12-23
 wd:req-0000130431 2026-12-11
 wd:req-004095 2026-12-13
 wd:req-004115 2026-12-23

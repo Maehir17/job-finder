@@ -414,6 +414,7 @@ Keugene11:external--d2f92f7f-1bdf-4b3d-ae01-3875a040704d 2026-12-18
 Keugene11:external--d32f26d3-d5b3-4f75-9cb2-9e1885d4bdec 2026-12-12
 Keugene11:external--d3b1b57b-fec7-4885-88e4-b966925bde6e 2026-12-10
 Keugene11:external--d42625ac-cea4-4554-9034-c0f91fd192a8 2026-12-19
+Keugene11:external--d66cd60d-b39a-4db1-a633-63220427b693 2026-12-23
 Keugene11:external--e660a39a-5321-40ed-b8e3-faaf848c2305 2026-12-19
 Keugene11:external--edb6c91f-a9bd-4c37-845b-ee36e97b561f 2026-12-17
 Keugene11:external--f35b3cad-8b66-4199-bd06-5719c1b60cac 2026-12-23
@@ -457,6 +458,7 @@ Keugene11:rippling-steelhead-technologies-inc-c21fa91c-1028-4442-9319-617d84ef64
 Keugene11:workable-ace-it-careers-1-6bd9358146 2026-12-21
 Keugene11:workable-alloy-partners-427d8b6a74 2026-12-23
 Keugene11:workable-hirehawk-75f5135280 2026-12-13
+Keugene11:workable-mwresource-inc-b6dc8524f0 2026-12-23
 Keugene11:workable-neurohire-dot-a-i-05c3f4ef3f 2026-12-21
 Keugene11:workable-raydar-26702b2a53 2026-12-23
 Keugene11:workable-raydar-e6c88de2d5 2026-12-09

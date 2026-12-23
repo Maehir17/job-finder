@@ -672,7 +672,7 @@ Workday:/job/Miami-FL-Job-Posting-Location/Future-Builder---Software-Engineer_R2
 Workday:/job/Milpitas-CA/AI-engineer_2642695-1 2026-12-09
 Workday:/job/Milwaukee-WI-Corporate/Data-Engineer_JR-46575-1 2026-12-18
 Workday:/job/Milwaukee-Wisconsin-United-States/Project-Software-Engineer_R26-9047 2026-12-14
-Workday:/job/Nashville-Tennessee/AI-Developer_R0020580-2 2026-12-22
+Workday:/job/Nashville-Tennessee/AI-Developer_R0020580-2 2026-12-23
 Workday:/job/Nationwide-Remote/Assoc-Engineer-Software_R0064121-1 2026-12-18
 Workday:/job/New-York-NY/Advanced-Software-Developer--CRIT_104459-1 2026-12-15
 Workday:/job/New-York-NY/ML-Engineer_R-2026-1250 2026-12-16

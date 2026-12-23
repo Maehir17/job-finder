@@ -659,7 +659,7 @@ Workday:/job/Houston-United-States-of-America/ML-Engineer--Agentic-Systems_JR101
 Workday:/job/Houston-United-States-of-America/Scientific-Software-Developer_JR101436-2 2026-12-10
 Workday:/job/Huntsville-AL/Software-Developer_R0255698-1 2026-12-21
 Workday:/job/Huntsville-AL/Software-Engineer_2627-172 2026-12-09
-Workday:/job/Illinois/Advanced-Security-Engineer---Exposure-Management_26-0507 2026-12-22
+Workday:/job/Illinois/Advanced-Security-Engineer---Exposure-Management_26-0507 2026-12-23
 Workday:/job/Illinois/Advanced-Software-Engineer_26-0573 2026-12-12
 Workday:/job/Indianapolis-IN/AI-Solutions-Engineer_REQ826 2026-12-21
 Workday:/job/Jackson-MS/Data-Scientist---MIND-Center-Clinical-Research_R00054453-1 2026-12-11
@@ -1828,7 +1828,7 @@ wd:r0057860 2026-12-16
 wd:r0060906 2026-12-12
 wd:r0077391 2026-12-10
 wd:r0077437 2026-12-17
-wd:r01135880 2026-12-22
+wd:r01135880 2026-12-23
 wd:r0121830 2026-12-22
 wd:r0122725 2026-12-15
 wd:r0122982 2026-12-11
@@ -1837,7 +1837,7 @@ wd:r0154453 2026-12-22
 wd:r0154512 2026-12-11
 wd:r0159239 2026-12-22
 wd:r015939 2026-12-14
-wd:r015968 2026-12-22
+wd:r015968 2026-12-23
 wd:r017410 2026-12-15
 wd:r017495 2026-12-16
 wd:r0175863 2026-12-15
@@ -1933,7 +1933,7 @@ wd:r346812 2026-12-14
 wd:r50034688 2026-12-14
 wd:r50034726 2026-12-22
 wd:r50034736 2026-12-22
-wd:r50034738 2026-12-22
+wd:r50034738 2026-12-23
 wd:r505160 2026-12-16
 wd:r57457 2026-12-14
 wd:r57531 2026-12-23

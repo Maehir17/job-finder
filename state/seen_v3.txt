@@ -319,6 +319,7 @@ Adzuna:6017377887 2026-12-23
 Adzuna:6017484908 2026-12-23
 Adzuna:6017610911 2026-12-23
 Adzuna:6017614726 2026-12-23
+Adzuna:6017633409 2026-12-23
 Breezy:08e6b727de43 2026-12-23
 Keugene11:amazon-amazon-10624863 2026-12-16
 Keugene11:amazon-amazon-10629606 2026-12-22
@@ -326,6 +327,7 @@ Keugene11:amazon-amazon-10633686 2026-12-23
 Keugene11:amazon-amazon-10633694 2026-12-23
 Keugene11:amazon-amazon-10633738 2026-12-23
 Keugene11:amazon-amazon-10634704 2026-12-23
+Keugene11:amazon-amazon-10636036 2026-12-23
 Keugene11:apple-apple-200700499-3543 2026-12-23
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557045558 2026-12-10
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557054037 2026-12-23
@@ -336,6 +338,7 @@ Keugene11:eightfold-apply.careers.microsoft.com-1970393557113844 2026-12-12
 Keugene11:eightfold-lockheedmartin-996477413298 2026-12-21
 Keugene11:eightfold-lockheedmartin-996477413305 2026-12-21
 Keugene11:eightfold-lockheedmartin-996477795467 2026-12-14
+Keugene11:eightfold-lockheedmartin-996477872765 2026-12-23
 Keugene11:eightfold-lockheedmartin-996477990513 2026-12-21
 Keugene11:eightfold-lockheedmartin-996478247901 2026-12-12
 Keugene11:eightfold-lockheedmartin-996478494863 2026-12-19
@@ -370,6 +373,7 @@ Keugene11:external--54b21254-9142-4483-9c6d-a0186697bf7f 2026-12-23
 Keugene11:external--57cd1391-688b-4573-80e7-d8644566e77f 2026-12-16
 Keugene11:external--5d6370f7-6e0a-4440-b30b-01e126691703 2026-12-16
 Keugene11:external--689ad122-ae50-4900-b5d1-2256e25eb65a 2026-12-22
+Keugene11:external--6c4b22ee-51ba-421a-9de9-085ca84deb26 2026-12-23
 Keugene11:external--7d09d6b7-8e44-4532-a634-d53d9d9c7d0d 2026-12-18
 Keugene11:external--837f942e-61d6-40e0-82c6-fc70ed62102c 2026-12-15
 Keugene11:external--8ceb6dc2-349d-4498-97eb-022150ca754e 2026-12-09
@@ -455,10 +459,12 @@ Keugene11:workday-amat|external-r2635328-1 2026-12-09
 Keugene11:workday-bah|bah_jobs-r0255454-1 2026-12-22
 Keugene11:workday-boeing|external_careers-jr2026529869-1 2026-12-14
 Keugene11:workday-broadviewfcu|broadviewfcucareers-r4254-1 2026-12-15
+Keugene11:workday-castandcrew|castandcrew-jr100785-1 2026-12-23
 Keugene11:workday-empower|empower-r0064121-1 2026-12-18
 Keugene11:workday-gdit|external_career_site-rq232954-1 2026-12-22
 Keugene11:workday-gdit|external_career_site-rq234312-1 2026-12-22
 Keugene11:workday-generalmotors|careers_gm-jr-202625246-1 2026-12-09
+Keugene11:workday-lthc|cdphpcareers-jr104456-2 2026-12-23
 Keugene11:workday-nvidia|nvidiaexternalcareersite-jr2014130-1 2026-12-23
 Keugene11:workday-pae|amentum_careers-r0174735-3 2026-12-10
 Keugene11:workday-pae|amentum_careers-r0177711-1 2026-12-17
@@ -584,6 +590,7 @@ Simplify:d3b1b57b-fec7-4885-88e4-b966925bde6e 2026-12-10
 Simplify:d42625ac-cea4-4554-9034-c0f91fd192a8 2026-12-23
 Simplify:d47aed2b-a792-486b-be48-a1105a9843bd 2026-12-21
 Simplify:d48c43d0-bb2a-488e-981e-b4850f5087fe 2026-12-09
+Simplify:d66cd60d-b39a-4db1-a633-63220427b693 2026-12-23
 Simplify:d7b313a9-3d43-43d9-80f7-e056826423db 2026-12-10
 Simplify:db4b8fb7-217a-4f0e-99f9-bbad029d2ecf 2026-12-22
 Simplify:e1c3fea7-6fd4-4f7d-8b4b-4705b90a4596 2026-12-19
@@ -1114,6 +1121,7 @@ gh:6284304004 2026-12-13
 gh:6288624004 2026-12-15
 gh:6288853004 2026-12-23
 gh:6294059004 2026-12-20
+gh:6303431004 2026-12-23
 gh:6303681004 2026-12-23
 gh:6303684004 2026-12-23
 gh:712321 2026-12-09
@@ -1869,6 +1877,7 @@ wd:r20260856 2026-12-13
 wd:r20304 2026-12-13
 wd:r20356 2026-12-13
 wd:r2044 2026-12-22
+wd:r20451 2026-12-23
 wd:r2132 2026-12-21
 wd:r22306 2026-12-16
 wd:r225700 2026-12-11

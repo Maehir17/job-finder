@@ -714,6 +714,7 @@ Workday:/job/US---Austin-TX/Software-Engineer_REF088720W 2026-12-17
 Workday:/job/US---Denver-CO/Software-Engineer--Agentic-Developer_REF090196W 2026-12-11
 Workday:/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2027_JR2031336-1 2026-12-16
 Workday:/job/US-MA-Chelmsford-Alpha/Engineer--Software-Support-Engineering_R269184-1 2026-12-09
+Workday:/job/US-TX-Texas-Remote-Employees/Infrastructure-Linux-Engineer--Red-Hat-_R249737-1 2026-12-23
 Workday:/job/USA---Berkeley-MO/Associate-Real-Time-Software-Engineer_JR2026530281-1 2026-12-11
 Workday:/job/USA---Berkeley-MO/Associate-Software-Engineer_JR2026524131-2 2026-12-14
 Workday:/job/USA---Berkeley-MO/Product-Security-Engineer_JR2026526065-2 2026-12-14
@@ -1786,8 +1787,8 @@ wd:r-083858 2026-12-19
 wd:r-100693 2026-12-14
 wd:r-100769 2026-12-20
 wd:r-100882 2026-12-14
-wd:r-106798 2026-12-22
-wd:r-106799 2026-12-22
+wd:r-106798 2026-12-23
+wd:r-106799 2026-12-23
 wd:r-114845 2026-12-21
 wd:r-15991 2026-12-19
 wd:r-190283 2026-12-21
@@ -1815,7 +1816,7 @@ wd:r000164500 2026-12-19
 wd:r000165031 2026-12-23
 wd:r0002583 2026-12-14
 wd:r0013531 2026-12-13
-wd:r0013915 2026-12-22
+wd:r0013915 2026-12-23
 wd:r0019205 2026-12-18
 wd:r00262901 2026-12-15
 wd:r00268572 2026-12-22
@@ -1915,6 +1916,7 @@ wd:r23515 2026-12-21
 wd:r24290 2026-12-14
 wd:r244868 2026-12-23
 wd:r25024 2026-12-22
+wd:r250728 2026-12-23
 wd:r260031409 2026-12-09
 wd:r2601602 2026-12-21
 wd:r2603445 2026-12-22

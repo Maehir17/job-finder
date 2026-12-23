@@ -644,6 +644,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/onekey-mls-data-engineer?u
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/protective-life-associate-data-engineer-obsidian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-16
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/tailscale-software-engineer-backend?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-23
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/the-copper-river-family-of-companies-rice-object-developer-oracle-database-administrator-system-programmer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-20
+WeWorkRemotely:https://weworkremotely.com/remote-jobs/unisys-monitoring-and-observability-us-region-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-23
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/unisys-storage-engineer-capacity-data-protection-federal-civilian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-15
 Workday:/job/9777-Hydradyne---Dallas-DFW--Corp-Offices/Applications-Engineer---Data-Center_JR105980-2 2026-12-15
 Workday:/job/Albany-NY/AI-Context-Engineer_R4254-1 2026-12-20
@@ -901,6 +902,7 @@ ash:903aed62-86b7-4fe1-8c61-4d29442fac93 2026-12-12
 ash:92427d56-1621-4662-b71e-c1166f51e5ed 2026-12-23
 ash:92762061-bc95-4569-b55e-8e019ec09018 2026-12-23
 ash:927bbf18-fe12-4cca-8ee2-3dfaa500a4a3 2026-12-21
+ash:938fe799-b37d-42cb-9552-fb978f6fcf6c 2026-12-23
 ash:939892e5-5273-4bfc-8c41-a6c51cabb228 2026-12-09
 ash:9431db0b-904e-4f91-8be7-87fad304db6d 2026-12-23
 ash:9a625bed-2432-43c2-a31e-05e862633819 2026-12-23
@@ -1183,6 +1185,7 @@ gh:8231716003 2026-12-15
 gh:8236883003 2026-12-21
 gh:8237487003 2026-12-22
 gh:8239265003 2026-12-23
+gh:8242560003 2026-12-23
 gh:8329091 2026-12-23
 gh:8355577 2026-12-23
 gh:8355591 2026-12-23

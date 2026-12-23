@@ -685,7 +685,7 @@ Workday:/job/New-York-NY/Advanced-Software-Developer--CRIT_104459-1 2026-12-15
 Workday:/job/New-York-NY/ML-Engineer_R-2026-1250 2026-12-16
 Workday:/job/New-York-NY/XMLNAME-NET-Developer--Analyst_10079740-WD-1 2026-12-21
 Workday:/job/Omaha-Nebraska/Associate-Automation---AI-Engineer_Req-041581-1 2026-12-17
-Workday:/job/Remote---Austin-Metro/Full-Stack-Software-Engineer_2026-9138 2026-12-22
+Workday:/job/Remote---Austin-Metro/Full-Stack-Software-Engineer_2026-9138 2026-12-23
 Workday:/job/Remote---VA/Information-Assurance--IA--Security-Engineer_JR2026001523-1 2026-12-21
 Workday:/job/Remote-PA-United-States-of-America/Storage-Engineer--Capacity---Data-Protection----Federal-Civilian_REQ577564-1 2026-12-14
 Workday:/job/Remote-USA/DevOps-Engineer-I_JR100314-1 2026-12-22

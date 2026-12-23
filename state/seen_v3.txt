@@ -617,6 +617,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/the-copper-river-family-of
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/unisys-storage-engineer-capacity-data-protection-federal-civilian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-15
 Workday:/job/9777-Hydradyne---Dallas-DFW--Corp-Offices/Applications-Engineer---Data-Center_JR105980-2 2026-12-15
 Workday:/job/Albany-NY/AI-Context-Engineer_R4254-1 2026-12-20
+Workday:/job/Alpharetta-Georgia/SDET---QA-Automation-Engineer_R-10407617-1 2026-12-23
 Workday:/job/Andover-Massachusetts-United-States-of-America/Software-Engineer-GenAI_1219550-1 2026-12-16
 Workday:/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220195-2 2026-12-16
 Workday:/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-2 2026-12-16
@@ -642,7 +643,7 @@ Workday:/job/DE-Bundesweit/Specialist-IT-Security_JR_055110-1 2026-12-21
 Workday:/job/Dallas/AI-Engineer_R0020633-1 2026-12-15
 Workday:/job/Durham-NC/Full-Stack-Engineer_2137800-1 2026-12-10
 Workday:/job/Durham-NC/Software-Engineer_2131484-2 2026-12-18
-Workday:/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129-1 2026-12-22
+Workday:/job/Fort-Mill-SC-US/Junior-Full-Stack-Developer---BSA---CHEC_DT-21129-1 2026-12-23
 Workday:/job/Ft-George-G-Meade-MD/CNO-Developer_JR101594-1 2026-12-15
 Workday:/job/Georgia--Home-Based/Installation-Engineer--Software_R2026-1478 2026-12-20
 Workday:/job/Houston-TX-USA/Junior-Java-Developer_73078-1 2026-12-14
@@ -1338,6 +1339,8 @@ gh:8973142002 2026-12-09
 gh:8974631002 2026-12-23
 gh:8975015002 2026-12-18
 gh:8975125002 2026-12-13
+gh:8975375002 2026-12-23
+gh:8975377002 2026-12-23
 gh:8977340002 2026-12-23
 gh:8977341002 2026-12-13
 gh:8978284002 2026-12-14
@@ -1805,6 +1808,7 @@ wd:r0019205 2026-12-18
 wd:r00262901 2026-12-15
 wd:r00268572 2026-12-22
 wd:r00273644 2026-12-16
+wd:r0033083 2026-12-23
 wd:r0035191 2026-12-11
 wd:r00372691 2026-12-20
 wd:r004509 2026-12-16
@@ -1891,6 +1895,9 @@ wd:r22306 2026-12-16
 wd:r225700 2026-12-11
 wd:r2313 2026-12-22
 wd:r2314 2026-12-17
+wd:r2338 2026-12-23
+wd:r2339 2026-12-23
+wd:r2340 2026-12-23
 wd:r23452 2026-12-18
 wd:r23515 2026-12-21
 wd:r24290 2026-12-14

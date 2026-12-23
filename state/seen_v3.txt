@@ -590,7 +590,7 @@ Simplify:d32f26d3-d5b3-4f75-9cb2-9e1885d4bdec 2026-12-16
 Simplify:d3724099-f566-449c-b3a1-6c9c2e3fadf3 2026-12-23
 Simplify:d3b1b57b-fec7-4885-88e4-b966925bde6e 2026-12-10
 Simplify:d42625ac-cea4-4554-9034-c0f91fd192a8 2026-12-23
-Simplify:d47aed2b-a792-486b-be48-a1105a9843bd 2026-12-21
+Simplify:d47aed2b-a792-486b-be48-a1105a9843bd 2026-12-23
 Simplify:d48c43d0-bb2a-488e-981e-b4850f5087fe 2026-12-09
 Simplify:d66cd60d-b39a-4db1-a633-63220427b693 2026-12-23
 Simplify:d7b313a9-3d43-43d9-80f7-e056826423db 2026-12-10
@@ -620,7 +620,7 @@ Workday:/job/Albany-NY/AI-Context-Engineer_R4254-1 2026-12-20
 Workday:/job/Andover-Massachusetts-United-States-of-America/Software-Engineer-GenAI_1219550-1 2026-12-16
 Workday:/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220195-2 2026-12-16
 Workday:/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-2 2026-12-16
-Workday:/job/Ann-Arbor-MI/AI-Software-Engineer---Operations_2640067-1 2026-12-22
+Workday:/job/Ann-Arbor-MI/AI-Software-Engineer---Operations_2640067-1 2026-12-23
 Workday:/job/Ann-Arbor-MI/Data-Scientist---Palantir-Developer_2638928-1 2026-12-22
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-10
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-2 2026-12-09
@@ -1610,7 +1610,7 @@ wd:15026 2026-12-13
 wd:15086 2026-12-17
 wd:183881 2026-12-11
 wd:183939 2026-12-11
-wd:184770 2026-12-22
+wd:184770 2026-12-23
 wd:19043674 2026-12-11
 wd:2138648 2026-12-09
 wd:261008031 2026-12-09

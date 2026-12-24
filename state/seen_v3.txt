@@ -343,6 +343,7 @@ Keugene11:external--0ec07291-13ab-4c54-9e72-6cd5860c6f55 2026-12-16
 Keugene11:external--0f218955-3e65-4ff7-9086-9d8917850168 2026-12-17
 Keugene11:external--127c2c68-37d3-4f23-9b36-558d6f11ae5b 2026-12-19
 Keugene11:external--185cc5fc-d8d0-48d4-a243-58dd6784f750 2026-12-23
+Keugene11:external--18708b91-8b32-4f78-889c-308cda1b2178 2026-12-24
 Keugene11:external--1c2c0fd1-4c1b-4a1b-a756-0b7d56e7aea3 2026-12-13
 Keugene11:external--1ca27197-f747-42a8-9d9e-8798f95af621 2026-12-15
 Keugene11:external--1d71b87e-8aa8-479a-8a4c-0dc1f66f875f 2026-12-22
@@ -351,12 +352,14 @@ Keugene11:external--3168621f-69ad-4b8c-a676-123c23423068 2026-12-18
 Keugene11:external--358a0331-c9a9-4924-9308-963a6a2eafed 2026-12-11
 Keugene11:external--39667119-9873-4056-9ab6-55558bf51c54 2026-12-21
 Keugene11:external--3bb9d1f0-efc9-44ab-8adb-f47d192cad84 2026-12-24
+Keugene11:external--3ceff15f-0648-481f-9be7-345057341b40 2026-12-24
 Keugene11:external--44fa0d1d-bf91-4b45-a7cc-ae38d6ed84a1 2026-12-20
 Keugene11:external--4b3c6758-4e4f-445e-b36a-3708176b147a 2026-12-12
 Keugene11:external--4c89f10a-860e-47f2-9a1f-251053e69bc4 2026-12-11
 Keugene11:external--4ddd3857-d361-49d5-8681-942b34a1fbb4 2026-12-11
 Keugene11:external--52c41999-ffe4-42cd-853e-189bd63c7e09 2026-12-24
 Keugene11:external--54b21254-9142-4483-9c6d-a0186697bf7f 2026-12-23
+Keugene11:external--5766048d-a362-4cec-98be-e313e4e6a838 2026-12-24
 Keugene11:external--57cd1391-688b-4573-80e7-d8644566e77f 2026-12-16
 Keugene11:external--5d6370f7-6e0a-4440-b30b-01e126691703 2026-12-16
 Keugene11:external--5d96db82-93d0-4ac6-b4f8-93318f39406a 2026-12-24
@@ -381,6 +384,7 @@ Keugene11:external--b00fa69c-9498-4085-8fff-51ea26c09f35 2026-12-24
 Keugene11:external--b42047f7-23eb-4bdc-bab9-356e7d25acbb 2026-12-19
 Keugene11:external--ba49b242-a429-4b5a-afa0-9d88a14961d6 2026-12-22
 Keugene11:external--bb8b24aa-6131-41fb-b104-b715275d779f 2026-12-20
+Keugene11:external--beab905f-2ef4-480a-a1f0-38fa811746f4 2026-12-24
 Keugene11:external--c36a93cb-1d62-4d09-8c75-624edc803b38 2026-12-12
 Keugene11:external--c524b4e6-384f-42e0-9c07-7ee34cc36702 2026-12-20
 Keugene11:external--c53bbe46-fa57-4eb0-ba61-89d943546e78 2026-12-14
@@ -426,6 +430,7 @@ Keugene11:oracle-iaziqy.fa.ocs.oraclecloud.com|cx_1-305884 2026-12-11
 Keugene11:oracle-iaziqy.fa.ocs.oraclecloud.com|cx_1-305890 2026-12-11
 Keugene11:oracle-icfcjb.fa.ocs.oraclecloud.com|aerospace-131499 2026-12-22
 Keugene11:oracle-icfcjb.fa.ocs.oraclecloud.com|aerospace-131707 2026-12-24
+Keugene11:rippling-boom-supersonic-51a9bd94-66e6-4bba-bbd9-095e13581aa6 2026-12-24
 Keugene11:rippling-intelliguard-0ab880d4-8285-4c96-aaaf-ac3190746c6c 2026-12-14
 Keugene11:rippling-intelliguard-b79c546a-bd49-4a90-b666-7ca4948272cb 2026-12-14
 Keugene11:rippling-steelhead-technologies-inc-c21fa91c-1028-4442-9319-617d84ef64ed 2026-12-22
@@ -434,6 +439,7 @@ Keugene11:workable-alloy-partners-427d8b6a74 2026-12-24
 Keugene11:workable-hirehawk-75f5135280 2026-12-13
 Keugene11:workable-mwresource-inc-b6dc8524f0 2026-12-24
 Keugene11:workable-neurohire-dot-a-i-05c3f4ef3f 2026-12-21
+Keugene11:workable-neurohire-dot-a-i-18dfd3e095 2026-12-24
 Keugene11:workable-raydar-26702b2a53 2026-12-23
 Keugene11:workable-third-wave-systems-ca3b53b825 2026-12-12
 Keugene11:workable-thorlabs-40bc2a67b2 2026-12-13
@@ -444,14 +450,16 @@ Keugene11:workday-boeing|external_careers-jr2026529869-1 2026-12-14
 Keugene11:workday-broadviewfcu|broadviewfcucareers-r4254-1 2026-12-15
 Keugene11:workday-castandcrew|castandcrew-jr100785-1 2026-12-23
 Keugene11:workday-empower|empower-r0064121-1 2026-12-18
+Keugene11:workday-gaig|gaig_external-r10019-1 2026-12-24
 Keugene11:workday-gdit|external_career_site-rq232954-1 2026-12-22
 Keugene11:workday-gdit|external_career_site-rq234312-1 2026-12-22
+Keugene11:workday-greatamerica|greatamericacareers-jr1279-1 2026-12-24
 Keugene11:workday-lthc|cdphpcareers-jr104456-2 2026-12-24
 Keugene11:workday-nvidia|nvidiaexternalcareersite-jr2014130-1 2026-12-24
 Keugene11:workday-pae|amentum_careers-r0174735-3 2026-12-10
 Keugene11:workday-pae|amentum_careers-r0177711-1 2026-12-17
 Keugene11:workday-pae|amentum_careers-r0178796-1 2026-12-22
-Keugene11:workday-repligen|repligen_careers-r-971 2026-12-23
+Keugene11:workday-repligen|repligen_careers-r-971 2026-12-24
 Keugene11:workday-stjude|stjude-jr8286-1 2026-12-15
 Keugene11:workday-tamus|system-wide_external-r-099752-1 2026-12-23
 Keugene11:workday-tamus|tamu_external-r-099752-2 2026-12-23

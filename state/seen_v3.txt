@@ -688,7 +688,7 @@ Workday:/job/Spring-Texas-United-States/Data-Scientist_3171880-1 2026-12-15
 Workday:/job/Spring-Texas-United-States/PC-Performance-Engineer-for-Agentic-AI-Box_3172113-1 2026-12-20
 Workday:/job/Spring-Texas-United-States/Retail-Software-Engineer_3169047-1 2026-12-17
 Workday:/job/TG---HQ---Dallas-Office/Data-Engineer_JR2023-23738 2026-12-11
-Workday:/job/Taylor-TX/Power-Systems-Engineer---Ancillary-Services-and-Operations-Analytics_R2552-1 2026-12-22
+Workday:/job/Taylor-TX/Power-Systems-Engineer---Ancillary-Services-and-Operations-Analytics_R2552-1 2026-12-24
 Workday:/job/Texas-USA/AI-Engineer_R2026-1360 2026-12-14
 Workday:/job/US---Austin-TX/SW-Engineer--Software-Engineering---Specialist---Associate_REF088773W 2026-12-17
 Workday:/job/US---Austin-TX/Software-Engineer_REF088720W 2026-12-17
@@ -702,7 +702,7 @@ Workday:/job/USA---El-Segundo-CA/Entry-level-Software-Engineer-Developers_JR2026
 Workday:/job/USA---Huntsville-AL/Associate-Software-Engineer_JR2026527390-1 2026-12-18
 Workday:/job/USA---Illinois---Naperville/Software-Engineer_R00304918-1 2026-12-23
 Workday:/job/USA---Mesa-AZ/Numerical-Control-Programmer---Associate_JR2026529480-1 2026-12-11
-Workday:/job/USA-FL-MacDill-AFB/Platform---Software-Engineer_RQ229857-1 2026-12-22
+Workday:/job/USA-FL-MacDill-AFB/Platform---Software-Engineer_RQ229857-1 2026-12-24
 Workday:/job/USA-IL-Scott-AFB/Dashboard-Developer--Mid-Level_RQ224500-1 2026-12-15
 Workday:/job/USA-IL-Scott-AFB/Dashboard-Developer--Mid-Level_RQ234115-1 2026-12-22
 Workday:/job/USA-NC-Fort-Bragg/Full-Stack-Engineer--DevOps-Focus-_RQ232088-1 2026-12-17
@@ -1769,7 +1769,7 @@ wd:r0019205 2026-12-18
 wd:r00262901 2026-12-15
 wd:r00268572 2026-12-22
 wd:r00273644 2026-12-16
-wd:r0033083 2026-12-23
+wd:r0033083 2026-12-24
 wd:r0035191 2026-12-11
 wd:r00372691 2026-12-20
 wd:r004509 2026-12-16

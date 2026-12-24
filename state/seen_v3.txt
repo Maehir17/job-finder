@@ -623,7 +623,7 @@ Workday:/job/Alpharetta-Georgia/SDET---QA-Automation-Engineer_R-10407617-1 2026-
 Workday:/job/Andover-Massachusetts-United-States-of-America/Software-Engineer-GenAI_1219550-1 2026-12-16
 Workday:/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220195-2 2026-12-16
 Workday:/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-2 2026-12-16
-Workday:/job/Ann-Arbor-MI/AI-Software-Engineer---Operations_2640067-1 2026-12-23
+Workday:/job/Ann-Arbor-MI/AI-Software-Engineer---Operations_2640067-1 2026-12-24
 Workday:/job/Ann-Arbor-MI/Data-Scientist---Palantir-Developer_2638928-1 2026-12-22
 Workday:/job/Ann-Arbor-MI/Forward-Deployed-Engineer---AI-Products---Communications_2643207-1 2026-12-10
 Workday:/job/Arden---North-Carolina---USA/Software-Development-Engineer_R2026-4746 2026-12-12

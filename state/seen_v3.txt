@@ -610,6 +610,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/unisys-monitoring-and-obse
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/unisys-storage-engineer-capacity-data-protection-federal-civilian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-15
 Workday:/job/9777-Hydradyne---Dallas-DFW--Corp-Offices/Applications-Engineer---Data-Center_JR105980-2 2026-12-15
 Workday:/job/Albany-NY/AI-Context-Engineer_R4254-1 2026-12-25
+Workday:/job/Alpharetta-Georgia-United-States-of-America/Site-Reliability-Engineer---Caching-Platforms--Vice-President---Alpharetta--GA--hybrid-_PT-JR047574-1 2026-12-25
 Workday:/job/Alpharetta-Georgia/SDET---QA-Automation-Engineer_R-10407617-1 2026-12-23
 Workday:/job/Andover-Massachusetts-United-States-of-America/Software-Engineer-GenAI_1219550-1 2026-12-16
 Workday:/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220195-2 2026-12-16
@@ -1592,7 +1593,7 @@ wd:47046 2026-12-15
 wd:47301 2026-12-15
 wd:47304 2026-12-18
 wd:47424 2026-12-15
-wd:4969890 2026-12-24
+wd:4969890 2026-12-25
 wd:50542 2026-12-15
 wd:580726 2026-12-14
 wd:84812 2026-12-19

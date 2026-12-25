@@ -307,6 +307,7 @@ Keugene11:amazon-amazon-10633694 2026-12-25
 Keugene11:amazon-amazon-10633738 2026-12-25
 Keugene11:amazon-amazon-10634704 2026-12-25
 Keugene11:amazon-amazon-10636036 2026-12-25
+Keugene11:amazon-amazon-10637561 2026-12-25
 Keugene11:apple-apple-200700499-3543 2026-12-25
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557054037 2026-12-23
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557113270 2026-12-18
@@ -337,11 +338,13 @@ Keugene11:external--1c2c0fd1-4c1b-4a1b-a756-0b7d56e7aea3 2026-12-13
 Keugene11:external--1ca27197-f747-42a8-9d9e-8798f95af621 2026-12-15
 Keugene11:external--1d71b87e-8aa8-479a-8a4c-0dc1f66f875f 2026-12-22
 Keugene11:external--2c6ebb74-af21-4b8c-873d-315033101b39 2026-12-23
+Keugene11:external--2d9efac5-2cba-499c-88a8-94d66e3665cd 2026-12-25
 Keugene11:external--3168621f-69ad-4b8c-a676-123c23423068 2026-12-18
 Keugene11:external--358a0331-c9a9-4924-9308-963a6a2eafed 2026-12-11
 Keugene11:external--39667119-9873-4056-9ab6-55558bf51c54 2026-12-21
 Keugene11:external--3bb9d1f0-efc9-44ab-8adb-f47d192cad84 2026-12-25
 Keugene11:external--3ceff15f-0648-481f-9be7-345057341b40 2026-12-25
+Keugene11:external--42a06841-fb86-40b0-8e14-39d18fd989ca 2026-12-25
 Keugene11:external--44fa0d1d-bf91-4b45-a7cc-ae38d6ed84a1 2026-12-20
 Keugene11:external--4b3c6758-4e4f-445e-b36a-3708176b147a 2026-12-12
 Keugene11:external--4c89f10a-860e-47f2-9a1f-251053e69bc4 2026-12-11
@@ -374,6 +377,7 @@ Keugene11:external--b42047f7-23eb-4bdc-bab9-356e7d25acbb 2026-12-19
 Keugene11:external--ba49b242-a429-4b5a-afa0-9d88a14961d6 2026-12-22
 Keugene11:external--bb8b24aa-6131-41fb-b104-b715275d779f 2026-12-20
 Keugene11:external--beab905f-2ef4-480a-a1f0-38fa811746f4 2026-12-25
+Keugene11:external--c09a7d6a-caaa-4820-98b7-82469a8a1b19 2026-12-25
 Keugene11:external--c36a93cb-1d62-4d09-8c75-624edc803b38 2026-12-12
 Keugene11:external--c524b4e6-384f-42e0-9c07-7ee34cc36702 2026-12-20
 Keugene11:external--c53bbe46-fa57-4eb0-ba61-89d943546e78 2026-12-14
@@ -444,6 +448,7 @@ Keugene11:workday-gaig|gaig_external-r10019-1 2026-12-25
 Keugene11:workday-gdit|external_career_site-rq232954-1 2026-12-22
 Keugene11:workday-gdit|external_career_site-rq234312-1 2026-12-22
 Keugene11:workday-greatamerica|greatamericacareers-jr1279-1 2026-12-25
+Keugene11:workday-hpe|acjobsite-1220543-2 2026-12-25
 Keugene11:workday-lthc|cdphpcareers-jr104456-2 2026-12-24
 Keugene11:workday-nvidia|nvidiaexternalcareersite-jr2014130-1 2026-12-25
 Keugene11:workday-pae|amentum_careers-r0177711-1 2026-12-17

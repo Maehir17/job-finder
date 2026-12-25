@@ -431,6 +431,7 @@ Keugene11:oracle-iaziqy.fa.ocs.oraclecloud.com|cx_1-305890 2026-12-11
 Keugene11:oracle-icfcjb.fa.ocs.oraclecloud.com|aerospace-131499 2026-12-22
 Keugene11:oracle-icfcjb.fa.ocs.oraclecloud.com|aerospace-131707 2026-12-25
 Keugene11:rippling-boom-supersonic-51a9bd94-66e6-4bba-bbd9-095e13581aa6 2026-12-25
+Keugene11:rippling-decision-technologies-inc-a3255405-deb3-4488-8063-1df9b02758ca 2026-12-25
 Keugene11:rippling-intelliguard-0ab880d4-8285-4c96-aaaf-ac3190746c6c 2026-12-14
 Keugene11:rippling-intelliguard-b79c546a-bd49-4a90-b666-7ca4948272cb 2026-12-14
 Keugene11:rippling-lilac-solutions-818033be-b363-4a68-ba6a-701dba8b5c56 2026-12-25

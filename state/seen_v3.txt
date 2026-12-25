@@ -296,6 +296,7 @@ Adzuna:6019374842 2026-12-24
 Adzuna:6019604599 2026-12-25
 Adzuna:6019605272 2026-12-25
 Adzuna:6019607992 2026-12-25
+Adzuna:6019608098 2026-12-25
 Adzuna:6020042822 2026-12-25
 Adzuna:6020139579 2026-12-25
 Adzuna:6020175796 2026-12-25
@@ -606,7 +607,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/the-copper-river-family-of
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/unisys-monitoring-and-observability-us-region-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-25
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/unisys-storage-engineer-capacity-data-protection-federal-civilian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-15
 Workday:/job/9777-Hydradyne---Dallas-DFW--Corp-Offices/Applications-Engineer---Data-Center_JR105980-2 2026-12-15
-Workday:/job/Albany-NY/AI-Context-Engineer_R4254-1 2026-12-23
+Workday:/job/Albany-NY/AI-Context-Engineer_R4254-1 2026-12-25
 Workday:/job/Alpharetta-Georgia/SDET---QA-Automation-Engineer_R-10407617-1 2026-12-23
 Workday:/job/Andover-Massachusetts-United-States-of-America/Software-Engineer-GenAI_1219550-1 2026-12-16
 Workday:/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220195-2 2026-12-16
@@ -661,7 +662,7 @@ Workday:/job/Quincy-Massachusetts/Infrastructure-Engineering--AVP_R-788563-1 202
 Workday:/job/Redmond-Washington/Cloud-infrastructure-Engineer_JR108792-1 2026-12-23
 Workday:/job/Remote---Austin-Metro/Full-Stack-Software-Engineer_2026-9138 2026-12-23
 Workday:/job/Remote---VA/Information-Assurance--IA--Security-Engineer_JR2026001523-1 2026-12-21
-Workday:/job/Remote-PA-United-States-of-America/Monitoring-and-observability---US-region---Software-Engineer_REQ577688-1 2026-12-24
+Workday:/job/Remote-PA-United-States-of-America/Monitoring-and-observability---US-region---Software-Engineer_REQ577688-1 2026-12-25
 Workday:/job/Remote-PA-United-States-of-America/Storage-Engineer--Capacity---Data-Protection----Federal-Civilian_REQ577564-1 2026-12-14
 Workday:/job/Remote-USA/DevOps-Engineer-I_JR100314-1 2026-12-22
 Workday:/job/Remote/Full-Stack-Net---UI-Focus---Remote-US_JR02936-1 2026-12-13

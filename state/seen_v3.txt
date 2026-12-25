@@ -614,7 +614,7 @@ Workday:/job/Alpharetta-Georgia/SDET---QA-Automation-Engineer_R-10407617-1 2026-
 Workday:/job/Andover-Massachusetts-United-States-of-America/Software-Engineer-GenAI_1219550-1 2026-12-16
 Workday:/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220195-2 2026-12-16
 Workday:/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-2 2026-12-16
-Workday:/job/Ann-Arbor-MI/AI-Software-Engineer---Operations_2640067-1 2026-12-24
+Workday:/job/Ann-Arbor-MI/AI-Software-Engineer---Operations_2640067-1 2026-12-25
 Workday:/job/Ann-Arbor-MI/Data-Scientist---Palantir-Developer_2638928-1 2026-12-22
 Workday:/job/Arden---North-Carolina---USA/Software-Development-Engineer_R2026-4746 2026-12-12
 Workday:/job/Atlanta-GA-USA/Data-Engineer---Associate_261401WD 2026-12-12
@@ -1566,7 +1566,7 @@ wd:2029023 2026-12-25
 wd:25115736 2026-12-25
 wd:25115983 2026-12-24
 wd:2638928 2026-12-22
-wd:2640067 2026-12-24
+wd:2640067 2026-12-25
 wd:2642402 2026-12-17
 wd:2642917 2026-12-15
 wd:2644649 2026-12-18
@@ -1597,7 +1597,7 @@ wd:50542 2026-12-15
 wd:580726 2026-12-14
 wd:84812 2026-12-19
 wd:9638 2026-12-16
-wd:asu0022264 2026-12-24
+wd:asu0022264 2026-12-25
 wd:dt-21129 2026-12-24
 wd:hr102168 2026-12-18
 wd:hr102605 2026-12-13
@@ -1746,7 +1746,7 @@ wd:r0019205 2026-12-18
 wd:r00262901 2026-12-15
 wd:r00268572 2026-12-22
 wd:r00273644 2026-12-16
-wd:r0033083 2026-12-24
+wd:r0033083 2026-12-25
 wd:r0035191 2026-12-11
 wd:r00372691 2026-12-20
 wd:r004509 2026-12-16

@@ -703,8 +703,8 @@ Workday:/job/South-San-Francisco/Software-Engineer---AI-ML---RDT-Global-Products
 Workday:/job/Spring-Texas-United-States/Data-Scientist_3171880-1 2026-12-15
 Workday:/job/Spring-Texas-United-States/PC-Performance-Engineer-for-Agentic-AI-Box_3172113-1 2026-12-20
 Workday:/job/Spring-Texas-United-States/Retail-Software-Engineer_3169047-1 2026-12-17
-Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220541-1 2026-12-24
-Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2 2026-12-24
+Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220541-1 2026-12-25
+Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2 2026-12-25
 Workday:/job/TG---HQ---Dallas-Office/Data-Engineer_JR2023-23738 2026-12-11
 Workday:/job/Taylor-TX/Power-Systems-Engineer---Ancillary-Services-and-Operations-Analytics_R2552-1 2026-12-24
 Workday:/job/Texas-USA/AI-Engineer_R2026-1360 2026-12-14

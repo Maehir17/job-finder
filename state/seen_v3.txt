@@ -649,7 +649,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/the-copper-river-family-of
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/unisys-monitoring-and-observability-us-region-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-26
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/unisys-storage-engineer-capacity-data-protection-federal-civilian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-15
 Workday:/job/9777-Hydradyne---Dallas-DFW--Corp-Offices/Applications-Engineer---Data-Center_JR105980-2 2026-12-15
-Workday:/job/Albany-NY/AI-Context-Engineer_R4254-1 2026-12-25
+Workday:/job/Albany-NY/AI-Context-Engineer_R4254-1 2026-12-26
 Workday:/job/Alpharetta-Georgia-United-States-of-America/Site-Reliability-Engineer---Caching-Platforms--Vice-President---Alpharetta--GA--hybrid-_PT-JR047574-1 2026-12-25
 Workday:/job/Alpharetta-Georgia/SDET---QA-Automation-Engineer_R-10407617-1 2026-12-23
 Workday:/job/Andover-Massachusetts-United-States-of-America/Software-Engineer-GenAI_1219550-1 2026-12-16
@@ -724,7 +724,7 @@ Workday:/job/Spring-Texas-United-States/PC-Performance-Engineer-for-Agentic-AI-B
 Workday:/job/Spring-Texas-United-States/Retail-Software-Engineer_3169047-1 2026-12-17
 Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220541-1 2026-12-26
 Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2 2026-12-26
-Workday:/job/Taylor-TX/Power-Systems-Engineer---Ancillary-Services-and-Operations-Analytics_R2552-1 2026-12-24
+Workday:/job/Taylor-TX/Power-Systems-Engineer---Ancillary-Services-and-Operations-Analytics_R2552-1 2026-12-26
 Workday:/job/Texas-USA/AI-Engineer_R2026-1360 2026-12-14
 Workday:/job/US---Austin-TX/SW-Engineer--Software-Engineering---Specialist---Associate_REF088773W 2026-12-17
 Workday:/job/US---Austin-TX/Software-Engineer_REF088720W 2026-12-17
@@ -1576,7 +1576,7 @@ wd:2029023 2026-12-26
 wd:25115736 2026-12-26
 wd:25115983 2026-12-24
 wd:2638928 2026-12-22
-wd:2640067 2026-12-25
+wd:2640067 2026-12-26
 wd:2642402 2026-12-17
 wd:2642917 2026-12-15
 wd:2644649 2026-12-18
@@ -1616,8 +1616,8 @@ wd:hr102620 2026-12-20
 wd:j00180560 2026-12-18
 wd:j00180797 2026-12-18
 wd:jr-000811 2026-12-16
-wd:jr-0110471 2026-12-25
-wd:jr-0110475 2026-12-25
+wd:jr-0110471 2026-12-26
+wd:jr-0110475 2026-12-26
 wd:jr-024572 2026-12-21
 wd:jr-026835 2026-12-12
 wd:jr-026907 2026-12-17

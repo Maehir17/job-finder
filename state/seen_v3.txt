@@ -751,6 +751,7 @@ Workday:/job/USA---Berkeley-MO/Product-Security-Engineer_JR2026526065-2 2026-12-
 Workday:/job/USA---El-Segundo-CA/Entry-level-Software-Engineer-Developers_JR2026529869-1 2026-12-13
 Workday:/job/USA---Huntsville-AL/Associate-Software-Engineer_JR2026527390-1 2026-12-18
 Workday:/job/USA---Illinois---Naperville/Software-Engineer_R00304918-1 2026-12-23
+Workday:/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1 2026-12-26
 Workday:/job/USA-FL-MacDill-AFB/Platform---Software-Engineer_RQ229857-1 2026-12-24
 Workday:/job/USA-IL-Scott-AFB/Dashboard-Developer--Mid-Level_RQ224500-1 2026-12-15
 Workday:/job/USA-IL-Scott-AFB/Dashboard-Developer--Mid-Level_RQ234115-1 2026-12-22

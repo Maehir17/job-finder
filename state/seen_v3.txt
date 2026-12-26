@@ -679,7 +679,7 @@ Workday:/job/Houston-TX-USA/Junior-Java-Developer_73078-1 2026-12-14
 Workday:/job/Houston-Texas-United-States-of-America/HPC---AI-Performance-Engineer_1206826-3 2026-12-16
 Workday:/job/Houston-United-States-of-America/ML-Engineer--Agentic-Systems_JR101529-1 2026-12-14
 Workday:/job/Huntsville-AL/Software-Developer_R0255698-1 2026-12-21
-Workday:/job/Illinois/Advanced-Security-Engineer---Exposure-Management_26-0507 2026-12-23
+Workday:/job/Illinois/Advanced-Security-Engineer---Exposure-Management_26-0507 2026-12-26
 Workday:/job/Illinois/Advanced-Software-Engineer_26-0573 2026-12-12
 Workday:/job/Indianapolis-IN/AI-Solutions-Engineer_REQ826 2026-12-21
 Workday:/job/Karnataka-IN/Software-Engineer---AI_JR0000047516-1 2026-12-15
@@ -712,6 +712,7 @@ Workday:/job/Remote-USA/DevOps-Engineer-I_JR100314-1 2026-12-22
 Workday:/job/Remote/Full-Stack-Net---UI-Focus---Remote-US_JR02936-1 2026-12-13
 Workday:/job/Remote/Machine-Learning-Engineer_R4050887-1 2026-12-21
 Workday:/job/Reston-VA/Cyber-Security-Systems-Engineer_REQ_0000077635-1 2026-12-18
+Workday:/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019-1 2026-12-26
 Workday:/job/SAN-JOSE/Cloud-Support-Engineer_R56415-1 2026-12-14
 Workday:/job/Saint-Paul-MN-Campus/Software-Developer--Hybrid-_R-011037-1 2026-12-14
 Workday:/job/San-Antonio-TX---One-Frost/Enterprise-Security-Engineer_R262524-1 2026-12-20

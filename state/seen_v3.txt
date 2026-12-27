@@ -689,7 +689,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/unisys-monitoring-and-obse
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/unisys-storage-engineer-capacity-data-protection-federal-civilian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-15
 Workday:/job/9777-Hydradyne---Dallas-DFW--Corp-Offices/Applications-Engineer---Data-Center_JR105980-2 2026-12-15
 Workday:/job/Albany-NY/AI-Context-Engineer_R4254-1 2026-12-26
-Workday:/job/Alpharetta-Georgia-United-States-of-America/Site-Reliability-Engineer---Caching-Platforms--Vice-President---Alpharetta--GA--hybrid-_PT-JR047574-1 2026-12-25
+Workday:/job/Alpharetta-Georgia-United-States-of-America/Site-Reliability-Engineer---Caching-Platforms--Vice-President---Alpharetta--GA--hybrid-_PT-JR047574-1 2026-12-27
 Workday:/job/Alpharetta-Georgia/SDET---QA-Automation-Engineer_R-10407617-1 2026-12-23
 Workday:/job/Andover-Massachusetts-United-States-of-America/Software-Engineer-GenAI_1219550-1 2026-12-16
 Workday:/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220195-2 2026-12-16
@@ -736,7 +736,7 @@ Workday:/job/New-York-NY/Advanced-Software-Developer--CRIT_104459-1 2026-12-15
 Workday:/job/New-York-NY/ML-Engineer_R-2026-1250 2026-12-16
 Workday:/job/New-York-NY/XMLNAME-NET-Developer--Analyst_10079740-WD-1 2026-12-21
 Workday:/job/Omaha-Nebraska/Associate-Automation---AI-Engineer_Req-041581-1 2026-12-17
-Workday:/job/Quincy-Massachusetts/Infrastructure-Engineering--AVP_R-788563-1 2026-12-26
+Workday:/job/Quincy-Massachusetts/Infrastructure-Engineering--AVP_R-788563-1 2026-12-27
 Workday:/job/Redmond-Washington/Cloud-infrastructure-Engineer_JR108792-1 2026-12-23
 Workday:/job/Remote---Austin-Metro/Full-Stack-Software-Engineer_2026-9138 2026-12-23
 Workday:/job/Remote---VA/Information-Assurance--IA--Security-Engineer_JR2026001523-1 2026-12-21
@@ -1838,9 +1838,9 @@ wd:r2132 2026-12-21
 wd:r22306 2026-12-16
 wd:r2313 2026-12-22
 wd:r2314 2026-12-17
-wd:r2338 2026-12-26
-wd:r2339 2026-12-26
-wd:r2340 2026-12-26
+wd:r2338 2026-12-27
+wd:r2339 2026-12-27
+wd:r2340 2026-12-27
 wd:r23452 2026-12-18
 wd:r23515 2026-12-26
 wd:r24290 2026-12-14

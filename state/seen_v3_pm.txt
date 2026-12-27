@@ -31,7 +31,7 @@ Workday:/job/New-York-NY/Associate--Corporate-Strategy---Planning_R267600-1 2026
 Workday:/job/New-York-NY/Associate--Strategic-Financing--PFS---New-York_R265418-1 2026-12-17
 Workday:/job/New-York-NY/Community-Outreach---Graphics-Communications-Specialist_R-32843-1 2026-12-26
 Workday:/job/New-York-NY/Marketing---Events-Coordinator_R-2026-1223 2026-12-26
-Workday:/job/New-York-New-York/Strategic-Sourcing-Analyst_JR100594-1 2026-12-26
+Workday:/job/New-York-New-York/Strategic-Sourcing-Analyst_JR100594-1 2026-12-27
 Workday:/job/San-Jose-California-United-States-of-America/Corporate-Development---Investments-Associate_1219094-1 2026-12-21
 Workday:/job/San-Jose-California-United-States-of-America/Corporate-Development---Investments-Associate_1219094-3 2026-12-21
 Workday:/job/South-San-Francisco/Data-Strategy---Analytics-Specialist_202612-132635-1 2026-12-22
@@ -74,8 +74,8 @@ gh:8983424002 2026-12-27
 gh:8989101002 2026-12-27
 gh:8989889002 2026-12-27
 gh:8993881002 2026-12-27
-lv:47f3dd5c-a704-4682-a65e-db6454d02836 2026-12-26
-lv:619d22de-14cc-486e-89eb-929f783621a6 2026-12-26
+lv:47f3dd5c-a704-4682-a65e-db6454d02836 2026-12-27
+lv:619d22de-14cc-486e-89eb-929f783621a6 2026-12-27
 lv:7baa87da-ae0d-409d-8db7-13ce0cd4e43f 2026-12-27
 lv:8918884d-4ea5-45da-9634-84e57e4fa5b3 2026-12-22
 lv:b000e904-0c59-4c81-b7ad-a6f2844a94d6 2026-12-18

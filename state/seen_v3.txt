@@ -584,6 +584,7 @@ Simplify:863abfef-10be-430a-ae97-2bf97c4ad1e9 2026-12-27
 Simplify:87ebb9e4-267e-4b9c-a928-cfc331afa5ad 2026-12-27
 Simplify:8cfa9946-db7d-430a-b0d7-0944b7376ba0 2026-12-27
 Simplify:8e0dafd5-3711-43fa-bbe8-8856ce9d0c60 2026-12-27
+Simplify:8e242020-2d94-4220-851a-85be8755a785 2026-12-27
 Simplify:8f89fca2-e4fd-4969-865c-afc23520a70e 2026-12-13
 Simplify:8fef5219-fbc2-4356-9873-1dbf7abe7b3b 2026-12-18
 Simplify:9210cf1f-6213-4b01-abb0-cb8369ea8af3 2026-12-27
@@ -690,7 +691,7 @@ Workday:/job/Alpharetta-Georgia/SDET---QA-Automation-Engineer_R-10407617-1 2026-
 Workday:/job/Andover-Massachusetts-United-States-of-America/Software-Engineer-GenAI_1219550-1 2026-12-16
 Workday:/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220195-2 2026-12-16
 Workday:/job/Andover-Massachusetts-United-States-of-America/Storage-Systems-Software-Engineer_1220196-2 2026-12-16
-Workday:/job/Ann-Arbor-MI/AI-Software-Engineer---Operations_2640067-1 2026-12-26
+Workday:/job/Ann-Arbor-MI/AI-Software-Engineer---Operations_2640067-1 2026-12-27
 Workday:/job/Ann-Arbor-MI/Data-Scientist---Palantir-Developer_2638928-1 2026-12-22
 Workday:/job/Bingen-WA/Software-Developer-3---Remote_R0003848-1 2026-12-19
 Workday:/job/Boise-ID---Main-Site/Cyber-Security-Operations-Center-Analyst---AI-Automation-Engineer_JR118097-1 2026-12-13

@@ -496,6 +496,7 @@ RemoteOK:1139381 2026-12-26
 RemoteOK:1139382 2026-12-26
 RemoteOK:1139457 2026-12-27
 RemoteOK:1139530 2026-12-27
+RemoteOK:1139534 2026-12-27
 Simplify:02078f49-acab-4cb2-b9b8-2bc610f4b8da 2026-12-27
 Simplify:0382be13-ec9a-4047-baf2-2978cbe7e73b 2026-12-21
 Simplify:054da04d-ea85-44dd-91f1-24a5aa93bc5a 2026-12-27
@@ -571,6 +572,7 @@ Simplify:6a2fc117-8ac5-4c65-a08b-da70770c5031 2026-12-27
 Simplify:6c4b22ee-51ba-421a-9de9-085ca84deb26 2026-12-27
 Simplify:6dfe2966-2f53-4655-997f-7261f5a16948 2026-12-27
 Simplify:6ffa1b67-1310-4d22-ac83-ad835ddadd12 2026-12-27
+Simplify:70afa913-db89-4628-8864-09665fd6e0af 2026-12-27
 Simplify:71d51955-83c3-40f4-b49d-17df92603b43 2026-12-19
 Simplify:747ca4bb-c5f2-4100-a2af-79f079465b9a 2026-12-27
 Simplify:7507bea3-1273-4bb1-a43b-50395c17f1b4 2026-12-20
@@ -666,6 +668,7 @@ Simplify:edb6c91f-a9bd-4c37-845b-ee36e97b561f 2026-12-27
 Simplify:ef166231-ad4d-4eef-86bf-fcf90eefa4bb 2026-12-14
 Simplify:f15f5006-682a-46aa-b0e5-95114d380ba7 2026-12-27
 Simplify:f1b1c661-0809-4889-88e9-c4621b017968 2026-12-22
+Simplify:f2a1e927-c441-408c-813f-f69537e25f9b 2026-12-27
 Simplify:f35b3cad-8b66-4199-bd06-5719c1b60cac 2026-12-27
 Simplify:f611ea58-154b-46b4-b432-75ce50130362 2026-12-27
 Simplify:f6654a77-b51c-496f-b98b-f9864688b6a7 2026-12-27
@@ -711,7 +714,7 @@ Workday:/job/Houston-TX-USA/Junior-Java-Developer_73078-1 2026-12-14
 Workday:/job/Houston-Texas-United-States-of-America/HPC---AI-Performance-Engineer_1206826-3 2026-12-16
 Workday:/job/Houston-United-States-of-America/ML-Engineer--Agentic-Systems_JR101529-1 2026-12-14
 Workday:/job/Huntsville-AL/Software-Developer_R0255698-1 2026-12-21
-Workday:/job/Illinois/Advanced-Security-Engineer---Exposure-Management_26-0507 2026-12-26
+Workday:/job/Illinois/Advanced-Security-Engineer---Exposure-Management_26-0507 2026-12-27
 Workday:/job/Indianapolis-IN/AI-Solutions-Engineer_REQ826 2026-12-21
 Workday:/job/Karnataka-IN/Software-Engineer---AI_JR0000047516-1 2026-12-15
 Workday:/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1 2026-12-26

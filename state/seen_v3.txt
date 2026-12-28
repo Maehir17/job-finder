@@ -302,7 +302,14 @@ Adzuna:6023684427 2026-12-28
 Adzuna:6023684741 2026-12-28
 Adzuna:6023684777 2026-12-28
 Adzuna:6023684816 2026-12-28
+Adzuna:6023756063 2026-12-28
+Adzuna:6023756190 2026-12-28
+Adzuna:6023757470 2026-12-28
+Adzuna:6023758354 2026-12-28
+Adzuna:6023763326 2026-12-28
 Adzuna:6023763697 2026-12-28
+Adzuna:6023763757 2026-12-28
+Adzuna:6023765017 2026-12-28
 Breezy:08e6b727de43 2026-12-23
 Keugene11:amazon-amazon-10624863 2026-12-16
 Keugene11:amazon-amazon-10629606 2026-12-22
@@ -336,6 +343,7 @@ Keugene11:external--0e681e89-b9ed-4e19-9f6f-acbece0337cc 2026-12-20
 Keugene11:external--0ec07291-13ab-4c54-9e72-6cd5860c6f55 2026-12-16
 Keugene11:external--0f218955-3e65-4ff7-9086-9d8917850168 2026-12-17
 Keugene11:external--127c2c68-37d3-4f23-9b36-558d6f11ae5b 2026-12-19
+Keugene11:external--1520551c-d6ef-4e15-8ace-7c47804f39d7 2026-12-28
 Keugene11:external--15f44fe3-53a7-40ff-933f-753f8442c1b9 2026-12-28
 Keugene11:external--185cc5fc-d8d0-48d4-a243-58dd6784f750 2026-12-23
 Keugene11:external--18708b91-8b32-4f78-889c-308cda1b2178 2026-12-28
@@ -415,6 +423,7 @@ Keugene11:external--c53bbe46-fa57-4eb0-ba61-89d943546e78 2026-12-14
 Keugene11:external--c8f2d555-087d-4da9-9929-71b287516660 2026-12-28
 Keugene11:external--cbae9988-35d4-4487-ac60-c118191a3020 2026-12-20
 Keugene11:external--cc34f3f4-1146-4a59-a76b-aeb4af286da0 2026-12-16
+Keugene11:external--cd720946-63c7-46fd-8359-1d238781646c 2026-12-28
 Keugene11:external--cd9d19c7-f330-48bf-9f7d-7595a948d952 2026-12-22
 Keugene11:external--cdb52af0-30c5-484c-8232-d7438318d803 2026-12-28
 Keugene11:external--ce933a53-ef90-4535-b521-39c440a0476b 2026-12-28
@@ -537,6 +546,7 @@ Simplify:2d9efac5-2cba-499c-88a8-94d66e3665cd 2026-12-28
 Simplify:2ebe6dc0-7a17-40c2-a840-c58c312185d9 2026-12-18
 Simplify:2ef21775-ab13-4abd-a33c-3bfbb4d5d18f 2026-12-28
 Simplify:3051ba06-94ad-462b-a71d-970b0c43a3b7 2026-12-28
+Simplify:31d91250-a356-4fc3-ac3e-e09052e0d112 2026-12-28
 Simplify:358a0331-c9a9-4924-9308-963a6a2eafed 2026-12-28
 Simplify:372dccd9-1f30-4e08-89c6-71ef714dfb33 2026-12-17
 Simplify:38b59e45-2ce7-4998-bd0c-0b592b06e12f 2026-12-28
@@ -613,6 +623,7 @@ Simplify:99862a1c-0ee4-48da-b1f2-cedb287f4aa1 2026-12-20
 Simplify:9ad96b8f-7cff-412b-8ac0-8cc952fa542f 2026-12-22
 Simplify:9c2337d8-a56b-4b2f-bc32-c2dd2f03d08a 2026-12-15
 Simplify:9d3c2566-95a1-44aa-9ae4-bd0463fec14d 2026-12-15
+Simplify:9d9abf7d-5b13-4e95-b646-da3dcce296c3 2026-12-28
 Simplify:9df86238-d991-4d7f-8932-6afae295b497 2026-12-28
 Simplify:9e8cb023-db8b-4685-9ad8-992b79b5d934 2026-12-20
 Simplify:9f14147b-5770-4e13-bb8a-1cb0477dbc57 2026-12-28
@@ -731,6 +742,7 @@ Workday:/job/Illinois/Advanced-Security-Engineer---Exposure-Management_26-0507 2
 Workday:/job/Indianapolis-IN/AI-Solutions-Engineer_REQ826 2026-12-21
 Workday:/job/Karnataka-IN/Software-Engineer---AI_JR0000047516-1 2026-12-15
 Workday:/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1 2026-12-28
+Workday:/job/Lincoln-NE/Cloud-Stack-Developer--Azure----TechArch_JR2026-00031370 2026-12-28
 Workday:/job/Lincoln-NE/Legal-Assistance-Developer--Program-Coordinator_JR2026-00031295 2026-12-23
 Workday:/job/Longmont-CO/Scientific-Software-Engineer_R24594-1 2026-12-16
 Workday:/job/Lynnwood-WA/Software-Engineer_R-00198625-1 2026-12-14

@@ -757,7 +757,7 @@ Workday:/job/Remote-PA-United-States-of-America/Storage-Engineer--Capacity---Dat
 Workday:/job/Remote-USA/DevOps-Engineer-I_JR100314-1 2026-12-22
 Workday:/job/Remote/Machine-Learning-Engineer_R4050887-1 2026-12-21
 Workday:/job/Reston-VA/Cyber-Security-Systems-Engineer_REQ_0000077635-1 2026-12-18
-Workday:/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019-1 2026-12-27
+Workday:/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019-1 2026-12-28
 Workday:/job/SAN-JOSE/Cloud-Support-Engineer_R56415-1 2026-12-14
 Workday:/job/Saint-Paul-MN-Campus/Software-Developer--Hybrid-_R-011037-1 2026-12-14
 Workday:/job/San-Antonio-TX---One-Frost/Enterprise-Security-Engineer_R262524-1 2026-12-20

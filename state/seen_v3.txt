@@ -558,6 +558,7 @@ Simplify:61d0007d-fa7f-4c94-b0d9-d843a3436234 2026-12-28
 Simplify:63769e52-b828-43fb-8622-a8a2774138df 2026-12-20
 Simplify:6704e15c-6161-42cf-8aae-65ff90853a42 2026-12-28
 Simplify:689ad122-ae50-4900-b5d1-2256e25eb65a 2026-12-22
+Simplify:69111ce7-003b-471b-ac27-5daf3fcce344 2026-12-28
 Simplify:6a1ef550-6898-4294-a2b6-4c513d35155c 2026-12-14
 Simplify:6a2fc117-8ac5-4c65-a08b-da70770c5031 2026-12-28
 Simplify:6c4b22ee-51ba-421a-9de9-085ca84deb26 2026-12-27
@@ -666,6 +667,7 @@ Simplify:fa3903bb-95ee-42db-b796-8a6db36d62ee 2026-12-28
 Simplify:fab278e9-3c24-41b6-8508-51356b68b6de 2026-12-28
 Simplify:fb4266cc-3f6c-4d65-a1fd-a99a883ad9a1 2026-12-28
 Simplify:fea0962a-f41a-4ce0-96bb-cba68396ff4b 2026-12-23
+Simplify:feeffa07-f0ca-4e5e-b96f-c807a6f78f74 2026-12-28
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/focused-hr-solutions-8-11-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-28
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/focused-hr-solutions-a725-peoplesoft-developer-100-remote-est-hours-job-id-7588?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-28
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/gliacell-technologies-junior-java-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-28

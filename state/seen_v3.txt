@@ -297,6 +297,10 @@ Adzuna:6022747531 2026-12-28
 Adzuna:6023561679 2026-12-28
 Adzuna:6023562333 2026-12-28
 Adzuna:6023667244 2026-12-28
+Adzuna:6023684427 2026-12-28
+Adzuna:6023684741 2026-12-28
+Adzuna:6023684777 2026-12-28
+Adzuna:6023684816 2026-12-28
 Breezy:08e6b727de43 2026-12-23
 Keugene11:amazon-amazon-10624863 2026-12-16
 Keugene11:amazon-amazon-10629606 2026-12-22
@@ -640,6 +644,7 @@ Simplify:c5589ee5-b3d8-4fe6-a7d3-ed502610c6a6 2026-12-28
 Simplify:c5f54655-ad43-4e21-b90b-6c282fd9edeb 2026-12-19
 Simplify:c8f2d555-087d-4da9-9929-71b287516660 2026-12-28
 Simplify:cced2221-201e-421c-8438-3b28aa656aa6 2026-12-28
+Simplify:cd720946-63c7-46fd-8359-1d238781646c 2026-12-28
 Simplify:cd9d19c7-f330-48bf-9f7d-7595a948d952 2026-12-22
 Simplify:cdb52af0-30c5-484c-8232-d7438318d803 2026-12-28
 Simplify:ce933a53-ef90-4535-b521-39c440a0476b 2026-12-28
@@ -682,6 +687,7 @@ Simplify:fab278e9-3c24-41b6-8508-51356b68b6de 2026-12-28
 Simplify:fb4266cc-3f6c-4d65-a1fd-a99a883ad9a1 2026-12-28
 Simplify:fea0962a-f41a-4ce0-96bb-cba68396ff4b 2026-12-23
 Simplify:feeffa07-f0ca-4e5e-b96f-c807a6f78f74 2026-12-28
+WeWorkRemotely:https://weworkremotely.com/remote-jobs/fhr-a725-peoplesoft-developer-100-remote-est-hours-job-id-7588?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-28
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/focused-hr-solutions-8-11-net-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-28
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/focused-hr-solutions-a725-peoplesoft-developer-100-remote-est-hours-job-id-7588?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-28
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/gliacell-technologies-junior-java-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-28
@@ -780,7 +786,7 @@ Workday:/job/USA-FL-MacDill-AFB/Platform---Software-Engineer_RQ229857-1 2026-12-
 Workday:/job/USA-IL-Scott-AFB/Dashboard-Developer--Mid-Level_RQ224500-1 2026-12-15
 Workday:/job/USA-IL-Scott-AFB/Dashboard-Developer--Mid-Level_RQ234115-1 2026-12-22
 Workday:/job/USA-NC-Fort-Bragg/Full-Stack-Engineer--DevOps-Focus-_RQ232088-1 2026-12-17
-Workday:/job/USA-Remote/Cloud-Engineer_JR2026001504-1 2026-12-27
+Workday:/job/USA-Remote/Cloud-Engineer_JR2026001504-1 2026-12-28
 Workday:/job/USA-Remote/Cloud-Engineer_JR2026001508-1 2026-12-17
 Workday:/job/United-States---Exton-PA/Software-Engineer_JR_15376-1 2026-12-20
 Workday:/job/Waltham-MA/AI-Engineer-I_R-971 2026-12-28
@@ -830,6 +836,7 @@ ash:26901465-0cd7-4d2d-a201-318b46037c90 2026-12-19
 ash:26d11278-e165-4525-b47b-1582f0856816 2026-12-16
 ash:26fa5cb1-8630-4a66-b22b-e87ae6929a05 2026-12-28
 ash:276e2cd0-c637-4cb4-b217-2cd6b50c80ec 2026-12-14
+ash:277055dc-d55f-4afd-93df-ac2b659fcec8 2026-12-28
 ash:2a92e015-66b8-4f1a-b20f-06cd598651c5 2026-12-27
 ash:2aeab81e-0ed8-418b-be39-03d423628f73 2026-12-14
 ash:2b4de7d2-69f9-43ce-98f0-72faef377d0d 2026-12-14
@@ -1314,6 +1321,7 @@ gh:8987543002 2026-12-20
 gh:8989833002 2026-12-28
 gh:8989836002 2026-12-28
 gh:8991867002 2026-12-28
+gh:8992802002 2026-12-28
 gh:8993679002 2026-12-28
 gh:8994281002 2026-12-28
 gh:8996229002 2026-12-26
@@ -1477,6 +1485,7 @@ vanshb03:bbfb600b-9090-4e22-9736-8fa1edb84df9 2026-12-20
 vanshb03:c444fec8-28b4-40f4-aa85-41ad15263332 2026-12-28
 vanshb03:c68cb181-f995-447e-839a-a356b1d2e537 2026-12-14
 vanshb03:c72aa0c5-0e52-4716-8013-c9498f289555 2026-12-28
+vanshb03:c8fa5574-d3c7-472c-9798-d65e8e15c697 2026-12-28
 vanshb03:ca597731-d93b-454c-a375-78478ff2ce14 2026-12-23
 vanshb03:caf13ac0-d984-4f1c-93b2-9bfc48ae2275 2026-12-28
 vanshb03:cafc1e7d-3e9a-4321-b793-9a5d1261b2b3 2026-12-21

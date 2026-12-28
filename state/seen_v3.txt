@@ -734,7 +734,7 @@ Workday:/job/Longmont-CO/Scientific-Software-Engineer_R24594-1 2026-12-16
 Workday:/job/Lynnwood-WA/Software-Engineer_R-00198625-1 2026-12-14
 Workday:/job/MN---St-Paul/Cloud-Automation-Developer_R-54059-1 2026-12-16
 Workday:/job/Madison-WI/Front-end-Developer_JR10017529-1 2026-12-17
-Workday:/job/McLean-VA/Associate--Data-Scientist---US-Card_R1005289-1 2026-12-21
+Workday:/job/McLean-VA/Associate--Data-Scientist---US-Card_R1005289-1 2026-12-28
 Workday:/job/Memphis-TN/AI-Scientific-Computing-Engineer_JR8286-1 2026-12-15
 Workday:/job/Miami-FL-Job-Posting-Location/Future-Builder---Software-Engineer_R26_0000004247-1 2026-12-15
 Workday:/job/Milford-Michigan-United-States-of-America/Software-Engineer_JR-202620600-1 2026-12-23

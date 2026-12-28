@@ -294,7 +294,9 @@ Adzuna:6021448906 2026-12-26
 Adzuna:6021811826 2026-12-28
 Adzuna:6022070222 2026-12-27
 Adzuna:6022747531 2026-12-28
+Adzuna:6023561679 2026-12-28
 Adzuna:6023562333 2026-12-28
+Adzuna:6023667244 2026-12-28
 Breezy:08e6b727de43 2026-12-23
 Keugene11:amazon-amazon-10624863 2026-12-16
 Keugene11:amazon-amazon-10629606 2026-12-22
@@ -759,8 +761,8 @@ Workday:/job/South-San-Francisco/Software-Engineer---AI-ML---RDT-Global-Products
 Workday:/job/Spring-Texas-United-States/Data-Scientist_3171880-1 2026-12-15
 Workday:/job/Spring-Texas-United-States/PC-Performance-Engineer-for-Agentic-AI-Box_3172113-1 2026-12-20
 Workday:/job/Spring-Texas-United-States/Retail-Software-Engineer_3169047-1 2026-12-17
-Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220541-1 2026-12-26
-Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2 2026-12-26
+Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220541-1 2026-12-28
+Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2 2026-12-28
 Workday:/job/Taylor-TX/Power-Systems-Engineer---Ancillary-Services-and-Operations-Analytics_R2552-1 2026-12-26
 Workday:/job/Texas-USA/AI-Engineer_R2026-1360 2026-12-14
 Workday:/job/US---Austin-TX/SW-Engineer--Software-Engineering---Specialist---Associate_REF088773W 2026-12-17

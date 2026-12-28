@@ -730,7 +730,7 @@ Workday:/job/Quincy-Massachusetts/Infrastructure-Engineering--AVP_R-788563-1 202
 Workday:/job/Redmond-Washington/Cloud-infrastructure-Engineer_JR108792-1 2026-12-23
 Workday:/job/Remote---Austin-Metro/Full-Stack-Software-Engineer_2026-9138 2026-12-23
 Workday:/job/Remote---VA/Information-Assurance--IA--Security-Engineer_JR2026001523-1 2026-12-21
-Workday:/job/Remote-PA-United-States-of-America/Monitoring-and-observability---US-region---Software-Engineer_REQ577688-1 2026-12-26
+Workday:/job/Remote-PA-United-States-of-America/Monitoring-and-observability---US-region---Software-Engineer_REQ577688-1 2026-12-28
 Workday:/job/Remote-PA-United-States-of-America/Storage-Engineer--Capacity---Data-Protection----Federal-Civilian_REQ577564-1 2026-12-14
 Workday:/job/Remote-USA/DevOps-Engineer-I_JR100314-1 2026-12-22
 Workday:/job/Remote/Machine-Learning-Engineer_R4050887-1 2026-12-21
@@ -1498,7 +1498,7 @@ wd:0000002143 2026-12-15
 wd:0000041860 2026-12-28
 wd:00002176 2026-12-22
 wd:00003430 2026-12-15
-wd:00050659 2026-12-27
+wd:00050659 2026-12-28
 wd:01677525 2026-12-20
 wd:01680001 2026-12-16
 wd:01894343 2026-12-25
@@ -1560,8 +1560,8 @@ wd:hr102620 2026-12-20
 wd:j00180560 2026-12-18
 wd:j00180797 2026-12-18
 wd:jr-000811 2026-12-16
-wd:jr-0110471 2026-12-27
-wd:jr-0110475 2026-12-27
+wd:jr-0110471 2026-12-28
+wd:jr-0110475 2026-12-28
 wd:jr-024572 2026-12-21
 wd:jr-026907 2026-12-17
 wd:jr-049020 2026-12-15
@@ -1683,7 +1683,7 @@ wd:r000164500 2026-12-19
 wd:r000165031 2026-12-23
 wd:r0002583 2026-12-14
 wd:r0013915 2026-12-26
-wd:r0018400 2026-12-27
+wd:r0018400 2026-12-28
 wd:r0019205 2026-12-18
 wd:r00262901 2026-12-15
 wd:r00268572 2026-12-22
@@ -1772,7 +1772,7 @@ wd:r2338 2026-12-27
 wd:r2339 2026-12-27
 wd:r2340 2026-12-27
 wd:r23452 2026-12-18
-wd:r23515 2026-12-27
+wd:r23515 2026-12-28
 wd:r24290 2026-12-14
 wd:r244868 2026-12-24
 wd:r25024 2026-12-27

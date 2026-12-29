@@ -793,7 +793,7 @@ Workday:/job/Remote-PA-United-States-of-America/Monitoring-and-observability---U
 Workday:/job/Remote-USA/DevOps-Engineer-I_JR100314-1 2026-12-22
 Workday:/job/Remote/Machine-Learning-Engineer_R4050887-1 2026-12-21
 Workday:/job/Reston-VA/Cyber-Security-Systems-Engineer_REQ_0000077635-1 2026-12-18
-Workday:/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019-1 2026-12-28
+Workday:/job/Richfield-OH-USA/Associate-Data-Scientist---2027-Graduate-Development-Program_R10019-1 2026-12-29
 Workday:/job/San-Antonio-TX---One-Frost/Enterprise-Security-Engineer_R262524-1 2026-12-20
 Workday:/job/San-Antonio-TX/DevSecOps-Security-Engineer_R0014790-1 2026-12-21
 Workday:/job/San-Jose/SEO-Data-Scientist_R0076343-1 2026-12-16
@@ -1763,6 +1763,7 @@ wd:r1237 2026-12-26
 wd:r1323390 2026-12-15
 wd:r1578346 2026-12-20
 wd:r1586158 2026-12-15
+wd:r16350 2026-12-29
 wd:r1661 2026-12-15
 wd:r171719 2026-12-29
 wd:r173575 2026-12-29
@@ -1825,6 +1826,7 @@ wd:req575490 2026-12-20
 wd:rq226307 2026-12-21
 wd:rq234415 2026-12-22
 wd:rq31082 2026-12-28
+wd:wd30286525 2026-12-29
 wd:wd30288273 2026-12-23
 wk:05c3f4ef3f 2026-12-21
 wk:126bf87280 2026-12-20

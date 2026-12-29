@@ -282,6 +282,7 @@ Adzuna:6021811826 2026-12-29
 Adzuna:6022070222 2026-12-27
 Adzuna:6022747531 2026-12-29
 Adzuna:6023561679 2026-12-29
+Adzuna:6023562330 2026-12-29
 Adzuna:6023562333 2026-12-29
 Adzuna:6023667244 2026-12-28
 Adzuna:6023684427 2026-12-29
@@ -314,6 +315,7 @@ Keugene11:amazon-amazon-10636036 2026-12-29
 Keugene11:amazon-amazon-10637561 2026-12-29
 Keugene11:apple-apple-200700499-3543 2026-12-26
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557054037 2026-12-23
+Keugene11:eightfold-apply.careers.microsoft.com-1970393557073452 2026-12-29
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557113270 2026-12-18
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557113820 2026-12-16
 Keugene11:eightfold-apply.careers.microsoft.com-1970393557159027 2026-12-29

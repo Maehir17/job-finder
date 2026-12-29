@@ -756,8 +756,8 @@ Workday:/job/South-San-Francisco/Software-Engineer---AI-ML---RDT-Global-Products
 Workday:/job/Spring-Texas-United-States/Data-Scientist_3171880-1 2026-12-15
 Workday:/job/Spring-Texas-United-States/PC-Performance-Engineer-for-Agentic-AI-Box_3172113-1 2026-12-20
 Workday:/job/Spring-Texas-United-States/Retail-Software-Engineer_3169047-1 2026-12-17
-Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220541-1 2026-12-28
-Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2 2026-12-28
+Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220541-1 2026-12-29
+Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2 2026-12-29
 Workday:/job/Taylor-TX/Power-Systems-Engineer---Ancillary-Services-and-Operations-Analytics_R2552-1 2026-12-26
 Workday:/job/US---Austin-TX/SW-Engineer--Software-Engineering---Specialist---Associate_REF088773W 2026-12-17
 Workday:/job/US---Austin-TX/Software-Engineer_REF088720W 2026-12-17
@@ -1601,6 +1601,7 @@ wd:jr2030928 2026-12-29
 wd:jr2031572 2026-12-28
 wd:jr2031573 2026-12-29
 wd:jr2031924 2026-12-17
+wd:jr2032405 2026-12-29
 wd:jr36052 2026-12-16
 wd:jr365753 2026-12-16
 wd:jr368687 2026-12-16

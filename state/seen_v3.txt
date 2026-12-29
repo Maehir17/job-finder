@@ -306,6 +306,11 @@ Adzuna:6024185264 2026-12-29
 Adzuna:6024414703 2026-12-29
 Adzuna:6024463553 2026-12-29
 Adzuna:6024465745 2026-12-29
+Adzuna:6024553991 2026-12-29
+Adzuna:6024556572 2026-12-29
+Adzuna:6024556579 2026-12-29
+Adzuna:6024564163 2026-12-29
+Adzuna:6024564168 2026-12-29
 Breezy:08e6b727de43 2026-12-23
 Keugene11:amazon-amazon-10624863 2026-12-16
 Keugene11:amazon-amazon-10629606 2026-12-22
@@ -794,6 +799,7 @@ Workday:/job/New-York-NY/Advanced-Software-Developer--CRIT_104459-1 2026-12-15
 Workday:/job/New-York-NY/ML-Engineer_R-2026-1250 2026-12-16
 Workday:/job/New-York-NY/XMLNAME-NET-Developer--Analyst_10079740-WD-1 2026-12-21
 Workday:/job/Omaha-Nebraska/Associate-Automation---AI-Engineer_Req-041581-1 2026-12-17
+Workday:/job/Plano-TX/Site-Reliability-Engineer---CORE-Technologies--VPNs--Proxies-and-Secure-Web-Gateways--NTP--DDoS-_R1008143-2 2026-12-29
 Workday:/job/Quincy-Massachusetts/Infrastructure-Engineering--AVP_R-788563-1 2026-12-27
 Workday:/job/Redmond-Washington/Cloud-infrastructure-Engineer_JR108792-1 2026-12-23
 Workday:/job/Remote---Austin-Metro/Full-Stack-Software-Engineer_2026-9138 2026-12-23
@@ -1103,6 +1109,7 @@ gh:5330537007 2026-12-23
 gh:5333497007 2026-12-21
 gh:5333525007 2026-12-21
 gh:5333545007 2026-12-27
+gh:5338412007 2026-12-29
 gh:5483945008 2026-12-18
 gh:5487188008 2026-12-23
 gh:5490674008 2026-12-19
@@ -1387,6 +1394,7 @@ sr:3743990017553026 2026-12-25
 sr:3743990017559392 2026-12-26
 sr:3743990017572346 2026-12-26
 sr:3743990017574006 2026-12-26
+sr:3743990017646457 2026-12-29
 sr:744000163743261 2026-12-21
 sr:744000166072465 2026-12-29
 sr:744000166313419 2026-12-29

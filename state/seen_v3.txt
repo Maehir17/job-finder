@@ -772,6 +772,7 @@ Workday:/job/Bingen-WA/Software-Developer-3---Remote_R0003848-1 2026-12-19
 Workday:/job/Boston-Massachusetts/Distribution---Analytics-GenAI-Forward-Deployed-Engineer_R26_4808-1 2026-12-15
 Workday:/job/Burlington-Massachusetts/Trainer---Content-Developer---Charles-River-Development-----AVP_R-802335-1 2026-12-15
 Workday:/job/Chicago-IL/Data-Engineer_JR-1065782-1 2026-12-17
+Workday:/job/Chicago-IL/Senior-Applied-AI-Engineer---Supply-Chain_R69228-1 2026-12-29
 Workday:/job/Client-Site---Washington-DC/AI-assisted-Full-Stack-Developer_JR2026001491-1 2026-12-15
 Workday:/job/Client-Site---Washington-DC/Cloud-Developer_JR2026001531-1 2026-12-27
 Workday:/job/Conshohocken-PA/Enterprise-Applications-Salesforce-Developer_REQ26-1180 2026-12-20

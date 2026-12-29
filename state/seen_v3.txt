@@ -767,7 +767,7 @@ Workday:/job/Huntsville-AL/Software-Developer_R0255698-1 2026-12-21
 Workday:/job/Illinois/Advanced-Security-Engineer---Exposure-Management_26-0507 2026-12-27
 Workday:/job/Indianapolis-IN/AI-Solutions-Engineer_REQ826 2026-12-21
 Workday:/job/Karnataka-IN/Software-Engineer---AI_JR0000047516-1 2026-12-15
-Workday:/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1 2026-12-28
+Workday:/job/Lemont-IL-USA/Assistant-Software-Engineer--Data-Systems_423909-1 2026-12-29
 Workday:/job/Lincoln-NE/Cloud-Stack-Developer--Azure----TechArch_JR2026-00031370 2026-12-29
 Workday:/job/Lincoln-NE/Legal-Assistance-Developer--Program-Coordinator_JR2026-00031295 2026-12-23
 Workday:/job/Longmont-CO/Scientific-Software-Engineer_R24594-1 2026-12-16

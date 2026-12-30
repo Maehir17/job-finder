@@ -805,7 +805,7 @@ Workday:/job/Tempe-Arizona/Software-Developer_R262123-1 2026-12-30
 Workday:/job/US---Austin-TX/SW-Engineer--Software-Engineering---Specialist---Associate_REF088773W 2026-12-17
 Workday:/job/US---Austin-TX/Software-Engineer_REF088720W 2026-12-17
 Workday:/job/US---Foster-City-CA/Data-Engineer_REF088064W 2026-12-29
-Workday:/job/US---Foster-City-CA/Data-Engineer_REF092018W 2026-12-29
+Workday:/job/US---Foster-City-CA/Data-Engineer_REF092018W 2026-12-30
 Workday:/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2027_JR2031336-1 2026-12-16
 Workday:/job/US-TX-Texas-Remote-Employees/Infrastructure-Linux-Engineer--Red-Hat-_R249737-1 2026-12-23
 Workday:/job/USA---Huntsville-AL/Associate-Software-Engineer_JR2026527390-1 2026-12-18

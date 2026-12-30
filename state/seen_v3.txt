@@ -789,6 +789,7 @@ Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1
 Workday:/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543-2 2026-12-30
 Workday:/job/TG---Remote/Infrastructure-Engineer-I_JR2023-23926 2026-12-30
 Workday:/job/Taylor-TX/Power-Systems-Engineer---Ancillary-Services-and-Operations-Analytics_R2552-1 2026-12-26
+Workday:/job/Tempe-Arizona/Software-Developer_R262123-1 2026-12-30
 Workday:/job/US---Austin-TX/SW-Engineer--Software-Engineering---Specialist---Associate_REF088773W 2026-12-17
 Workday:/job/US---Austin-TX/Software-Engineer_REF088720W 2026-12-17
 Workday:/job/US---Foster-City-CA/Data-Engineer_REF088064W 2026-12-29

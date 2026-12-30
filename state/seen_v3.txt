@@ -518,6 +518,7 @@ RemoteOK:1139530 2026-12-30
 RemoteOK:1139534 2026-12-30
 RemoteOK:1139558 2026-12-30
 RemoteOK:1139573 2026-12-30
+RemoteOK:1139578 2026-12-30
 Simplify:02078f49-acab-4cb2-b9b8-2bc610f4b8da 2026-12-30
 Simplify:0382be13-ec9a-4047-baf2-2978cbe7e73b 2026-12-21
 Simplify:054da04d-ea85-44dd-91f1-24a5aa93bc5a 2026-12-30
@@ -541,6 +542,7 @@ Simplify:18708b91-8b32-4f78-889c-308cda1b2178 2026-12-30
 Simplify:1ca27197-f747-42a8-9d9e-8798f95af621 2026-12-19
 Simplify:1ce6ada2-5aa1-4d38-be28-f8fe2df04845 2026-12-20
 Simplify:1d71b87e-8aa8-479a-8a4c-0dc1f66f875f 2026-12-22
+Simplify:27871362-11f9-4c55-9985-92178f11b1a3 2026-12-30
 Simplify:28623845-45a4-48d8-b837-f73c706601dc 2026-12-30
 Simplify:28e7bf27-d47c-4132-b708-f015ed141d31 2026-12-30
 Simplify:2a4fc5cd-3165-402d-a00e-640f1d8031f4 2026-12-30
@@ -613,6 +615,7 @@ Simplify:738ca9d6-4585-45e4-9dd6-06ed2861fc24 2026-12-30
 Simplify:747ca4bb-c5f2-4100-a2af-79f079465b9a 2026-12-30
 Simplify:7507bea3-1273-4bb1-a43b-50395c17f1b4 2026-12-20
 Simplify:79abb93c-c539-4c40-bad2-ceb6b9fb4102 2026-12-30
+Simplify:7cf54d94-bbed-4254-8ad2-096b48f03d5c 2026-12-30
 Simplify:7d09d6b7-8e44-4532-a634-d53d9d9c7d0d 2026-12-17
 Simplify:80442171-1715-4bbd-bacd-1a4a0d6ccb04 2026-12-23
 Simplify:82b2d0a7-f227-4170-a197-dbb29a2b9fb2 2026-12-30
@@ -638,6 +641,7 @@ Simplify:966cc1c0-ecc9-404e-8599-652f546489b8 2026-12-30
 Simplify:9695ec5e-ce53-4edf-b01e-57cb4074008b 2026-12-30
 Simplify:99862a1c-0ee4-48da-b1f2-cedb287f4aa1 2026-12-20
 Simplify:99edb73f-92dc-4fdc-9d08-aa1c03d4a50b 2026-12-30
+Simplify:9a14fd93-fd38-4aef-b16a-1ab877ceb461 2026-12-30
 Simplify:9ad96b8f-7cff-412b-8ac0-8cc952fa542f 2026-12-22
 Simplify:9b1f9a0f-f3c7-4e7d-aca7-4787526f4fb1 2026-12-30
 Simplify:9d9abf7d-5b13-4e95-b646-da3dcce296c3 2026-12-30
@@ -767,6 +771,7 @@ Workday:/job/Nashville-Tennessee/AI-Developer_R0020580-2 2026-12-27
 Workday:/job/Nationwide-Remote/Assoc-Engineer-Software_R0064121-1 2026-12-18
 Workday:/job/New-York-NY/ML-Engineer_R-2026-1250 2026-12-16
 Workday:/job/New-York-NY/XMLNAME-NET-Developer--Analyst_10079740-WD-1 2026-12-21
+Workday:/job/New-York-New-York-United-States/Low-Latency-Rust-Software-Engineer_261016849-1 2026-12-30
 Workday:/job/Omaha-Nebraska/Associate-Automation---AI-Engineer_Req-041581-1 2026-12-17
 Workday:/job/Plano-TX/Site-Reliability-Engineer---CORE-Technologies--VPNs--Proxies-and-Secure-Web-Gateways--NTP--DDoS-_R1008143-2 2026-12-30
 Workday:/job/Quincy-Massachusetts/Infrastructure-Engineering--AVP_R-788563-1 2026-12-27
@@ -1485,6 +1490,7 @@ vanshb03:eb0da105-f983-42b1-85f4-2723187d0458 2026-12-19
 vanshb03:eb26890d-0453-44a0-8caf-d1227c95c0d8 2026-12-20
 vanshb03:ec26fa80-3419-4e45-9ea2-d0aad3a51b7d 2026-12-16
 vanshb03:ef48297e-5bc4-49c8-83b4-5c2ab8bffcc7 2026-12-27
+vanshb03:f5c212f1-da74-4519-a7fd-33be57f50fb4 2026-12-30
 vanshb03:f70909fc-bbbd-4867-a3a9-92b5f5797184 2026-12-30
 vanshb03:f7893bc5-0b29-4605-b6f6-5af76116cd9b 2026-12-28
 vanshb03:f84d4e14-04b7-442a-b4be-f95cca38027a 2026-12-30
@@ -1631,7 +1637,7 @@ wd:r-100769 2026-12-20
 wd:r-106798 2026-12-23
 wd:r-106799 2026-12-23
 wd:r-114845 2026-12-21
-wd:r-15917 2026-12-29
+wd:r-15917 2026-12-30
 wd:r-15991 2026-12-19
 wd:r-190283 2026-12-21
 wd:r-2206 2026-12-17

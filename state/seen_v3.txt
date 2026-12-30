@@ -514,6 +514,7 @@ Keugene11:workday-tamus|tamu_external-r-099752-2 2026-12-23
 Keugene11:workday-trinzic|trinzic_careers-r3002155-1 2026-12-16
 Keugene11:workday-united|united_airlines-whq00027118-1 2026-12-30
 Keugene11:workday-vibrant|veh_external_career_site-jr100314-1 2026-12-21
+Keugene11:workday-visa|visa_talent_portal-ref088996w-2 2026-12-30
 Recruitee:2856151 2026-12-16
 RemoteOK:1138937 2026-12-19
 RemoteOK:1139380 2026-12-26
@@ -1666,6 +1667,7 @@ wd:r-501487 2026-12-27
 wd:r-51999 2026-12-20
 wd:r-54250 2026-12-22
 wd:r-802737 2026-12-18
+wd:r-905821 2026-12-30
 wd:r-97294 2026-12-16
 wd:r-98392 2026-12-17
 wd:r-99041 2026-12-24

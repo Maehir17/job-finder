@@ -378,6 +378,7 @@ Keugene11:external--6f44c800-c595-482f-94ee-85911dd9b54d 2026-12-30
 Keugene11:external--70afa913-db89-4628-8864-09665fd6e0af 2026-12-30
 Keugene11:external--747ca4bb-c5f2-4100-a2af-79f079465b9a 2026-12-30
 Keugene11:external--7aa3f1e7-75fa-46c3-a654-3c8677b6eb05 2026-12-30
+Keugene11:external--7cf54d94-bbed-4254-8ad2-096b48f03d5c 2026-12-30
 Keugene11:external--7d09d6b7-8e44-4532-a634-d53d9d9c7d0d 2026-12-18
 Keugene11:external--82b2d0a7-f227-4170-a197-dbb29a2b9fb2 2026-12-30
 Keugene11:external--82c0990a-8a85-4096-ba6c-adf2671b8552 2026-12-30
@@ -479,6 +480,9 @@ Keugene11:rippling-culpertechnology-401fde23-3346-493f-adb2-a108c4bb054a 2026-12
 Keugene11:rippling-culpertechnology-cc65d1a4-11af-4a5d-83dc-36aa3f4b2a78 2026-12-30
 Keugene11:rippling-decision-technologies-inc-a3255405-deb3-4488-8063-1df9b02758ca 2026-12-29
 Keugene11:rippling-lilac-solutions-818033be-b363-4a68-ba6a-701dba8b5c56 2026-12-29
+Keugene11:rippling-loop-533fb89e-0bd4-46d9-aaed-63c0391a9ee2 2026-12-30
+Keugene11:rippling-loop-a093ba53-8fd1-4b30-b44b-624e3c285e16 2026-12-30
+Keugene11:rippling-loop-c1fe1348-1e2e-4678-85d9-8d4c6bca498c 2026-12-30
 Keugene11:rippling-skyeton-inc-e15ed58f-43d0-4db7-93ee-fbcddb80af6c 2026-12-30
 Keugene11:rippling-steelhead-technologies-inc-c21fa91c-1028-4442-9319-617d84ef64ed 2026-12-22
 Keugene11:workable-ace-it-careers-1-6bd9358146 2026-12-21
@@ -731,6 +735,7 @@ WeWorkRemotely:https://weworkremotely.com/remote-jobs/focused-hr-solutions-8-11-
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/focused-hr-solutions-a725-peoplesoft-developer-100-remote-est-hours-job-id-7588?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-28
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/gliacell-technologies-junior-java-software-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-28
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/m3usa-software-engineer-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-21
+WeWorkRemotely:https://weworkremotely.com/remote-jobs/mind-computing-etl-data-integration-developer-remote-opportunity?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-30
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/onekey-mls-data-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-17
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/protective-life-associate-data-engineer-obsidian?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-16
 WeWorkRemotely:https://weworkremotely.com/remote-jobs/tailscale-software-engineer-backend?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs 2026-12-23
@@ -1049,6 +1054,7 @@ gh:4738156006 2026-12-27
 gh:4738163006 2026-12-28
 gh:4739102006 2026-12-30
 gh:4739114006 2026-12-30
+gh:4739248006 2026-12-30
 gh:4763058005 2026-12-30
 gh:4764364005 2026-12-19
 gh:4764468005 2026-12-19

@@ -264,7 +264,7 @@ Adzuna:6024879483 2027-01-01
 Adzuna:6024969826 2027-01-01
 Adzuna:6024986277 2026-12-31
 Adzuna:6024988443 2026-12-31
-Adzuna:6024990789 2026-12-31
+Adzuna:6024990789 2027-01-01
 Adzuna:6024992849 2026-12-31
 Adzuna:6024992891 2026-12-31
 Adzuna:6025040648 2026-12-31
@@ -549,6 +549,7 @@ Simplify:3b10814e-767c-43f1-9b1e-62bb4837ad5a 2026-12-30
 Simplify:3bb9d1f0-efc9-44ab-8adb-f47d192cad84 2026-12-28
 Simplify:3ceff15f-0648-481f-9be7-345057341b40 2026-12-28
 Simplify:3db7b227-f92e-409c-aebf-c44952a077ea 2027-01-01
+Simplify:3db7fec6-aa39-4fcf-89f6-f9784349a457 2027-01-01
 Simplify:3ee48d85-e4c7-4a66-8d13-f70156ac7043 2026-12-29
 Simplify:3fb43d08-483b-4aec-b07f-16975660b4e3 2026-12-30
 Simplify:3fc1e4a4-320f-400e-b000-046f6a7e728b 2026-12-20
@@ -758,7 +759,7 @@ Workday:/job/Quincy-Massachusetts/Infrastructure-Engineering--AVP_R-788563-1 202
 Workday:/job/Redmond-Washington/Cloud-infrastructure-Engineer_JR108792-1 2026-12-23
 Workday:/job/Remote---Austin-Metro/Full-Stack-Software-Engineer_2026-9138 2026-12-23
 Workday:/job/Remote---VA/Information-Assurance--IA--Security-Engineer_JR2026001523-1 2026-12-21
-Workday:/job/Remote-Croatia/PreSales-Engineer---Security_JR2974-2 2026-12-31
+Workday:/job/Remote-Croatia/PreSales-Engineer---Security_JR2974-2 2027-01-01
 Workday:/job/Remote-PA-United-States-of-America/Monitoring-and-observability---US-region---Software-Engineer_REQ577688-1 2026-12-28
 Workday:/job/Remote-USA/DevOps-Engineer-I_JR100314-1 2026-12-22
 Workday:/job/Remote-United-States/Software-Engineer_R2026-0514 2026-12-31
@@ -1343,6 +1344,7 @@ vanshb03:3c222153-1f4b-4b61-8f0a-736ee05f66d1 2026-12-20
 vanshb03:3faa5516-6c48-4609-96bd-6d08fb829821 2026-12-31
 vanshb03:41ef9a42-381a-4d02-b729-22922056319c 2026-12-31
 vanshb03:435ee893-0347-47f2-b2f1-31eeaf3a8a55 2026-12-26
+vanshb03:45ced95d-b0c2-4fa2-b158-f0e7c4a08f00 2027-01-01
 vanshb03:478ec1de-dd96-4d25-bb57-09625da8efda 2026-12-22
 vanshb03:47b28436-8277-4b18-8046-94aee518fa63 2026-12-23
 vanshb03:485784fc-326d-478c-b4b6-bdea28c83383 2027-01-01

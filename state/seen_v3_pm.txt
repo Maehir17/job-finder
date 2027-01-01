@@ -22,6 +22,7 @@ Adzuna:6019386457 2026-12-24
 Adzuna:6019883594 2027-01-01
 Adzuna:6022458381 2026-12-27
 Breezy:85b8909d6cc7 2027-01-01
+Workday:/job/New-York-745-7th-Avenue/Marketing-Executive-Assistant-and-Operations-Analyst_JR-0000145560-1 2027-01-01
 Workday:/job/New-York-NY/Associate--Corporate-Strategy---Planning_R267600-1 2026-12-22
 Workday:/job/New-York-NY/Community-Outreach---Graphics-Communications-Specialist_R-32843-1 2026-12-31
 Workday:/job/New-York-NY/Marketing---Events-Coordinator_R-2026-1223 2026-12-31
@@ -78,7 +79,7 @@ sr:744000167309129 2026-12-20
 sr:744000167944049 2026-12-23
 sr:744000168610209 2026-12-29
 wd:7382 2026-12-31
-wd:jr-0000142957 2026-12-31
+wd:jr-0000142957 2027-01-01
 wd:jr0033438 2026-12-30
 wd:jr23348 2026-12-30
 wd:r-02822 2026-12-30

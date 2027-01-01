@@ -375,6 +375,7 @@ Keugene11:external--8a9c420a-dbfe-45f1-80ed-569791ba5bf2 2027-01-01
 Keugene11:external--8cfa9946-db7d-430a-b0d7-0944b7376ba0 2026-12-31
 Keugene11:external--8e242020-2d94-4220-851a-85be8755a785 2026-12-31
 Keugene11:external--8fef5219-fbc2-4356-9873-1dbf7abe7b3b 2026-12-18
+Keugene11:external--90cc9561-ef65-4a4c-84a5-43a7c77327c5 2027-01-01
 Keugene11:external--9210cf1f-6213-4b01-abb0-cb8369ea8af3 2026-12-30
 Keugene11:external--95434f15-877d-4f5c-a510-dcbc2aad06f4 2027-01-01
 Keugene11:external--95ed956b-cce6-4ac7-92e6-4710d56abf6d 2026-12-18
@@ -412,6 +413,7 @@ Keugene11:external--cd9d19c7-f330-48bf-9f7d-7595a948d952 2026-12-22
 Keugene11:external--cdb52af0-30c5-484c-8232-d7438318d803 2026-12-31
 Keugene11:external--ce933a53-ef90-4535-b521-39c440a0476b 2026-12-30
 Keugene11:external--cf05571b-7516-4f8e-9518-981a1138e475 2027-01-01
+Keugene11:external--d01c76b4-234e-46df-b428-6158d345c91d 2027-01-01
 Keugene11:external--d07ef26a-a384-4037-8679-db8b775437c3 2027-01-01
 Keugene11:external--d2f92f7f-1bdf-4b3d-ae01-3875a040704d 2026-12-18
 Keugene11:external--d3316079-b533-4939-9fde-e6eeb4302d9a 2026-12-29
@@ -447,6 +449,7 @@ Keugene11:jibe-careers.international.com-62578 2026-12-21
 Keugene11:jibe-peraton.jibeapply.com-183654 2026-12-19
 Keugene11:oracle-eihu.fa.us8.oraclecloud.com|cx-2619997 2026-12-19
 Keugene11:oracle-eihu.fa.us8.oraclecloud.com|cx-2620148 2026-12-26
+Keugene11:oracle-eihu.fa.us8.oraclecloud.com|cx-2620255 2027-01-01
 Keugene11:oracle-fa-espx-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-2441628 2026-12-21
 Keugene11:oracle-fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com|cx_1-3004547 2026-12-23
 Keugene11:oracle-fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com|cx_2-23855 2026-12-22
@@ -484,6 +487,7 @@ Keugene11:workday-gdit|external_career_site-rq234379-1 2026-12-29
 Keugene11:workday-greatamerica|greatamericacareers-jr1279-1 2026-12-28
 Keugene11:workday-hpe|acjobsite-1220543-2 2026-12-29
 Keugene11:workday-lthc|cdphpcareers-jr104456-2 2026-12-24
+Keugene11:workday-northwesternmutual|corporate-careers-jr-46561-1 2027-01-01
 Keugene11:workday-nvidia|nvidiaexternalcareersite-jr2014130-1 2026-12-25
 Keugene11:workday-pae|amentum_careers-r0178796-1 2026-12-22
 Keugene11:workday-repligen|repligen_careers-r-971 2026-12-27
@@ -1623,7 +1627,7 @@ wd:r2603445 2026-12-22
 wd:r2604100 2026-12-18
 wd:r2604131 2026-12-18
 wd:r2604132 2026-12-18
-wd:r2604217 2026-12-31
+wd:r2604217 2027-01-01
 wd:r262568 2026-12-28
 wd:r3002261 2026-12-20
 wd:r335946 2026-12-20

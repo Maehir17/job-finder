@@ -720,7 +720,7 @@ Workday:/job/Lincoln-NE/Legal-Assistance-Developer--Program-Coordinator_JR2026-0
 Workday:/job/McLean-VA/Associate--Data-Scientist---US-Card_R1005289-1 2026-12-29
 Workday:/job/Milford-Michigan-United-States-of-America/Software-Engineer_JR-202620600-1 2026-12-23
 Workday:/job/Milwaukee-WI-Corporate/Data-Engineer-I_JR-46561-1 2027-01-02
-Workday:/job/Minneapolis-Minnesota/Cloud-Engineer_R26_4393-1 2027-01-01
+Workday:/job/Minneapolis-Minnesota/Cloud-Engineer_R26_4393-1 2027-01-02
 Workday:/job/Nashville-Tennessee/AI-Developer_R0020580-2 2026-12-27
 Workday:/job/New-York-NY/XMLNAME-NET-Developer--Analyst_10079740-WD-1 2026-12-21
 Workday:/job/New-York-New-York-United-States/Low-Latency-Rust-Software-Engineer_261016849-1 2026-12-30

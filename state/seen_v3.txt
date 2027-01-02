@@ -756,6 +756,7 @@ Workday:/job/US---Foster-City-CA/Data-Engineer_REF088064W 2026-12-29
 Workday:/job/US---Foster-City-CA/Data-Engineer_REF092018W 2026-12-30
 Workday:/job/US-TX-Texas-Remote-Employees/Infrastructure-Linux-Engineer--Red-Hat-_R249737-1 2026-12-23
 Workday:/job/USA---Berkeley-MO/Experienced-Configuration---Data-Management-Engineer_JR2026529456-1 2027-01-02
+Workday:/job/USA---Hazelwood-MO/Experienced-Data-Scientist_JR2026520583-1 2027-01-02
 Workday:/job/USA---Illinois---Naperville/Software-Engineer_R00304918-1 2026-12-23
 Workday:/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1 2026-12-27
 Workday:/job/USA---Richardson-TX/Real-Time-Software-Engineer---Simulation--Associate-or-Experienced-_JR2026530798-1 2027-01-02
